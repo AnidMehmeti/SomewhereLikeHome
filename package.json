@@ -1,0 +1,17 @@
+{
+  "name": "somewhere-like-home",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Personalized sound postcards and interactive historical photographs",
+  "scripts": {
+    "dev": "python -m http.server 8765 --bind 127.0.0.1 --directory frontend",
+    "build": "python scripts/make_portable.py",
+    "examples": "node scripts/make_examples.cjs",
+    "test": "node --test tests/arrangement.test.cjs",
+    "assets:download": "python pipeline/download_assets.py",
+    "assets:prepare": "python pipeline/prepare_assets.py"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

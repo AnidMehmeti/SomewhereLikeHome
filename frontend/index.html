@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2efe8">
+  <title>Somewhere Like Home — Prototype</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="#sounds" aria-label="Somewhere Like Home, sound selection"><span class="mark" aria-hidden="true">◉</span> somewhere<br><span>like home.</span></a>
+    <nav class="steps" aria-label="Experience">
+      <button class="step active" id="sound-tab" aria-current="step"><span>01</span> Sound postcard</button>
+      <button class="step" id="gallery-tab"><span>02</span> Places in time</button>
+    </nav>
+    <span class="header-note">INTERACTIVE PROTOTYPE</span>
+  </header>
+
+  <main>
+    <section id="sounds" class="page sound-page">
+      <div class="welcome">
+        <div><p class="eyebrow">A few moments away</p><h1>What does <em>home</em><br>sound like to you?</h1></div>
+        <p>Think of a place that feels familiar. Listen to these everyday sounds and choose three that bring it to mind.</p>
+      </div>
+      <div class="workspace">
+        <div class="library">
+          <div class="section-heading"><h2>Sound library</h2><span id="sound-count" class="muted"></span></div>
+          <div id="sound-grid" class="sound-grid" aria-label="Available sound recordings"></div>
+          <p class="muted library-note" id="asset-note">Use headphones if you have them. Every sound can be previewed individually.</p>
+        </div>
+        <aside class="postcard" aria-labelledby="postcard-title">
+          <div class="postcard-heading"><p class="eyebrow">Yours to create</p><h2 id="postcard-title">Your sound postcard</h2><p id="selection-count" class="count" aria-live="polite">0 of 3 selected</p></div>
+          <div id="selected-sounds" class="selected-sounds"></div>
+          <div id="mix-result" class="mix-result" hidden>
+            <div class="mix-heading"><h3>Your 30-second soundscape</h3><span class="mix-mode" id="mix-mode"></span></div>
+            <div id="mix-variants" class="mix-variants" aria-label="Sound postcard arrangements"></div>
+            <p id="variant-description" class="variant-description"></p>
+            <div id="timeline" class="timeline" aria-label="Arrangement of selected sounds"></div>
+            <div class="time-labels" aria-hidden="true"><span>0:00</span><span>0:15</span><span>0:30</span></div>
+            <div class="mix-controls"><button id="play-mix" class="outline-button" type="button">Play postcard</button><button id="download-mix" class="text-button" type="button">Save WAV</button></div>
+          </div>
+          <div class="postcard-actions"><button id="create-mix" class="primary-button" type="button" disabled>Create my postcard</button><button id="continue-gallery" class="light-button" type="button" disabled>Explore places</button></div>
+          <p class="fine-print" id="mix-status" role="status">Choose three sounds to begin.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="gallery" class="page gallery-page" hidden>
+      <div class="gallery-intro"><div><p class="eyebrow">Somewhere in time</p><h1>Take home <em>with you.</em></h1><p>Explore a place while your postcard plays.</p></div><div class="gallery-intro-controls"><button id="back-sounds" class="outline-button">Change sounds</button><button id="gallery-play" class="outline-button">Play postcard</button></div></div>
+      <div class="gallery-workspace">
+        <div class="gallery-main">
+          <div class="viewer-heading"><div><p id="scene-city" class="eyebrow"></p><h2 id="scene-title"></h2></div><span id="scene-date" class="scene-date"></span></div>
+          <div class="viewer" id="viewer" tabindex="0" role="group" aria-label="Interactive photograph. Use arrow keys to shift the viewpoint, plus and minus to zoom, and Home to reset.">
+            <img id="scene-image" alt="" draggable="false">
+            <canvas id="scene-canvas" aria-hidden="true"></canvas>
+            <div class="view-overlays"><span id="view-mode">2.5D view</span><span id="view-hint">Drag to look around · Scroll to zoom</span></div>
+          </div>
+          <div class="view-controls"><div class="depth-control"><label for="depth-strength">Depth</label><input type="range" id="depth-strength" min="0" max="100" value="75" aria-label="Depth effect strength"></div><button id="toggle-original" class="outline-button">Show original</button><button id="reset-view" class="outline-button">Reset view</button></div>
+          <p id="scene-description" class="scene-description"></p><p id="scene-credit" class="scene-credit"></p>
+        </div>
+        <aside class="gallery-sidebar">
+          <div class="section-heading"><h2>Choose a place</h2></div>
+          <div id="city-list" class="city-list" aria-label="Cities"></div>
+          <div id="scene-list" class="scene-list" aria-label="Scenes in this city"></div>
+          <div class="carried-sounds"><h3>You're listening to</h3><div id="gallery-sounds" class="gallery-sounds"></div><button id="gallery-edit" class="text-button">Edit sound postcard</button></div>
+          <div class="reflection"><label for="reflection">What felt like home here?</label><textarea id="reflection" placeholder="A sound, a detail, a memory…" rows="3"></textarea><button id="save-reflection" type="button" class="outline-button">Save reflection</button><p id="reflection-status" class="muted" aria-live="polite"></p></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer><div>Somewhere Like Home <span>·</span> Browser prototype</div><div class="footer-controls"><label for="volume">Volume</label><input id="volume" type="range" min="0" max="100" value="55"><button id="mute" class="text-button" aria-pressed="false">Mute</button><button id="credits-button" class="text-button">Sources & method</button></div></footer>
+  <dialog id="credits-dialog"><div class="dialog-title"><h2>Sources & method</h2><button id="close-credits" class="outline-button" aria-label="Close sources">Close</button></div><div id="credits-content"></div></dialog>
+  <noscript>This demonstration requires JavaScript for audio playback and interactive photography.</noscript>
+  <script src="assets/catalog.js"></script>
+  <script src="js/audio/arrangement.js"></script>
+  <script src="js/audio/mixer.js"></script>
+  <script src="js/gallery/gallery.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

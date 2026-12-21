@@ -1,0 +1,55 @@
+"""Download the reference recordings, archive photographs, and pretrained models."""
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+import requests
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / 'data'
+ESC_URL = 'https://raw.githubusercontent.com/karolpiczak/ESC-50/master/'
+
+SOURCES = {
+    'raw/photos/rochester-kodak.jpg': 'https://cdn.loc.gov/service/pnp/det/4a20000/4a23000/4a23000/4a23082v.jpg',
+    'raw/photos/rochester-river.jpg': 'https://cdn.loc.gov/service/pnp/det/4a10000/4a12000/4a12100/4a12122v.jpg',
+    'raw/photos/prishtina-bazaar.jpg': 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Prishtina_1924.jpg/960px-Prishtina_1924.jpg',
+    'raw/photos/prishtina-street.jpg': 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Pristina_1933_Karl_Konig.jpg/330px-Pristina_1933_Karl_Konig.jpg',
+    'raw/audio/rain.ogg': 'https://upload.wikimedia.org/wikipedia/commons/3/3d/Rain.ogg',
+    'raw/audio/steps.ogg': 'https://upload.wikimedia.org/wikipedia/commons/1/10/Forest_track.ogg',
+    'raw/audio/birds-esc.wav': ESC_URL + 'audio/1-100038-A-14.wav',
+    'raw/audio/waves-esc.wav': ESC_URL + 'audio/1-28135-A-11.wav',
+    'raw/audio/wind-esc.wav': ESC_URL + 'audio/1-137296-A-16.wav',
+    'raw/audio/bells-esc.wav': ESC_URL + 'audio/1-13571-A-46.wav',
+    'raw/audio/fire-esc.wav': ESC_URL + 'audio/1-17150-A-12.wav',
+    'raw/audio/clock-esc.wav': ESC_URL + 'audio/1-21934-A-38.wav',
+    'credits/ESC-LICENSE.txt': ESC_URL + 'LICENSE',
+    'models/depth.onnx': 'https://huggingface.co/onnx-community/depth-anything-v2-small/resolve/main/onnx/model_quantized.onnx',
+    'models/yamnet.tflite': 'https://storage.googleapis.com/mediapipe-models/audio_classifier/yamnet/float32/1/yamnet.tflite',
+}
+
+
+def download(item):
+    name, url = item
+    target = DATA / name
+    target.parent.mkdir(parents=True, exist_ok=True)
+    if target.exists() and target.stat().st_size > 1000:
+        return f'{name}: already present', True
+    try:
+        with requests.get(url, stream=True, timeout=(15, 60), headers={'User-Agent': 'SomewhereLikeHomeStudentDemo/1.0 (educational sound and photo exhibit)'}) as response:
+            response.raise_for_status()
+            temporary = target.with_suffix(target.suffix + '.part')
+            with temporary.open('wb') as output:
+                for chunk in response.iter_content(262144):
+                    output.write(chunk)
+            temporary.replace(target)
+        return f'{name}: {target.stat().st_size:,} bytes', True
+    except requests.RequestException as error:
+        return f'{name}: {error}', False
+
+
+if __name__ == '__main__':
+    with ThreadPoolExecutor(max_workers=2) as workers:
+        results = list(workers.map(download, SOURCES.items()))
+    for message, _ in results:
+        print(message, flush=True)
+    if not all(success for _, success in results):
+        raise SystemExit('Some assets could not be downloaded. Retry or provide them in the indicated folder.')

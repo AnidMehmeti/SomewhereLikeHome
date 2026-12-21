@@ -1,0 +1,126 @@
+{
+  "sounds": [
+    {
+      "id": "rain",
+      "name": "Rain",
+      "description": "Rainfall pattering on a surface",
+      "icon": "☂",
+      "mode": "bed",
+      "filename": "rain.ogg",
+      "credit": "ジダネ · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Rain.ogg"
+    },
+    {
+      "id": "birds",
+      "name": "Birdsong",
+      "description": "Birds calling and chirping",
+      "icon": "♧",
+      "mode": "event",
+      "filename": "birds-esc.wav",
+      "credit": "soundbytez · CC BY 3.0 (ESC-50 excerpt)",
+      "source": "https://freesound.org/s/100038/"
+    },
+    {
+      "id": "waves",
+      "name": "Waves",
+      "description": "Water washing against a shore",
+      "icon": "≈",
+      "mode": "bed",
+      "filename": "waves-esc.wav",
+      "credit": "HerbertBoland · CC BY 3.0 (ESC-10 excerpt)",
+      "source": "https://freesound.org/s/28135/"
+    },
+    {
+      "id": "steps",
+      "name": "Footsteps",
+      "description": "Footfalls on a woodland path",
+      "icon": "♟",
+      "mode": "event",
+      "filename": "steps.ogg",
+      "credit": "tball74 · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Forest_track.ogg"
+    },
+    {
+      "id": "wind",
+      "name": "Wind",
+      "description": "Wind gusting outside",
+      "icon": "≋",
+      "mode": "bed",
+      "filename": "wind-esc.wav",
+      "credit": "Benboncan · CC BY 3.0 (ESC-50 excerpt)",
+      "source": "https://freesound.org/s/137296/"
+    },
+    {
+      "id": "bells",
+      "name": "Church bells",
+      "description": "Distant resonant bell tones",
+      "icon": "♢",
+      "mode": "event",
+      "filename": "bells-esc.wav",
+      "credit": "acclivity · CC BY-NC 3.0 (ESC-50 excerpt)",
+      "source": "https://freesound.org/s/13571/"
+    },
+    {
+      "id": "fire",
+      "name": "Crackling fire",
+      "description": "Small crackles of a fire",
+      "icon": "♨",
+      "mode": "bed",
+      "filename": "fire-esc.wav",
+      "credit": "lgarrett · CC BY 3.0 (ESC-10 excerpt)",
+      "source": "https://freesound.org/s/17150/"
+    },
+    {
+      "id": "clock",
+      "name": "Clock ticking",
+      "description": "Steady ticks from a clock",
+      "icon": "◷",
+      "mode": "event",
+      "filename": "clock-esc.wav",
+      "credit": "dobroide · CC BY 3.0 (ESC-10 excerpt)",
+      "source": "https://freesound.org/s/21934/"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "rochester-kodak",
+      "city": "Rochester",
+      "title": "Eastman Kodak, State Street",
+      "date": "1900–1910",
+      "description": "The early Eastman Kodak offices and factory on State Street, with a broad street in the foreground and large industrial buildings behind.",
+      "credit": "Detroit Publishing Company, Library of Congress · no known restrictions on publication",
+      "source": "https://www.loc.gov/item/2016814734/",
+      "filename": "rochester-kodak.jpg"
+    },
+    {
+      "id": "rochester-river",
+      "city": "Rochester",
+      "title": "Main Street and the Genesee",
+      "date": "1904",
+      "description": "A view across the Genesee River toward the cluster of buildings near Main Street, showing the historic industrial waterfront.",
+      "credit": "Detroit Publishing Company, Library of Congress · public domain",
+      "source": "https://www.loc.gov/item/2016804099/",
+      "filename": "rochester-river.jpg"
+    },
+    {
+      "id": "prishtina-bazaar",
+      "city": "Prishtina",
+      "title": "The old bazaar",
+      "date": "c. 1924",
+      "description": "A historic view of the old bazaar, with buildings and the street forming layers of depth across the photograph.",
+      "credit": "Unknown photographer, Municipality of Prishtina via Wikimedia Commons · CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Prishtina_1924.jpg",
+      "filename": "prishtina-bazaar.jpg"
+    },
+    {
+      "id": "prishtina-street",
+      "city": "Prishtina",
+      "title": "Street near the clock tower",
+      "date": "1933",
+      "description": "A street scene looking toward the Imperial Mosque and its nearby clock tower in old Prishtina.",
+      "credit": "Karl König, Austrian National Library via Wikimedia Commons · public domain attribution",
+      "source": "https://commons.wikimedia.org/wiki/File:Pristina_1933_Karl_Konig.jpg",
+      "filename": "prishtina-street.jpg"
+    }
+  ]
+}

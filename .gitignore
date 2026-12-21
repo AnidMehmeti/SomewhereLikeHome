@@ -1,0 +1,11 @@
+.cache/
+.deps/
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+data/raw/
+data/models/
+*.part
+.DS_Store
+Thumbs.db
