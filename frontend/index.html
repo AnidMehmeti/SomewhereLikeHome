@@ -3,51 +3,58 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f2efe8">
+  <meta name="theme-color" content="#241a15">
   <title>Somewhere Like Home — Prototype</title>
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/experience.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="wordmark" href="#sounds" aria-label="Somewhere Like Home, sound selection"><span class="mark" aria-hidden="true">◉</span> somewhere<br><span>like home.</span></a>
-    <nav class="steps" aria-label="Experience">
-      <button class="step active" id="sound-tab" aria-current="step"><span>01</span> Sound postcard</button>
-      <button class="step" id="gallery-tab"><span>02</span> Places in time</button>
-    </nav>
-    <span class="header-note">INTERACTIVE PROTOTYPE</span>
-  </header>
-
   <main>
-    <section id="sounds" class="page sound-page">
-      <div class="welcome">
-        <div><p class="eyebrow">A few moments away</p><h1>What does <em>home</em><br>sound like to you?</h1></div>
-        <p>Think of a place that feels familiar. Listen to these everyday sounds and choose three that bring it to mind.</p>
+    <section id="home" class="experience-screen home-screen" aria-labelledby="home-title">
+      <div class="experience-stage home-stage">
+        <h1 id="home-title" class="script-title home-title" tabindex="-1">Somewhere<br>Like Home</h1>
+        <button id="begin" class="pill-button teal home-begin" type="button">Begin</button>
       </div>
-      <div class="workspace">
-        <div class="library">
-          <div class="section-heading"><h2>Sound library</h2><span id="sound-count" class="muted"></span></div>
-          <div id="sound-grid" class="sound-grid" aria-label="Available sound recordings"></div>
-          <p class="muted library-note" id="asset-note">Use headphones if you have them. Every sound can be previewed individually.</p>
+    </section>
+
+    <section id="sounds" class="experience-screen sound-screen" aria-labelledby="sounds-title" hidden>
+      <div class="experience-stage sounds-stage">
+        <h1 id="sounds-title" class="script-title sounds-title" tabindex="-1">Three sounds of home</h1>
+        <button id="sounds-back" class="flow-back" type="button">Back</button>
+        <div id="sound-grid" class="canva-sound-grid" aria-label="Sound library" aria-describedby="sound-instructions"></div>
+        <button id="rearrange" class="pill-button amber rearrange-button" type="button" disabled>Rearrange</button>
+        <button id="select-sound" class="pill-button amber select-sound-button" type="button" disabled>Select</button>
+        <div class="sound-readout">
+          <p id="selection-count" class="selection-count" aria-live="polite">0 of 3</p>
+          <p id="sound-instructions" class="sound-instructions">Listen to a sound, then select it.</p>
+          <p id="mix-status" class="sound-status" role="status"></p>
+          <div class="sound-extra-controls"><button id="sound-play" type="button" hidden>Pause</button><button id="mix-details" type="button" hidden>Mix details</button><button id="audio-settings" type="button">Audio settings</button></div>
+          <button id="more-sounds" type="button" class="sound-extra-button" hidden>More sounds</button>
         </div>
-        <aside class="postcard" aria-labelledby="postcard-title">
-          <div class="postcard-heading"><p class="eyebrow">Yours to create</p><h2 id="postcard-title">Your sound postcard</h2><p id="selection-count" class="count" aria-live="polite">0 of 3 selected</p></div>
-          <div id="selected-sounds" class="selected-sounds"></div>
-          <div id="mix-result" class="mix-result" hidden>
-            <div class="mix-heading"><h3>Your 30-second soundscape</h3><span class="mix-mode" id="mix-mode"></span></div>
-            <div id="mix-variants" class="mix-variants" aria-label="Sound postcard arrangements"></div>
-            <p id="variant-description" class="variant-description"></p>
-            <div id="timeline" class="timeline" aria-label="Arrangement of selected sounds"></div>
-            <div class="time-labels" aria-hidden="true"><span>0:00</span><span>0:15</span><span>0:30</span></div>
-            <div class="mix-controls"><button id="play-mix" class="outline-button" type="button">Play postcard</button><button id="download-mix" class="text-button" type="button">Save WAV</button></div>
-          </div>
-          <div class="postcard-actions"><button id="create-mix" class="primary-button" type="button" disabled>Create my postcard</button><button id="continue-gallery" class="light-button" type="button" disabled>Explore places</button></div>
-          <p class="fine-print" id="mix-status" role="status">Choose three sounds to begin.</p>
-        </aside>
+        <button id="continue-city" class="pill-button teal sound-continue" type="button" disabled>Continue</button>
+      </div>
+    </section>
+
+    <section id="places" class="experience-screen city-screen" aria-label="Choose a city and era" hidden>
+      <div class="experience-stage city-stage">
+        <h1 class="sr-only" id="places-title" tabindex="-1">Choose a city and era</h1>
+        <button id="places-back" class="flow-back" type="button">Back</button>
+        <button id="places-play" class="flow-back flow-audio" type="button">Pause postcard</button>
+        <div class="city-choice"><button id="previous-city" type="button" class="circle-button city-arrow" aria-label="Previous city"><span class="chevron left"></span></button><div id="chosen-city" class="script-title city-name" aria-live="polite">Rochester</div><button id="next-city" type="button" class="circle-button city-arrow" aria-label="Next city"><span class="chevron right"></span></button></div>
+        <div class="era-choice"><button id="previous-era" type="button" class="circle-button era-arrow" aria-label="Previous era"><span class="chevron left"></span></button><div id="chosen-era" class="era-name" aria-live="polite">1980s</div><button id="next-era" type="button" class="circle-button era-arrow" aria-label="Next era"><span class="chevron right"></span></button></div>
+        <button id="continue-gallery" class="pill-button teal city-continue" type="button">Continue</button>
+      </div>
+    </section>
+
+    <section id="pending" class="experience-screen city-screen" aria-labelledby="pending-title" hidden>
+      <div class="experience-stage city-stage pending-stage">
+        <button id="pending-play" class="flow-back flow-audio" type="button">Pause postcard</button>
+        <div class="pending-content"><h1 id="pending-title" class="script-title" tabindex="-1"></h1><p id="pending-era"></p><p>The reconstruction for this place and period is being prepared.</p><button id="pending-back" class="pill-button teal" type="button">Choose another</button><button id="sample-gallery" class="text-button" type="button" hidden>View the existing gallery</button></div>
       </div>
     </section>
 
     <section id="gallery" class="page gallery-page" hidden>
-      <div class="gallery-intro"><div><p class="eyebrow">Somewhere in time</p><h1>Take home <em>with you.</em></h1><p>Explore a place while your postcard plays.</p></div><div class="gallery-intro-controls"><button id="back-sounds" class="outline-button">Change sounds</button><button id="gallery-play" class="outline-button">Play postcard</button></div></div>
+      <div class="gallery-intro"><div><p class="eyebrow">Somewhere in time</p><h1 id="gallery-heading" tabindex="-1">Take home <em>with you.</em></h1><p>Explore a place while your postcard plays.</p></div><div class="gallery-intro-controls"><button id="back-places" class="outline-button">Change place</button><button id="back-sounds" class="outline-button">Change sounds</button><button id="gallery-play" class="outline-button">Play postcard</button></div></div>
       <div class="gallery-workspace">
         <div class="gallery-main">
           <div class="viewer-heading"><div><p id="scene-city" class="eyebrow"></p><h2 id="scene-title"></h2></div><span id="scene-date" class="scene-date"></span></div>
@@ -69,7 +76,10 @@
       </div>
     </section>
   </main>
-  <footer><div>Somewhere Like Home <span>·</span> Browser prototype</div><div class="footer-controls"><label for="volume">Volume</label><input id="volume" type="range" min="0" max="100" value="55"><button id="mute" class="text-button" aria-pressed="false">Mute</button><button id="credits-button" class="text-button">Sources & method</button></div></footer>
+  <footer id="gallery-footer" hidden><div>Somewhere Like Home <span>·</span> Browser prototype</div><div class="footer-controls"><button id="gallery-audio-settings" class="text-button">Audio settings</button><button id="credits-button" class="text-button">Sources & method</button></div></footer>
+  <dialog id="mix-dialog" class="dark-dialog"><div class="dialog-title"><h2>Your sound postcard</h2><button id="close-mix" class="outline-button" type="button">Close</button></div><div id="mix-result" class="mix-result"><div class="mix-heading"><h3>30-second soundscape</h3><span class="mix-mode" id="mix-mode"></span></div><div id="mix-variants" class="mix-variants" aria-label="Sound postcard arrangements"></div><p id="variant-description" class="variant-description"></p><div id="timeline" class="timeline" aria-label="Arrangement of selected sounds"></div><div class="time-labels" aria-hidden="true"><span>0:00</span><span>0:15</span><span>0:30</span></div><div class="mix-controls"><button id="play-mix" class="outline-button" type="button">Play postcard</button><button id="download-mix" class="text-button" type="button">Save WAV</button></div></div></dialog>
+  <dialog id="audio-dialog" class="dark-dialog"><div class="dialog-title"><h2>Audio settings</h2><button id="close-audio" class="outline-button" type="button">Close</button></div><div class="audio-options"><label for="volume">Volume</label><input id="volume" type="range" min="0" max="100" value="55"><button id="mute" class="outline-button" aria-pressed="false">Mute</button><button id="sound-credits" class="text-button">Sources & method</button></div></dialog>
+  <dialog id="extra-sounds-dialog" class="dark-dialog"><div class="dialog-title"><h2>More sounds</h2><button id="close-extra-sounds" class="outline-button" type="button">Close</button></div><div id="extra-sound-grid" class="extra-sound-grid"></div><button id="extra-select" class="pill-button amber" type="button" disabled>Select</button></dialog>
   <dialog id="credits-dialog"><div class="dialog-title"><h2>Sources & method</h2><button id="close-credits" class="outline-button" aria-label="Close sources">Close</button></div><div id="credits-content"></div></dialog>
   <noscript>This demonstration requires JavaScript for audio playback and interactive photography.</noscript>
   <script src="assets/catalog.js"></script>

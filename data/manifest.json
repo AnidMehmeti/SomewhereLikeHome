@@ -79,6 +79,132 @@
       "filename": "clock-esc.wav",
       "credit": "dobroide · CC BY 3.0 (ESC-10 excerpt)",
       "source": "https://freesound.org/s/21934/"
+    },
+    {
+      "id": "rooster",
+      "name": "Rooster at dawn",
+      "description": "A rooster crowing",
+      "mode": "event",
+      "filename": "rooster-ui.wav",
+      "credit": "philippe b · CC0 (ESC-50 excerpt)",
+      "source": "https://freesound.org/s/27724/"
+    },
+    {
+      "id": "door",
+      "name": "Door creaking",
+      "description": "A wooden door hinge creaking",
+      "mode": "event",
+      "filename": "door-ui.wav",
+      "credit": "kyles · CC0 (ESC-50 excerpt)",
+      "source": "https://freesound.org/s/51805/"
+    },
+    {
+      "id": "dog",
+      "name": "Dog barking",
+      "description": "A dog barking",
+      "mode": "event",
+      "filename": "dog-ui.wav",
+      "credit": "nfrae · CC0 (ESC-50 excerpt)",
+      "source": "https://freesound.org/s/100032/"
+    },
+    {
+      "id": "thunder",
+      "name": "Distant thunder",
+      "description": "Rumbling thunder",
+      "mode": "event",
+      "filename": "thunder-ui.wav",
+      "credit": "raoul_slayer · CC0 (ESC-50 excerpt)",
+      "source": "https://freesound.org/s/101296/"
+    },
+    {
+      "id": "train",
+      "name": "Train far away",
+      "description": "A passing train",
+      "mode": "event",
+      "filename": "train-ui.wav",
+      "credit": "Benboncan · CC BY 3.0 (ESC-50 excerpt)",
+      "source": "https://freesound.org/s/119125/"
+    },
+    {
+      "id": "washing",
+      "name": "Washing machine",
+      "description": "Washing machine pumping",
+      "mode": "bed",
+      "filename": "washing-ui.wav",
+      "credit": "dobroide · CC BY 3.0 (ESC-50 excerpt)",
+      "source": "https://freesound.org/s/27165/"
+    },
+    {
+      "id": "kettle",
+      "name": "Kettle boiling",
+      "description": "Whistle of a boiling kettle",
+      "mode": "event",
+      "filename": "kettle-ui.ogg",
+      "credit": "Konrad Gutkowski / Annette Hudemann · CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:WWS_Whistlingkettle.ogg"
+    },
+    {
+      "id": "tram",
+      "name": "Tram passing",
+      "description": "A tram passing by",
+      "mode": "event",
+      "filename": "tram-ui.mp3",
+      "credit": "Joseph Sardin / BigSoundBank · CC0",
+      "source": "https://bigsoundbank.com/tram-passing-2-s3372.html"
+    },
+    {
+      "id": "mower",
+      "name": "Lawn mower",
+      "description": "A lawn mower running",
+      "mode": "bed",
+      "filename": "mower-ui.mp3",
+      "credit": "Joseph Sardin · CC0",
+      "source": "https://bigsoundbank.com/mower-s0765.html"
+    },
+    {
+      "id": "cicadas",
+      "name": "Cicadas",
+      "description": "Cicadas calling outdoors",
+      "mode": "bed",
+      "filename": "cicadas-ui.mp3",
+      "credit": "Clarisse · CC0",
+      "source": "https://bigsoundbank.com/cicadas-s3002.html"
+    },
+    {
+      "id": "kids",
+      "name": "Kids playing",
+      "description": "Children playing on a playground",
+      "mode": "bed",
+      "filename": "kids-ui.mp3",
+      "credit": "Joseph Sardin · CC0",
+      "source": "https://bigsoundbank.com/recreation-kindergarten-7-s2746.html"
+    },
+    {
+      "id": "market",
+      "name": "Market voices",
+      "description": "Conversations and footsteps in a flea market",
+      "mode": "bed",
+      "filename": "market-ui.mp3",
+      "credit": "Joseph Sardin · CC0",
+      "source": "https://bigsoundbank.com/flea-1-s0130.html"
+    },
+    {
+      "id": "frying",
+      "name": "Frying pan",
+      "description": "Food sizzling in a frying pan",
+      "mode": "bed",
+      "filename": "frying-ui.mp3",
+      "credit": "Joseph Sardin · CC0",
+      "source": "https://bigsoundbank.com/frying-in-the-pan-1-s0143.html"
+    },
+    {
+      "id": "radio",
+      "name": "Old radio",
+      "description": "Static and crackling when tuning a radio",
+      "mode": "event",
+      "filename": "radio-ui.mp3",
+      "credit": "DenisChardonnet · CC0",
+      "source": "https://bigsoundbank.com/crackling-radio-1-s0312.html"
     }
   ],
   "scenes": [

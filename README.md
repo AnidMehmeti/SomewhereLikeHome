@@ -6,10 +6,12 @@ Imagine RIT project exploring sound, autobiographical memory, and familiarity wi
 
 Open `demo.html` in Chrome, Edge, or Firefox. This portable build embeds the processed media and all application code, so it can be shared with a teammate as one file.
 
-1. Preview and select three sounds.
-2. Create a 30-second postcard. Try Quiet, Layered, or Changing to compare arrangements using the same three recordings. Use **Try another arrangement** for a fresh take in the selected style.
-3. Explore Rochester or Prishtina while the postcard plays. Drag a scene, use the arrow keys and zoom, or switch to the archival photograph.
-4. Leave an optional reflection, saved locally on your device.
+1. Select **Begin** on the welcome screen.
+2. Click a sound tile to preview it, then click **Select**. Three selections automatically create a 30-second postcard. **Rearrange** creates a fresh take with the same recordings. Optional mix details provide a visual timeline, the Quiet, Layered and Changing styles, and WAV export.
+3. Select **Continue** and choose a city and decade with the arrow buttons. The current archive scenes cover early twentieth-century Rochester and Prishtina. Other city/decade choices show a preparation screen until their reconstructions are available.
+4. In the existing gallery, drag a scene, use the arrow keys and zoom, or switch to the archival photograph while listening to the postcard. Leave an optional reflection, saved locally on your device.
+
+The first three screens follow the supplied Canva layouts. Their background images were recreated from the design exports and the bundled typefaces are Dancing Script and DM Sans. The original 20 sound tiles are joined by two additional recordings available through **More sounds**.
 
 Three ready-made listening examples using rain, birdsong, and bells are included in `examples/`.
 
@@ -20,7 +22,8 @@ somewhere-like-home/
 ├── frontend/                      # Editable application
 │   ├── index.html                 # Main application layout
 │   ├── css/
-│   │   └── styles.css             # Visual design and responsive layouts
+│   │   ├── styles.css             # Gallery and shared components
+│   │   └── experience.css         # Canva-inspired visitor screens and responsive layouts
 │   ├── js/
 │   │   ├── app.js                 # Application state and visitor flow
 │   │   ├── audio/
@@ -29,6 +32,8 @@ somewhere-like-home/
 │   │   └── gallery/
 │   │       └── gallery.js         # WebGL depth-based rendering and camera controls
 │   └── assets/
+│       ├── ui/                    # Full-screen background artwork
+│       ├── fonts/                 # Local typefaces and their licenses
 │       ├── sounds/                # Processed PCM WAVs used by the app
 │       ├── images/
 │       │   ├── archival/          # Display photographs
@@ -87,7 +92,7 @@ Open `http://127.0.0.1:8765/`. The source files can be edited and the page refre
 
 ## Add photographs or sound recordings
 
-Put raw audio files into `data/raw/audio/` and raw photographs into `data/raw/photos/`. Add or update their entries in `data/manifest.json`. Each sound has a filename, display name, description, `bed` or `event` mode, and source credit. Each scene has a filename, city, title, era, description, and credit. The asset pipeline produces the frontend WAVs, photographs, depth maps and `catalog.js` from that manifest.
+Put raw audio files into `data/raw/audio/` and raw photographs into `data/raw/photos/`. Add or update their entries in `data/manifest.json`. Each sound has a filename, display name, description, `bed` or `event` mode, and source credit. Each scene has a filename, city, title, era, description, and credit. The asset pipeline produces the frontend WAVs, photographs, depth maps and `catalog.js` from that manifest. The `soundSlots` list in `frontend/js/app.js` defines the main grid's order and label, and additional recordings are listed under More sounds.
 
 To retrieve the demo's reference media and model weights on another machine, or regenerate the media after editing the manifest:
 
