@@ -20,17 +20,26 @@
   ];
   const cities = [...new Set(['Rochester', 'Prishtina', 'New York', 'Chicago', 'Gjakova', 'Mitrovica', ...catalog.scenes.map(item => item.city)])];
   const eras = Array.from({length: 13}, (_, index) => `${1900 + index * 10}s`);
+  const tour = [...catalog.scenes].sort((a,b) => Number(Boolean(b.reconstruction?.featured)) - Number(Boolean(a.reconstruction?.featured)));
+  const playbackControls = ['#play-mix', '#gallery-play', '#gallery-stage-play', '#sound-play', '#places-play', '#pending-play'];
+  const yearsIn = item => (item.date.match(/\d{4}/g) || []).map(Number);
+  const inDecade = (item, decade) => {
+    const years = yearsIn(item);
+    return years.length > 0 && Math.min(...years) < decade + 10 && Math.max(...years) >= decade;
+  };
+  const availableEras = name => eras.filter(era =>
+    tour.some(item => item.city === name && inDecade(item,parseInt(era,10))));
   const selected = [];
   const cards = new Map();
   const styles = window.HomeArrangement.styles;
   const takes = new Map(styles.map(style => [style.id, 0]));
   let page = 'home', candidate = null, activePreview = null, previewToken = 0;
   let rendering = false, arrangement = [], styleId = 'layered', mute = false, resumeAfterPreview = false;
-  let cityIndex = 0, eraIndex = eras.indexOf('1980s'), city, scene;
+  let cityIndex = 0, eraIndex = 0, city, scene;
 
   function refreshPlayback() {
     const playing = mixer.isPlaying();
-    for (const selector of ['#play-mix', '#gallery-play', '#sound-play', '#places-play', '#pending-play']) {
+    for (const selector of playbackControls) {
       const control = $(selector);
       control.textContent = playing ? (selector === '#sound-play' ? 'Pause' : 'Pause postcard') : 'Play postcard';
       control.disabled = !arrangement.length || rendering;
@@ -236,10 +245,14 @@
     $('#chosen-city').textContent = name;
     $('#chosen-city').classList.toggle('compact', name.length > 9);
     $('#chosen-era').textContent = eras[eraIndex];
+    const available = availableEras(name);
+    $('#era-availability').textContent = available.length ? `Archive scenes: ${available.join(', ')}` : 'No archive scenes here yet';
   }
 
   function changeCity(step) {
     cityIndex = (cityIndex + step + cities.length) % cities.length;
+    const available = availableEras(cities[cityIndex]);
+    if (available.length && !available.includes(eras[eraIndex])) eraIndex = eras.indexOf(available[0]);
     renderPlace();
   }
 
@@ -251,33 +264,58 @@
   function continueGallery() {
     const name = cities[cityIndex];
     const decade = parseInt(eras[eraIndex], 10);
-    const available = catalog.scenes.filter(item => item.city === name);
-    const match = available.find(item => {
-      const years = (item.date.match(/\d{4}/g) || []).map(Number);
-      return years.length && Math.min(...years) < decade + 10 && Math.max(...years) >= decade;
-    });
+    const match = tour.find(item => item.city === name && inDecade(item,decade));
     if (match) {
       showPage('gallery');
       selectScene(match);
+      gallery.focus();
     } else {
       $('#pending-title').textContent = name;
       $('#pending-era').textContent = eras[eraIndex];
-      $('#sample-gallery').hidden = !available.length;
+      $('#sample-gallery').hidden = !tour.length;
       showPage('pending');
     }
   }
 
   function chooseCity(value){
-    city=value; selectScene(catalog.scenes.find(x=>x.city===city));
+    selectScene(tour.find(item => item.city === value) || tour[0], true);
+    gallery.focus();
   }
 
-  function selectScene(value){
+  function adjacentScene(step){
+    if (!scene || tour.length < 2) return;
+    const index = tour.findIndex(item => item.id === scene.id);
+    return tour[(index + step + tour.length) % tour.length];
+  }
+
+  function moveTour(step){
+    selectScene(adjacentScene(step), true);
+    gallery.focus();
+  }
+
+  function selectScene(value, syncPlace = false){
     if(!value)return;
     scene=value;city=scene.city;
+    if (syncPlace) {
+      cityIndex = cities.indexOf(city);
+      if (!inDecade(scene,parseInt(eras[eraIndex],10))) {
+        eraIndex = Math.max(0,eras.findIndex(era => inDecade(scene,parseInt(era,10))));
+      }
+      renderPlace();
+    }
     $('#scene-city').textContent=scene.city;$('#scene-title').textContent=scene.title;$('#scene-date').textContent=scene.date;
     $('#scene-description').textContent=scene.description;
+    $('#tour-progress').textContent = `Scene ${tour.findIndex(item => item.id === scene.id) + 1} of ${tour.length}`;
     const source=element('a','',scene.credit);source.href=scene.source;source.target='_blank';source.rel='noopener noreferrer';
-    $('#scene-credit').replaceChildren(source,document.createTextNode(' · Depth estimated with '+catalog.depthModel+'.'));
+    const colors = scene.reconstruction ? ' Interactive colors are estimates, not historical records.' : '';
+    $('#scene-credit').replaceChildren(source,document.createTextNode(' · Depth estimated with '+catalog.depthModel+'.'+colors));
+    for (const [step,label] of [[-1,'Previous'],[1,'Next']]) {
+      const control = $(`#${label.toLowerCase()}-scene`);
+      const neighbor = adjacentScene(step);
+      control.disabled = !neighbor;
+      control.textContent = neighbor && neighbor.city !== city ? `${label}: ${neighbor.city}` : `${label} scene`;
+      control.title = neighbor?.title ?? '';
+    }
     gallery.select(scene);
     renderCities();
   }
@@ -285,16 +323,16 @@
   function renderCities(){
     const cityList=$('#city-list'),sceneList=$('#scene-list');cityList.replaceChildren();sceneList.replaceChildren();
     for(const name of new Set(catalog.scenes.map(x=>x.city))){const control=button(`city-button${name===city?' selected':''}`,name,()=>chooseCity(name));control.setAttribute('aria-pressed',String(name===city));cityList.append(control);}
-    for(const item of catalog.scenes.filter(x=>x.city===city)){
-      const control=button(`scene-button${item.id===scene?.id?' selected':''}`,'',()=>selectScene(item));
-      const img=element('img');img.src=item.image;img.alt=''; const label=element('div');label.append(element('span','',item.title),element('small','',item.date));control.append(img,label);control.setAttribute('aria-pressed',String(item.id===scene?.id));sceneList.append(control);
+    for(const item of tour.filter(x=>x.city===city)){
+      const control=button(`scene-button${item.id===scene?.id?' selected':''}`,'',()=>{selectScene(item,true);gallery.focus();});
+      const img=element('img');img.src=item.reconstruction?.image || item.image;img.alt=''; const label=element('div');label.append(element('span','',item.title),element('small','',item.date));control.append(img,label);control.setAttribute('aria-pressed',String(item.id===scene?.id));sceneList.append(control);
     }
   }
 
   function creditItem(label, url){const item=element('li'),link=element('a','',label);link.href=url;link.target='_blank';link.rel='noopener noreferrer';item.append(link);return item;}
   function fillCredits(){
     const content=$('#credits-content');
-    content.append(element('p','','This prototype uses original archive photographs with model-estimated relative depth and recorded environmental sounds. The browser renders a new personalized arrangement from the selected recordings. No personal information or recordings are sent to a service.'));
+    content.append(element('p','','The gallery uses archive photographs with model-estimated relative depth. The palette is hand-guided; the colors are not historical records. Looking around reveals areas of the same photograph, not newly generated scenery. Each original is available in the viewer. Your sound postcard follows you as you move between scenes. No personal information or recordings are sent to a service.'));
     const models=element('ul');models.append(creditItem('YAMNet — audio event classification','https://www.tensorflow.org/hub/tutorials/yamnet'),creditItem('Depth Anything V2 Small — monocular depth','https://github.com/DepthAnything/Depth-Anything-V2'));
     content.append(element('h3','','Models'),models,element('h3','','Field recordings'));
     const clips=element('ul');for(const sound of catalog.sounds)clips.append(creditItem(`${sound.name} — ${sound.credit} (trimmed and normalized)`,sound.source));
@@ -308,7 +346,7 @@
   $('#select-sound').addEventListener('click', toggleSound);
   $('#extra-select').addEventListener('click', toggleSound);
   $('#rearrange').addEventListener('click', () => createMix(styleId, true));
-  for (const selector of ['#play-mix', '#gallery-play', '#sound-play', '#places-play', '#pending-play']) $(selector).addEventListener('click', togglePlayback);
+  for (const selector of playbackControls) $(selector).addEventListener('click', togglePlayback);
   $('#continue-city').addEventListener('click', () => showPage('places'));
   $('#places-back').addEventListener('click', () => showPage('sounds'));
   $('#previous-city').addEventListener('click', () => changeCity(-1));
@@ -318,6 +356,12 @@
   $('#continue-gallery').addEventListener('click', continueGallery);
   $('#pending-back').addEventListener('click', () => showPage('places'));
   $('#sample-gallery').addEventListener('click', () => { showPage('gallery'); chooseCity(cities[cityIndex]); });
+  $('#next-scene').addEventListener('click', () => moveTour(1));
+  $('#previous-scene').addEventListener('click', () => moveTour(-1));
+  $('#gallery-reflect').addEventListener('click', async () => {
+    await gallery.leaveFullscreen();
+    $('#reflection').focus();
+  });
   $('#back-places').addEventListener('click', () => showPage('places'));
   for (const selector of ['#back-sounds', '#gallery-edit']) $(selector).addEventListener('click', () => showPage('sounds'));
   for (const [selector, dialog] of [['#mix-details', '#mix-dialog'], ['#audio-settings', '#audio-dialog'], ['#gallery-audio-settings', '#audio-dialog'], ['#credits-button', '#credits-dialog']]) {
@@ -335,7 +379,7 @@
   $('#extra-sounds-dialog').addEventListener('close', () => { stopPreview(); candidate = null; renderSelection(); });
   $('#sound-credits').addEventListener('click', () => { $('#audio-dialog').close(); $('#credits-dialog').showModal(); });
   document.addEventListener('keydown', event => {
-    if (event.key !== 'Escape' || document.querySelector('dialog[open]')) return;
+    if (event.key !== 'Escape' || event.repeat || event.defaultPrevented || gallery.isFullscreen() || document.querySelector('dialog[open]')) return;
     if (page === 'sounds') showPage('home');
     else if (page === 'places') showPage('sounds');
     else if (page === 'pending' || page === 'gallery') showPage('places');

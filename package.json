@@ -7,8 +7,9 @@
     "dev": "python -m http.server 8765 --bind 127.0.0.1 --directory frontend",
     "build": "python scripts/make_portable.py",
     "examples": "node scripts/make_examples.cjs",
-    "test": "node --test tests/arrangement.test.cjs",
+    "test": "node --test tests/arrangement.test.cjs tests/gallery-camera.test.cjs",
     "assets:download": "python pipeline/download_assets.py",
+    "assets:gallery": "python pipeline/prepare_gallery.py",
     "assets:prepare": "python pipeline/prepare_assets.py"
   },
   "engines": {

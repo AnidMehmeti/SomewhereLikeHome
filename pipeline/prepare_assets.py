@@ -11,10 +11,13 @@ os.environ.setdefault('MPLCONFIGDIR', str(ROOT / '.cache' / 'matplotlib'))
 import mediapipe as mp
 from mediapipe.tasks.python.components.containers.audio_data import AudioData
 import numpy as np
-import onnxruntime as ort
-from PIL import Image
 import soundfile as sf
 from scipy.signal import resample_poly
+
+if __package__:
+    from .prepare_gallery import load_depth_model, prepare_scene
+else:
+    from prepare_gallery import load_depth_model, prepare_scene
 
 DATA = ROOT / 'data'
 RAW_AUDIO = DATA / 'raw' / 'audio'
@@ -108,30 +111,8 @@ def prepare_sounds():
 
 
 def prepare_scenes():
-    options = ort.SessionOptions()
-    options.intra_op_num_threads = min(6, os.cpu_count() or 1)
-    session = ort.InferenceSession(str(MODELS / 'depth.onnx'), sess_options=options, providers=['CPUExecutionProvider'])
-    name = session.get_inputs()[0].name
-    entries = []
-    for scene in MANIFEST['scenes']:
-        scene_id = scene['id']
-        im = Image.open(RAW_PHOTOS / scene['filename']).convert('RGB')
-        im.thumbnail((1440, 1080))
-        width, height = im.size
-        factor = 518 / max(width, height)
-        network_size = (max(14, round(width * factor / 14) * 14), max(14, round(height * factor / 14) * 14))
-        pixels = np.array(im.resize(network_size, Image.Resampling.BICUBIC), dtype=np.float32) / 255
-        pixels = (pixels - np.array([.485, .456, .406], dtype=np.float32)) / np.array([.229, .224, .225], dtype=np.float32)
-        depth = session.run(None, {name: pixels.transpose(2, 0, 1)[None].copy()})[0].squeeze()
-        near, far = np.percentile(depth, [98, 2])
-        depth = np.clip((depth - far) / max(1e-6, near - far), 0, 1)
-        depth_image = Image.fromarray(np.round(depth * 255).astype(np.uint8)).resize(im.size, Image.Resampling.BILINEAR)
-        im.save(ASSETS / 'images' / 'archival' / f'{scene_id}.jpg', quality=93)
-        depth_image.save(ASSETS / 'images' / 'depth' / f'{scene_id}-depth.png')
-        entry = {key: value for key, value in scene.items() if key != 'filename'}
-        entries.append({**entry, 'image': f'assets/images/archival/{scene_id}.jpg', 'depth': f'assets/images/depth/{scene_id}-depth.png', 'width': width, 'height': height})
-        print(f'{scene["title"]}: {width}×{height}, depth generated using model', flush=True)
-    return entries
+    model = load_depth_model(MODELS / 'depth.onnx')
+    return [prepare_scene(scene, ASSETS, RAW_PHOTOS, model) for scene in MANIFEST['scenes']]
 
 
 if __name__ == '__main__':

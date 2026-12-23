@@ -9,7 +9,8 @@ Open `demo.html` in Chrome, Edge, or Firefox. This portable build embeds the pro
 1. Select **Begin** on the welcome screen.
 2. Click a sound tile to preview it, then click **Select**. Three selections automatically create a 30-second postcard. **Rearrange** creates a fresh take with the same recordings. Optional mix details provide a visual timeline, the Quiet, Layered and Changing styles, and WAV export.
 3. Select **Continue** and choose a city and decade with the arrow buttons. The current archive scenes cover early twentieth-century Rochester and Prishtina. Other city/decade choices show a preparation screen until their reconstructions are available.
-4. In the existing gallery, drag a scene, use the arrow keys and zoom, or switch to the archival photograph while listening to the postcard. Leave an optional reflection, saved locally on your device.
+4. Rochester’s default 1900s entry opens the 1904 Genesee River scene. The four-scene tour also visits Kodak’s State Street buildings, the old Prishtina bazaar and the street near Prishtina’s clock tower. Your postcard continues as you move between cities. Choose **Reflect** if you want to leave a note on this device.
+5. In the viewer, use the arrows or drag to look around, `+`/`−` to zoom, and `Home` to reset. `Enter` moves forward and `Shift`+`Enter` goes back. **Fullscreen** starts in a filled view; **Fit scene** gives a wider overview of the original composition. **Show original** switches to the archival scan. `Escape` leaves fullscreen first, then returns to the place menu.
 
 The first three screens follow the supplied Canva layouts. Their background images were recreated from the design exports and the bundled typefaces are Dancing Script and DM Sans. The original 20 sound tiles are joined by two additional recordings available through **More sounds**.
 
@@ -30,18 +31,21 @@ somewhere-like-home/
 │   │   │   ├── arrangement.js     # Sound selection, scheduling, DSP, WAV encoding
 │   │   │   └── mixer.js           # Web Audio playback, preview, pause, volume
 │   │   └── gallery/
-│   │       └── gallery.js         # WebGL depth-based rendering and camera controls
+│   │       ├── camera.js          # Testable framing, pan limits and depth offsets
+│   │       └── gallery.js         # WebGL rendering, viewer controls and fullscreen
 │   └── assets/
 │       ├── ui/                    # Full-screen background artwork
 │       ├── fonts/                 # Local typefaces and their licenses
 │       ├── sounds/                # Processed PCM WAVs used by the app
 │       ├── images/
 │       │   ├── archival/          # Display photographs
-│       │   └── depth/             # AI-estimated depth maps
+│       │   ├── depth/             # AI-estimated depth maps
+│       │   └── reconstructions/   # Hand-guided color studies
 │       └── catalog.js             # Generated media metadata and audio analysis
 ├── pipeline/
 │   ├── download_assets.py         # Downloads the reference media and model weights
-│   └── prepare_assets.py          # Audio preparation, YAMNet and Depth Anything
+│   ├── prepare_assets.py          # Full media build, including YAMNet audio
+│   └── prepare_gallery.py         # Gallery-only depth inference, color and catalog
 ├── data/
 │   ├── manifest.json              # Editable list of sounds, scenes, credits
 │   ├── raw/
@@ -86,7 +90,7 @@ Open `http://127.0.0.1:8765/`. The source files can be edited and the page refre
 | Command | Purpose |
 | --- | --- |
 | `npm run dev` | Start the local frontend server |
-| `npm test` | Verify the sound planner and renderer |
+| `npm test` | Verify audio arrangement, audio rendering and gallery camera geometry |
 | `npm run examples` | Generate the three comparison WAVs |
 | `npm run build` | Rebuild `demo.html` from the source application |
 
@@ -103,7 +107,7 @@ npm run examples
 npm run build
 ```
 
-The original reference photos, recordings and models are currently present in the local `data/` folders. Git excludes the raw source media, model weights, virtual environment and package caches. Keep source/rights information in the manifest and `data/credits/`. The small processed assets and portable demo are included so a collaborator can run the frontend immediately.
+Downloaded originals and model weights live in `data/`. Git excludes the raw source media, model weights, virtual environment and package caches. Keep source/rights information in the manifest and `data/credits/`. The processed assets and portable demo are included so a collaborator can run the frontend immediately.
 
 ## Technical architecture
 
@@ -113,7 +117,26 @@ Python runs YAMNet on each recording and extracts its label confidence over time
 
 ### Gallery pipeline
 
-Python runs Depth Anything V2 Small against each source photograph and saves the relative depth map. `gallery.js` uses WebGL to map the photograph to a subdivided mesh and translate the viewpoint. The current photographs are early twentieth-century examples. Luke's chosen scenes can be added through the asset manifest as they are collected.
+Python runs Depth Anything V2 Small against each source photograph and saves the relative inverse-depth map. `gallery.js` uses WebGL to map the photograph to a mesh. Moving the view shifts nearer parts of that mesh a little more than faraway parts. The math in `camera.js` separates the view movement from that depth offset: the available pan depends on what sits outside the current frame at each window size and zoom level.
+
+All four scenes have hand-guided color masks that preserve the source photograph’s light and dark detail. The depth map helps separate foreground subjects from the sky, and the same crop is applied to the colorized photo and the depth mesh to avoid warping scan borders. The two Prishtina scenes use the original-resolution archive uploads. The palette is an estimate; the renderer explores the source image and does not invent scenery outside the photograph or reconstruct surfaces behind objects. A true panorama would need archival views covering adjoining angles or a separately labeled interpretation of the missing areas.
+
+To regenerate and test the color studies from the checked-in assets without downloading models or preparing audio:
+
+```powershell
+.\.venv\Scripts\python.exe pipeline/prepare_gallery.py
+.\.venv\Scripts\python.exe -m unittest discover -s tests -p test_gallery_assets.py
+npm run build
+```
+
+To regenerate depth for one scene from raw media, with the Python requirements installed:
+
+```powershell
+.\.venv\Scripts\python.exe pipeline/download_assets.py --gallery
+.\.venv\Scripts\python.exe pipeline/prepare_gallery.py --from-raw --scene rochester-river
+```
+
+Omit `--scene` to rebuild every gallery scene. Scene credits and crop settings are in `data/manifest.json`; the current mask guides are in `pipeline/prepare_gallery.py`. The gallery-only build updates scene metadata without rerunning YAMNet or changing the audio catalog.
 
 The gallery and sound engine are separate from application navigation, so future fullscreen desktop and VR interfaces can build on the existing media and algorithms.
 
