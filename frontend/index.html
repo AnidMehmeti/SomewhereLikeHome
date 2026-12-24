@@ -41,7 +41,8 @@
         <button id="places-back" class="flow-back" type="button">Back</button>
         <button id="places-play" class="flow-back flow-audio" type="button">Pause postcard</button>
         <div class="city-choice"><button id="previous-city" type="button" class="circle-button city-arrow" aria-label="Previous city"><span class="chevron left"></span></button><div id="chosen-city" class="script-title city-name" aria-live="polite">Rochester</div><button id="next-city" type="button" class="circle-button city-arrow" aria-label="Next city"><span class="chevron right"></span></button></div>
-        <div class="era-choice"><button id="previous-era" type="button" class="circle-button era-arrow" aria-label="Previous era"><span class="chevron left"></span></button><div id="chosen-era" class="era-name" aria-live="polite">1980s</div><button id="next-era" type="button" class="circle-button era-arrow" aria-label="Next era"><span class="chevron right"></span></button></div>
+        <div class="era-choice"><button id="previous-era" type="button" class="circle-button era-arrow" aria-label="Previous era"><span class="chevron left"></span></button><div id="chosen-era" class="era-name" aria-live="polite">1900s</div><button id="next-era" type="button" class="circle-button era-arrow" aria-label="Next era"><span class="chevron right"></span></button></div>
+        <p id="era-availability" class="era-availability" aria-live="polite"></p>
         <button id="continue-gallery" class="pill-button teal city-continue" type="button">Continue</button>
       </div>
     </section>
@@ -49,21 +50,40 @@
     <section id="pending" class="experience-screen city-screen" aria-labelledby="pending-title" hidden>
       <div class="experience-stage city-stage pending-stage">
         <button id="pending-play" class="flow-back flow-audio" type="button">Pause postcard</button>
-        <div class="pending-content"><h1 id="pending-title" class="script-title" tabindex="-1"></h1><p id="pending-era"></p><p>The reconstruction for this place and period is being prepared.</p><button id="pending-back" class="pill-button teal" type="button">Choose another</button><button id="sample-gallery" class="text-button" type="button" hidden>View the existing gallery</button></div>
+        <div class="pending-content"><h1 id="pending-title" class="script-title" tabindex="-1"></h1><p id="pending-era"></p><p>No archival scene is available for this place and period yet.</p><button id="pending-back" class="pill-button teal" type="button">Choose another</button><button id="sample-gallery" class="text-button" type="button">Explore available scenes</button></div>
       </div>
     </section>
 
     <section id="gallery" class="page gallery-page" hidden>
       <div class="gallery-intro"><div><p class="eyebrow">Somewhere in time</p><h1 id="gallery-heading" tabindex="-1">Take home <em>with you.</em></h1><p>Explore a place while your postcard plays.</p></div><div class="gallery-intro-controls"><button id="back-places" class="outline-button">Change place</button><button id="back-sounds" class="outline-button">Change sounds</button><button id="gallery-play" class="outline-button">Play postcard</button></div></div>
       <div class="gallery-workspace">
-        <div class="gallery-main">
-          <div class="viewer-heading"><div><p id="scene-city" class="eyebrow"></p><h2 id="scene-title"></h2></div><span id="scene-date" class="scene-date"></span></div>
-          <div class="viewer" id="viewer" tabindex="0" role="group" aria-label="Interactive photograph. Use arrow keys to shift the viewpoint, plus and minus to zoom, and Home to reset.">
-            <img id="scene-image" alt="" draggable="false">
-            <canvas id="scene-canvas" aria-hidden="true"></canvas>
-            <div class="view-overlays"><span id="view-mode">2.5D view</span><span id="view-hint">Drag to look around · Scroll to zoom</span></div>
+        <div id="gallery-stage" class="gallery-main">
+          <div class="viewer-heading">
+            <div><p id="scene-city" class="eyebrow"></p><h2 id="scene-title"></h2></div>
+            <div class="scene-meta"><span id="scene-date" class="scene-date"></span><span id="tour-progress" aria-live="polite"></span></div>
           </div>
-          <div class="view-controls"><div class="depth-control"><label for="depth-strength">Depth</label><input type="range" id="depth-strength" min="0" max="100" value="75" aria-label="Depth effect strength"></div><button id="toggle-original" class="outline-button">Show original</button><button id="reset-view" class="outline-button">Reset view</button></div>
+          <div class="viewer" id="viewer" tabindex="0" role="group" aria-labelledby="scene-title" aria-describedby="scene-description view-mode view-hint">
+            <img id="scene-image" alt="" draggable="false">
+            <canvas id="scene-canvas" aria-hidden="true" hidden></canvas>
+            <div class="view-overlays"><span id="view-mode" aria-live="polite">Archival photograph</span><span id="view-hint">Enter: next scene · Shift+Enter: previous</span></div>
+          </div>
+          <div class="view-controls">
+            <div class="view-tools" role="group" aria-label="View controls">
+              <button id="toggle-original" class="outline-button" type="button" disabled>Show original</button>
+              <button id="toggle-framing" class="outline-button" type="button" disabled>Fill view</button>
+              <button id="zoom-out" class="outline-button zoom-step" type="button" title="Zoom out" aria-label="Zoom out" disabled>−</button>
+              <button id="zoom-in" class="outline-button zoom-step" type="button" title="Zoom in" aria-label="Zoom in" disabled>+</button>
+              <button id="reset-view" class="outline-button" type="button" disabled>Reset view</button>
+              <details class="depth-options"><summary>Depth</summary><label class="sr-only" for="depth-strength">Depth effect strength</label><input type="range" id="depth-strength" min="0" max="100" value="75"></details>
+            </div>
+            <div class="tour-tools" role="group" aria-label="Tour and sound controls">
+              <button id="gallery-stage-play" class="outline-button" type="button">Play postcard</button>
+              <button id="previous-scene" class="outline-button" type="button">Previous scene</button>
+              <button id="next-scene" class="outline-button" type="button">Next scene</button>
+              <button id="gallery-reflect" class="outline-button" type="button">Reflect</button>
+              <button id="toggle-fullscreen" class="outline-button" type="button">Fullscreen</button>
+            </div>
+          </div>
           <p id="scene-description" class="scene-description"></p><p id="scene-credit" class="scene-credit"></p>
         </div>
         <aside class="gallery-sidebar">
@@ -76,6 +96,7 @@
       </div>
     </section>
   </main>
+  <dialog id="gallery-fullscreen" aria-label="Fullscreen gallery"></dialog>
   <footer id="gallery-footer" hidden><div>Somewhere Like Home <span>·</span> Browser prototype</div><div class="footer-controls"><button id="gallery-audio-settings" class="text-button">Audio settings</button><button id="credits-button" class="text-button">Sources & method</button></div></footer>
   <dialog id="mix-dialog" class="dark-dialog"><div class="dialog-title"><h2>Your sound postcard</h2><button id="close-mix" class="outline-button" type="button">Close</button></div><div id="mix-result" class="mix-result"><div class="mix-heading"><h3>30-second soundscape</h3><span class="mix-mode" id="mix-mode"></span></div><div id="mix-variants" class="mix-variants" aria-label="Sound postcard arrangements"></div><p id="variant-description" class="variant-description"></p><div id="timeline" class="timeline" aria-label="Arrangement of selected sounds"></div><div class="time-labels" aria-hidden="true"><span>0:00</span><span>0:15</span><span>0:30</span></div><div class="mix-controls"><button id="play-mix" class="outline-button" type="button">Play postcard</button><button id="download-mix" class="text-button" type="button">Save WAV</button></div></div></dialog>
   <dialog id="audio-dialog" class="dark-dialog"><div class="dialog-title"><h2>Audio settings</h2><button id="close-audio" class="outline-button" type="button">Close</button></div><div class="audio-options"><label for="volume">Volume</label><input id="volume" type="range" min="0" max="100" value="55"><button id="mute" class="outline-button" aria-pressed="false">Mute</button><button id="sound-credits" class="text-button">Sources & method</button></div></dialog>
@@ -85,6 +106,7 @@
   <script src="assets/catalog.js"></script>
   <script src="js/audio/arrangement.js"></script>
   <script src="js/audio/mixer.js"></script>
+  <script src="js/gallery/camera.js"></script>
   <script src="js/gallery/gallery.js"></script>
   <script src="js/app.js"></script>
 </body>

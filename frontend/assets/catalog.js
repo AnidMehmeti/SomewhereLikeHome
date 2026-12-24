@@ -5462,9 +5462,19 @@ window.HOME_CATALOG = {
       "city": "Rochester",
       "title": "Eastman Kodak, State Street",
       "date": "1900–1910",
-      "description": "The early Eastman Kodak offices and factory on State Street, with a broad street in the foreground and large industrial buildings behind.",
+      "description": "Horse-drawn traffic shares the track-lined State Street below the early Eastman Kodak offices and factory. Rows of deep-set windows rise above the sidewalk.",
       "credit": "Detroit Publishing Company, Library of Congress · no known restrictions on publication",
       "source": "https://www.loc.gov/item/2016814734/",
+      "reconstruction": {
+        "image": "assets/images/reconstructions/rochester-kodak.jpg",
+        "crop": [
+          0.082,
+          0.074,
+          0.955,
+          0.905
+        ],
+        "startY": 0.16
+      },
       "image": "assets/images/archival/rochester-kodak.jpg",
       "depth": "assets/images/depth/rochester-kodak-depth.png",
       "width": 1024,
@@ -5475,9 +5485,19 @@ window.HOME_CATALOG = {
       "city": "Rochester",
       "title": "Main Street and the Genesee",
       "date": "1904",
-      "description": "A view across the Genesee River toward the cluster of buildings near Main Street, showing the historic industrial waterfront.",
+      "description": "Shallow rapids fill the foreground. Brick mills line the left bank, and rows of buildings stand on piers above the Genesee River where Main Street crosses it.",
       "credit": "Detroit Publishing Company, Library of Congress · public domain",
       "source": "https://www.loc.gov/item/2016804099/",
+      "reconstruction": {
+        "image": "assets/images/reconstructions/rochester-river.jpg",
+        "crop": [
+          0.028,
+          0.043,
+          0.968,
+          0.902
+        ],
+        "featured": true
+      },
       "image": "assets/images/archival/rochester-river.jpg",
       "depth": "assets/images/depth/rochester-river-depth.png",
       "width": 1024,
@@ -5488,26 +5508,47 @@ window.HOME_CATALOG = {
       "city": "Prishtina",
       "title": "The old bazaar",
       "date": "c. 1924",
-      "description": "A historic view of the old bazaar, with buildings and the street forming layers of depth across the photograph.",
+      "description": "Seen from above, rows of market roofs and narrow lanes fan out around taller buildings, minarets and clusters of trees.",
       "credit": "Unknown photographer, Municipality of Prishtina via Wikimedia Commons · CC0",
       "source": "https://commons.wikimedia.org/wiki/File:Prishtina_1924.jpg",
+      "reconstruction": {
+        "image": "assets/images/reconstructions/prishtina-bazaar.jpg",
+        "crop": [
+          0.009,
+          0.009,
+          0.991,
+          0.991
+        ],
+        "depthScale": 0.55
+      },
       "image": "assets/images/archival/prishtina-bazaar.jpg",
       "depth": "assets/images/depth/prishtina-bazaar-depth.png",
-      "width": 960,
-      "height": 568
+      "width": 1024,
+      "height": 606
     },
     {
       "id": "prishtina-street",
       "city": "Prishtina",
       "title": "Street near the clock tower",
       "date": "1933",
-      "description": "A street scene looking toward the Imperial Mosque and its nearby clock tower in old Prishtina.",
+      "description": "People stand and walk along a broad street. The Imperial Mosque and its tall minaret rise to the left, while the clock tower appears above low roofs ahead.",
       "credit": "Karl König, Austrian National Library via Wikimedia Commons · public domain attribution",
       "source": "https://commons.wikimedia.org/wiki/File:Pristina_1933_Karl_Konig.jpg",
+      "reconstruction": {
+        "image": "assets/images/reconstructions/prishtina-street.jpg",
+        "crop": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "depthScale": 0.75,
+        "startY": 0.3
+      },
       "image": "assets/images/archival/prishtina-street.jpg",
       "depth": "assets/images/depth/prishtina-street-depth.png",
-      "width": 330,
-      "height": 239
+      "width": 800,
+      "height": 580
     }
   ],
   "audioModel": "YAMNet",

@@ -1,4 +1,5 @@
 """Download the reference recordings, archive photographs, and pretrained models."""
+import argparse
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -11,8 +12,8 @@ ESC_URL = 'https://raw.githubusercontent.com/karolpiczak/ESC-50/master/'
 SOURCES = {
     'raw/photos/rochester-kodak.jpg': 'https://cdn.loc.gov/service/pnp/det/4a20000/4a23000/4a23000/4a23082v.jpg',
     'raw/photos/rochester-river.jpg': 'https://cdn.loc.gov/service/pnp/det/4a10000/4a12000/4a12100/4a12122v.jpg',
-    'raw/photos/prishtina-bazaar.jpg': 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Prishtina_1924.jpg/960px-Prishtina_1924.jpg',
-    'raw/photos/prishtina-street.jpg': 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Pristina_1933_Karl_Konig.jpg/330px-Pristina_1933_Karl_Konig.jpg',
+    'raw/photos/prishtina-bazaar-full.jpg': 'https://upload.wikimedia.org/wikipedia/commons/4/43/Prishtina_1924.jpg',
+    'raw/photos/prishtina-street-full.jpg': 'https://upload.wikimedia.org/wikipedia/commons/d/db/Pristina_1933_Karl_Konig.jpg',
     'raw/audio/rain.ogg': 'https://upload.wikimedia.org/wikipedia/commons/3/3d/Rain.ogg',
     'raw/audio/steps.ogg': 'https://upload.wikimedia.org/wikipedia/commons/1/10/Forest_track.ogg',
     'raw/audio/birds-esc.wav': ESC_URL + 'audio/1-100038-A-14.wav',
@@ -61,8 +62,15 @@ def download(item):
 
 
 if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--gallery', action='store_true', help='Download only archive photos and the depth model')
+    args = parser.parse_args()
+    sources = (
+        [(name, url) for name, url in SOURCES.items() if name.startswith('raw/photos/') or name == 'models/depth.onnx']
+        if args.gallery else list(SOURCES.items())
+    )
     with ThreadPoolExecutor(max_workers=2) as workers:
-        results = list(workers.map(download, SOURCES.items()))
+        results = list(workers.map(download, sources))
     for message, _ in results:
         print(message, flush=True)
     if not all(success for _, success in results):
