@@ -2,6 +2,7 @@
   const arrangement = window.HomeArrangement;
   const clamp = (x, lo, hi) => Math.min(hi, Math.max(lo, x));
   let context, master, preview, player, mixBuffer, mixPCM;
+  let background, car, passing, passStart, passOffset;
   let volume = .55, muted = false, pausedAt = 0, startedAt = 0;
   let previewSequence = 0;
   const recordings = new Map();
@@ -48,7 +49,7 @@
     const buffer = audioBuffer([recording.data], recording.sampleRate);
     const source = context.createBufferSource(), gain = context.createGain();
     source.buffer = buffer;
-    const targetGain = Math.min(1, .11 / Math.max(.02, sound.rms));
+    const targetGain = (sound.level ?? 1) * Math.min(1, .11 / Math.max(.02, sound.rms));
     source.connect(gain).connect(master);
     const duration = Math.min(buffer.duration, 8);
     const now = context.currentTime;
@@ -69,17 +70,61 @@
     const sources = new Map(tracks.map((track,index)=>[track.sound.id,audio[index]]));
     mixPCM = arrangement.render(tracks,sources);
     mixBuffer = audioBuffer(mixPCM.channels,mixPCM.sampleRate);
+    car = sources.get('car');
+    background = null;
+    if (car) {
+      const other = arrangement.render(tracks.filter(track => track.sound.id !== 'car'), sources);
+      background = audioBuffer(other.channels, other.sampleRate);
+    }
     pausedAt = 0;
     return tracks;
   }
 
+  // The recording's loudest passage spans roughly 5 to 6 seconds.
+  // on their existing timeline and follow the video clock for this cue alone.
+  function syncCar(video, peakTime) {
+    if (!car || !player) return;
+    const active = video && Number.isFinite(peakTime) && video.duration > 0;
+    const now = context.currentTime;
+    if (passing) {
+      const predicted = (passOffset + now - passStart) % passing.loopEnd;
+      if (active && Math.abs(predicted - video.currentTime) < .09) return;
+      passing.stop();
+      passing = null;
+    }
+    player.gain.gain.setTargetAtTime(active ? 0 : 1, now, .012);
+    player.backgroundGain.gain.setTargetAtTime(active ? 1 : 0, now, .012);
+    if (!active) return;
+    const length = Math.round(video.duration * car.sampleRate);
+    const samples = new Float32Array(length);
+    const start = Math.round((peakTime - 5.65) * car.sampleRate);
+    for (let i = Math.max(0, start); i < length && i - start < car.data.length; i++) {
+      const fade = Math.min(1, (length - i) / (.45 * car.sampleRate));
+      const distance = Math.abs(i / car.sampleRate - peakTime);
+      const proximity = 1 / (1 + distance * distance * 0.8);
+      samples[i] = car.data[i - start] * fade * (1.1 + proximity);
+    }
+    passing = context.createBufferSource();
+    passing.buffer = audioBuffer([samples], car.sampleRate);
+    passing.loop = true;
+    passing.loopEnd = passing.buffer.duration;
+    passing.connect(master);
+    passOffset = video.currentTime;
+    passStart = now;
+    passing.start(now, passOffset % passing.loopEnd);
+  }
+
   function stop() {
+    syncCar(null);
+    if (player?.background) player.background.stop();
     if (player) { player.onended = null; try { player.stop(); } catch {} player = null; }
     pausedAt = 0;
   }
 
   function pause() {
     if (player && context && mixBuffer) {
+      syncCar(null);
+      if (player.background) player.background.stop();
       pausedAt = (pausedAt + context.currentTime - startedAt) % mixBuffer.duration;
       try { player.stop(); } catch {} player = null;
     }
@@ -89,7 +134,18 @@
     await ensureContext(); stopPreview();
     if (!mixBuffer || player) return;
     player = context.createBufferSource(); player.buffer = mixBuffer; player.loop = true;
-    player.connect(master); startedAt = context.currentTime;
+    player.gain = context.createGain();
+    player.connect(player.gain).connect(master);
+    startedAt = context.currentTime;
+    if (background) {
+      player.background = context.createBufferSource();
+      player.background.buffer = background;
+      player.background.loop = true;
+      player.backgroundGain = context.createGain();
+      player.backgroundGain.gain.value = 0;
+      player.background.connect(player.backgroundGain).connect(master);
+      player.background.start(startedAt, pausedAt % background.duration);
+    }
     player.start(startedAt, pausedAt % mixBuffer.duration);
   }
 
@@ -102,5 +158,5 @@
     return mixPCM ? new Blob([arrangement.encodeWav(mixPCM)],{type:'audio/wav'}) : null;
   }
 
-  window.HomeMixer = {audition, stopPreview, create, play, pause, stop, changeVolume, wav, isPlaying: () => Boolean(player), hasMix: () => Boolean(mixBuffer), plan:arrangement.plan};
+  window.HomeMixer = {audition, stopPreview, create, play, pause, stop, syncCar, changeVolume, wav, isPlaying: () => Boolean(player), hasMix: () => Boolean(mixBuffer), plan:arrangement.plan};
 })();

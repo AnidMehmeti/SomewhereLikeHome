@@ -6,7 +6,7 @@ import os
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageDraw, ImageFilter, ImageOps
 
 ROOT = Path(__file__).resolve().parents[1]
 # Polygon guides follow visible boundaries on each reference scan and scale
@@ -139,24 +139,27 @@ def estimate_depth(image, session):
 
 def prepare_scene(scene, assets, raw_photos=None, model=None):
     scene_id = scene["id"]
-    original_path = assets / "images" / "archival" / f"{scene_id}.jpg"
-    depth_path = assets / "images" / "depth" / f"{scene_id}-depth.png"
+    # Photo-only entries need a single browser image and a compact depth map.
+    study = scene.get("reconstruction")
+    original_path = assets / "images" / "archival" / (scene_id + (".jpg" if study else ".webp"))
+    depth_path = assets / "images" / "depth" / (scene_id + ("-depth.png" if study else "-depth.webp"))
     if model is not None:
         with Image.open(raw_photos / scene["filename"]) as source:
-            original = source.convert("RGB")
-        original.thumbnail((1440, 1080))
+            source.draft("RGB", (1700, 1280))
+            original = ImageOps.exif_transpose(source).convert("RGB")
+        original.thumbnail((1440, 1080) if study else (1680, 1260))
         depth = estimate_depth(original, model)
         original_path.parent.mkdir(parents=True, exist_ok=True)
         depth_path.parent.mkdir(parents=True, exist_ok=True)
-        original.save(original_path, quality=93)
-        depth.save(depth_path)
+        original.save(original_path, quality=93 if study else 86)
+        depth.save(depth_path, quality=90)
 
     with Image.open(original_path) as image, Image.open(depth_path) as depth:
         if image.size != depth.size:
             raise ValueError(f"{scene_id}: the scan and depth map must have matching dimensions")
         width, height = image.size
         prepare_reconstruction(scene, assets, image, depth)
-    entry = {key: value for key, value in scene.items() if key != "filename"}
+    entry = {key: value for key, value in scene.items() if key not in {"filename", "download"}}
     return {
         **entry,
         "image": original_path.relative_to(assets.parent).as_posix(),

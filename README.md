@@ -8,11 +8,14 @@ Open `demo.html` in Chrome, Edge, or Firefox. This portable build embeds the pro
 
 1. Select **Begin** on the welcome screen.
 2. Click a sound tile to preview it, then click **Select**. Three selections automatically create a 30-second postcard. **Rearrange** creates a fresh take with the same recordings. Optional mix details provide a visual timeline, the Quiet, Layered and Changing styles, and WAV export.
-3. Select **Continue** and choose a city and decade with the arrow buttons. The current archive scenes cover early twentieth-century Rochester and Prishtina. Other city/decade choices show a preparation screen until their reconstructions are available.
-4. Rochester’s default 1900s entry opens the 1904 Genesee River scene. The four-scene tour also visits Kodak’s State Street buildings, the old Prishtina bazaar and the street near Prishtina’s clock tower. Your postcard continues as you move between cities. Choose **Reflect** if you want to leave a note on this device.
-5. In the viewer, use the arrows or drag to look around, `+`/`−` to zoom, and `Home` to reset. `Enter` moves forward and `Shift`+`Enter` goes back. **Fullscreen** starts in a filled view; **Fit scene** gives a wider overview of the original composition. **Show original** switches to the archival scan. `Escape` leaves fullscreen first, then returns to the place menu.
+3. Select **Continue** and choose a city and decade. **All eras** considers photos from every decade in that city. **Preview** shows up to five photos matched to the three sounds. Choose **Try other sounds**, replace one or more sounds and press **Continue** to compare the two sets of photos side by side for the same city and period. The comparison lasts until you return home.
+4. Select **Start tour** in the preview or **Continue** on the city screen for fullscreen. If the browser restricts fullscreen, the photograph fills the window. **Details** explains which sounds match the scene and lets you switch to all photos in the chosen period in chronological order. Choosing another city in **Details** searches across its eras.
+5. Look around with the side arrows, keyboard arrows or dragging. **Pause** controls the postcard, **Show still** switches a moving scene to its interactive photo, and **Next** advances the tour. When the photo has focus, use `Enter` to advance and `Shift+Enter` to go back. **Details** includes the description, credits, scene list, zoom, framing and depth controls.
+6. Select **Finish** on the last scene to pause the postcard and optionally write a reflection. **Gallery** returns to the last scene. **Save & finish** stores the note in this browser. Both saving and skipping reset the visit and return to Home.
 
-The first three screens follow the supplied Canva layouts. Their background images were recreated from the design exports and the bundled typefaces are Dancing Script and DM Sans. The original 20 sound tiles are joined by two additional recordings available through **More sounds**.
+South Wedge uses the Vidu clip. When Car passing is selected, its loudest moment lands at 8.5 seconds on each loop. The other sounds continue on the postcard timeline.
+
+The first three screens follow the supplied Canva layouts. Their background images were recreated from the design exports and the bundled typefaces are Dancing Script and DM Sans. The 20 tiles contain outdoor sounds. Personal choices travel with the visitor and are not historical audio from the scene. See [the photo index](data/GALLERY.md) for locations, dates and source links.
 
 Three ready-made listening examples using rain, birdsong, and bells are included in `examples/`.
 
@@ -31,6 +34,7 @@ somewhere-like-home/
 │   │   │   ├── arrangement.js     # Sound selection, scheduling, DSP, WAV encoding
 │   │   │   └── mixer.js           # Web Audio playback, preview, pause, volume
 │   │   └── gallery/
+│   │       ├── library.js         # City and decade filtering, sound matching
 │   │       ├── camera.js          # Testable framing, pan limits and depth offsets
 │   │       └── gallery.js         # WebGL rendering, viewer controls and fullscreen
 │   └── assets/
@@ -90,13 +94,13 @@ Open `http://127.0.0.1:8765/`. The source files can be edited and the page refre
 | Command | Purpose |
 | --- | --- |
 | `npm run dev` | Start the local frontend server |
-| `npm test` | Verify audio arrangement, audio rendering and gallery camera geometry |
+| `npm test` | Verify audio arrangement and rendering, gallery camera geometry and scene matching |
 | `npm run examples` | Generate the three comparison WAVs |
 | `npm run build` | Rebuild `demo.html` from the source application |
 
 ## Add photographs or sound recordings
 
-Put raw audio files into `data/raw/audio/` and raw photographs into `data/raw/photos/`. Add or update their entries in `data/manifest.json`. Each sound has a filename, display name, description, `bed` or `event` mode, and source credit. Each scene has a filename, city, title, era, description, and credit. The asset pipeline produces the frontend WAVs, photographs, depth maps and `catalog.js` from that manifest. The `soundSlots` list in `frontend/js/app.js` defines the main grid's order and label, and additional recordings are listed under More sounds.
+Put raw audio files into `data/raw/audio/` and raw photographs into `data/raw/photos/`. Add or update their entries in `data/manifest.json`. Each sound has a filename, display name, description, `bed` or `event` mode, and source credit. Each scene has a filename, city, title, era, description, and credit. The asset pipeline produces the frontend WAVs, photographs, depth maps and `catalog.js` from that manifest. The first 20 sounds in the manifest form the grid. Additional recordings appear under More sounds. A sound can set start in seconds and level as a playback multiplier. A scene needs a four-digit year or year range in date. The optional download field gives the source media URL.
 
 To retrieve the demo's reference media and model weights on another machine, or regenerate the media after editing the manifest:
 
@@ -115,11 +119,17 @@ Downloaded originals and model weights live in `data/`. Git excludes the raw sou
 
 Python runs YAMNet on each recording and extracts its label confidence over time, RMS envelope and spectral energy. `arrangement.js` uses those AI-derived features to choose excerpts and evaluate many seeded schedules. Each schedule has variable durations, timing, overlapping events, fading ambience passages and changing pan. The renderer mixes all samples into a 30-second, stereo buffer. `mixer.js` plays and exports that buffer through the visitor interface. The example generation script uses the exact same planner and renderer as the app.
 
+### Matching photos to sounds
+
+For each photo in `data/manifest.json`, list the sound IDs that best describe the setting in `soundTags` and plausible background sounds in `ambientTags`. Use each ID once per photo. For example, a café entrance might have `cafe` as a direct match and `steps` as a background sound.
+
+In the selected city and period, each direct match earns three points and each background match earns one. When the visitor selects Waves on shore or Running water and photos with those tags exist, the tour stays with those water scenes. The preview keeps up to five photos scoring at least half the best score. If no tags match, the full tour is available. Rearranging the same three recordings leaves the picks unchanged.
+
 ### Gallery pipeline
 
 Python runs Depth Anything V2 Small against each source photograph and saves the relative inverse-depth map. `gallery.js` uses WebGL to map the photograph to a mesh. Moving the view shifts nearer parts of that mesh a little more than faraway parts. The math in `camera.js` separates the view movement from that depth offset: the available pan depends on what sits outside the current frame at each window size and zoom level.
 
-All four scenes have hand-guided color masks that preserve the source photograph’s light and dark detail. The depth map helps separate foreground subjects from the sky, and the same crop is applied to the colorized photo and the depth mesh to avoid warping scan borders. The two Prishtina scenes use the original-resolution archive uploads. The palette is an estimate; the renderer explores the source image and does not invent scenery outside the photograph or reconstruct surfaces behind objects. A true panorama would need archival views covering adjoining angles or a separately labeled interpretation of the missing areas.
+New scenes use the source photograph in its original tones and a matching depth map, both compressed as WebP. The four original scenes have hand-guided color masks that preserve the source photograph’s light and dark detail. The depth map helps separate foreground subjects from the sky, and the same crop is applied to the colorized photo and the depth mesh to avoid warping scan borders. The two Prishtina studies use the original-resolution archive uploads. The palette is an estimate; the renderer explores the source image and does not invent scenery outside the photograph or reconstruct surfaces behind objects. A true panorama would need archival views covering adjoining angles or a separately labeled interpretation of the missing areas.
 
 To regenerate and test the color studies from the checked-in assets without downloading models or preparing audio:
 

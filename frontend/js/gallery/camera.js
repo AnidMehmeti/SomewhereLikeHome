@@ -5,7 +5,7 @@
     const ratio = sceneAspect / viewportAspect;
     const clip = fill ? [1, 1] : [Math.min(1, ratio), Math.min(1, 1 / ratio)];
     const base = fill ? [Math.max(1, ratio), Math.max(1, 1 / ratio)] : clip;
-    const extent = base.map(value => value * (fill ? 1.045 : 1.10) * clamp(zoom, 1, 1.65));
+    const extent = base.map(value => value * (fill ? 1.14 : 1.10) * clamp(zoom, 1, 1.65));
     const aim = [x, y].map(value => clamp(value, -1, 1));
     const travel = extent.map((value, axis) => Math.max(0, value - clip[axis]));
     const pan = travel.map((value, axis) => value * aim[axis]);
