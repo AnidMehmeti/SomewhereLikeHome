@@ -97,7 +97,7 @@
     if (!active) return;
     const length = Math.round(video.duration * car.sampleRate);
     const samples = new Float32Array(length);
-    const start = Math.round((peakTime - 5.65) * car.sampleRate);
+    const start = Math.round((peakTime - 5.8) * car.sampleRate);
     for (let i = Math.max(0, start); i < length && i - start < car.data.length; i++) {
       const fade = Math.min(1, (length - i) / (.45 * car.sampleRate));
       const distance = Math.abs(i / car.sampleRate - peakTime);
