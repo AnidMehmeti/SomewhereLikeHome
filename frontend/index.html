@@ -41,6 +41,9 @@
         <h1 class="sr-only" id="places-title" tabindex="-1">Choose a city and era</h1>
         <button id="places-back" class="flow-back" type="button">Change sounds</button>
         <button id="places-play" class="flow-back flow-audio" type="button">Pause postcard</button>
+        <button id="browse-campus-cities" class="campus-entry" type="button" aria-haspopup="dialog">
+          <span class="campus-entry-icon" aria-hidden="true"></span>RIT campus cities
+        </button>
         <div class="city-choice"><button id="previous-city" type="button" class="circle-button city-arrow" aria-label="Previous city"><span class="chevron left"></span></button><div id="chosen-city" class="script-title city-name" aria-live="polite">Rochester</div><button id="next-city" type="button" class="circle-button city-arrow" aria-label="Next city"><span class="chevron right"></span></button></div>
         <div class="era-choice"><button id="previous-era" type="button" class="circle-button era-arrow" aria-label="Previous era"><span class="chevron left"></span></button><div id="chosen-era" class="era-name" aria-live="polite">All eras</div><button id="next-era" type="button" class="circle-button era-arrow" aria-label="Next era"><span class="chevron right"></span></button></div>
         <div class="tour-choice">
@@ -128,6 +131,17 @@
   <dialog id="audio-dialog" class="dark-dialog"><div class="dialog-title"><h2>Audio settings</h2><button id="close-audio" class="outline-button" type="button">Close</button></div><div class="audio-options"><label for="volume">Volume</label><input id="volume" type="range" min="0" max="100" value="55"><button id="mute" class="outline-button" aria-pressed="false">Mute</button><button id="sound-credits" class="text-button">Sources & method</button></div></dialog>
   <dialog id="extra-sounds-dialog" class="dark-dialog"><div class="dialog-title"><h2>More sounds</h2><button id="close-extra-sounds" class="outline-button" type="button">Close</button></div><div id="extra-sound-grid" class="extra-sound-grid"></div><button id="extra-select" class="pill-button amber" type="button" disabled>Select</button></dialog>
   <dialog id="credits-dialog"><div class="dialog-title"><h2>Sources & method</h2><button id="close-credits" class="outline-button" aria-label="Close sources">Close</button></div><div id="credits-content"></div></dialog>
+  <dialog id="campus-cities-dialog" class="dark-dialog campus-dialog" aria-labelledby="campus-cities-title" aria-describedby="campus-cities-intro">
+    <div class="dialog-title">
+      <div>
+        <p class="campus-kicker">Somewhere Like Home</p>
+        <h2 id="campus-cities-title">RIT campus cities</h2>
+      </div>
+      <button id="close-campus-cities" class="outline-button" type="button" autofocus>Close</button>
+    </div>
+    <p id="campus-cities-intro">Explore the cities RIT calls home. Pick a city to browse all eras with your sound postcard.</p>
+    <ul id="campus-cities" class="campus-grid"></ul>
+  </dialog>
   <dialog id="tour-preview" class="dark-dialog" aria-labelledby="preview-title">
     <div class="dialog-title">
       <h2 id="preview-title"></h2>

@@ -8,12 +8,14 @@ Open `demo.html` in Chrome, Edge, or Firefox. This portable build embeds the pro
 
 1. Select **Begin** on the welcome screen.
 2. Click a sound tile to preview it, then click **Select**. Three selections automatically create a 30-second postcard. **Rearrange** creates a fresh take with the same recordings. Optional mix details provide a visual timeline, the Quiet, Layered and Changing styles, and WAV export.
-3. Select **Continue** and choose a city and decade. **All eras** considers photos from every decade in that city. **Preview** shows up to five photos matched to the three sounds. Choose **Try other sounds**, replace one or more sounds and press **Continue** to compare the two sets of photos side by side for the same city and period. The comparison lasts until you return home.
+3. Select **Continue** and choose a city and decade. **RIT campus cities** opens a photo picker for Rochester, Prishtina, Dubai, Zagreb, and Dubrovnik. **All eras** considers photos from every decade in that city. **Preview** shows up to five photos matched to the three sounds. Choose **Try other sounds**, replace one or more sounds and press **Continue** to compare the two sets of photos side by side for the same city and period. The comparison lasts until you return home.
 4. Select **Start tour** in the preview or **Continue** on the city screen for fullscreen. If the browser restricts fullscreen, the photograph fills the window. **Details** explains which sounds match the scene and lets you switch to all photos in the chosen period in chronological order. Choosing another city in **Details** searches across its eras.
 5. Look around with the side arrows, keyboard arrows or dragging. **Pause** controls the postcard, **Show still** switches a moving scene to its interactive photo, and **Next** advances the tour. When the photo has focus, use `Enter` to advance and `Shift+Enter` to go back. **Details** includes the description, credits, scene list, zoom, framing and depth controls.
 6. Select **Finish** on the last scene to pause the postcard and optionally write a reflection. **Gallery** returns to the last scene. **Save & finish** stores the note in this browser. Both saving and skipping reset the visit and return to Home.
 
 South Wedge uses the Vidu clip. When Car passing is selected, its loudest moment lands at 8.5 seconds on each loop. The other sounds continue on the postcard timeline.
+
+The campus-city tours include Dubai Creek and the souk, Zagreb’s trams and market, Dubrovnik’s Old Town and harbor, and Rochester-area visits to RIT’s Henrietta campus, High Falls, and The Strong National Museum of Play. The international photographs show the cities around the campuses.
 
 The first three screens follow the supplied Canva layouts. Their background images were recreated from the design exports and the bundled typefaces are Dancing Script and DM Sans. The 20 tiles contain outdoor sounds. Personal choices travel with the visitor and are not historical audio from the scene. See [the photo index](data/GALLERY.md) for locations, dates and source links.
 
@@ -142,11 +144,11 @@ npm run build
 To regenerate depth for one scene from raw media, with the Python requirements installed:
 
 ```powershell
-.\.venv\Scripts\python.exe pipeline/download_assets.py --gallery
-.\.venv\Scripts\python.exe pipeline/prepare_gallery.py --from-raw --scene rochester-river
+.\.venv\Scripts\python.exe pipeline/download_assets.py --scene rochester-high-falls
+.\.venv\Scripts\python.exe pipeline/prepare_gallery.py --from-raw --scene rochester-high-falls
 ```
 
-Omit `--scene` to rebuild every gallery scene. Scene credits and crop settings are in `data/manifest.json`; the current mask guides are in `pipeline/prepare_gallery.py`. The gallery-only build updates scene metadata without rerunning YAMNet or changing the audio catalog.
+Repeat `--scene` in either command to target several scenes. Use `--gallery` on the downloader and omit `--scene` on the builder to process the whole gallery. Scene credits and crop settings are in `data/manifest.json`; the current mask guides are in `pipeline/prepare_gallery.py`. The gallery-only build updates scene metadata without rerunning YAMNet or changing the audio catalog.
 
 The gallery and sound engine are separate from application navigation, so future fullscreen desktop and VR interfaces can build on the existing media and algorithms.
 

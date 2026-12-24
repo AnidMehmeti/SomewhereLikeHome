@@ -45,8 +45,10 @@ class GalleryAssetTests(unittest.TestCase):
         self.assertEqual([item["id"] for item in self.scenes], [item["id"] for item in scenes])
         for expected, scene in zip(self.scenes, scenes):
             with self.subTest(scene=scene["id"]):
-                self.assertEqual(scene["source"], expected["source"])
-                self.assertTrue(scene["credit"])
+                for field in ("city", "title", "date", "description", "source", "credit", "soundTags", "ambientTags"):
+                    self.assertEqual(scene[field], expected[field])
+                self.assertTrue(scene["credit"].strip())
+                self.assertEqual(scene.get("licenseUrl"), expected.get("licenseUrl"))
                 if "reconstruction" not in expected:
                     self.assertNotIn("reconstruction", scene)
                     with Image.open(FRONTEND / scene["image"]) as original, Image.open(FRONTEND / scene["depth"]) as depth:
@@ -57,7 +59,6 @@ class GalleryAssetTests(unittest.TestCase):
                     continue
                 recipe = expected["reconstruction"]
                 self.assertEqual(recipe, scene["reconstruction"])
-                self.assertEqual(expected["description"], scene["description"])
                 with (
                     Image.open(FRONTEND / scene["image"]) as original,
                     Image.open(FRONTEND / scene["depth"]) as depth,

@@ -6,8 +6,11 @@ Each title links to its archive record. The demo contains resized images with es
 
 | City | Scenes | Decades |
 | --- | ---: | --- |
-| Rochester | 18 | 1900s, 1910s, 1960s, 2000s, 2010s, 2020s |
+| Rochester | 21 | 1900s, 1910s, 1960s, 2000s, 2010s, 2020s |
 | Prishtina | 9 | 1910s, 1920s, 1930s, 2010s, 2020s |
+| Dubai | 4 | 2000s, 2010s |
+| Zagreb | 4 | 1910s, 2000s, 2010s |
+| Dubrovnik | 4 | 1890s, 1900s, 2000s, 2010s |
 | Mitrovica | 12 | 1910s, 2000s, 2010s, 2020s |
 | Gjakova | 11 | 2000s, 2010s, 2020s |
 | New York City | 10 | 1900s, 1930s, 1940s, 1970s, 1980s, 2000s, 2010s |
@@ -28,16 +31,46 @@ Each title links to its archive record. The demo contains resized images with es
 | c. 1910 | [A day at Ontario Beach](<https://commons.wikimedia.org/wiki/File:Virginia_Reel,_Charlotte,_NY.jpg>) | Unknown photographer via Wikimedia Commons · Public domain |
 | c. 1963 | [Red Wing Stadium](<https://commons.wikimedia.org/wiki/File:Red_Wing_Stadium_1963.webp>) | Michael Russo via Wikimedia Commons · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | 2006 | [The pier at Charlotte](<https://commons.wikimedia.org/wiki/File:Lake_Ontario_from_Rochester,_New_York.jpg>) | Magnolia677 via Wikimedia Commons · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| 2006 | [The Quarter Mile at RIT (Henrietta)](<https://commons.wikimedia.org/wiki/File:RIT_building_-_Eastman_Building_and_Kodak_Quad.JPG>) | Matthew D. Wilson (LtPowers) via Wikimedia Commons · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 | 2008 | [Looking east on Main Street](<https://commons.wikimedia.org/wiki/File:Rochester_-_Main_Street_looking_east.jpg>) | Apete2 at en.wikipedia via Wikimedia Commons · Public domain |
+| 2010 | [Over the lip of High Falls](<https://commons.wikimedia.org/wiki/File:High_Falls_of_Genesee_-_Rochester_NY_-_Browns_Race_Historical_District.jpg>) | Steven C. Berger via Wikimedia Commons · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 | 2012 | [Park Avenue shops](<https://commons.wikimedia.org/wiki/File:Park_Avenue_Shops_2.jpg>) | EastOfWest via Wikimedia Commons · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | 2012 | [Oxford Street porches](<https://commons.wikimedia.org/wiki/File:Oxford_Street_Homes_1.jpg>) | EastOfWest via Wikimedia Commons · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | 2013 | [Saint Paul Quarter](<https://commons.wikimedia.org/wiki/File:SaintPaulQuarter4.jpg>) | EastOfWest via Wikimedia Commons · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| 2013 | [Outside the Museum of Play](<https://commons.wikimedia.org/wiki/File:Strong_National_Museum_of_Play.jpg>) | Ruhrfisch via Wikimedia Commons · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | 2018 | [Food Truck Rodeo](<https://commons.wikimedia.org/wiki/File:RochesterPublicMarketFoodTruckRodeo2018JuanAndMarias.jpg>) | DanielPenfield via Wikimedia Commons · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | 2018 | [Before the swimmers arrive](<https://commons.wikimedia.org/wiki/File:OntarioBeachParkLifeguardChairs.jpg>) | DanielPenfield via Wikimedia Commons · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | 2019 | [Atkinson Street, Corn Hill](<https://commons.wikimedia.org/wiki/File:Corn_Hill,_Rochester_-_20190914_-_09.jpg>) | Andre Carrotflower via Wikimedia Commons · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | 2020 | [South Wedge in the rain](<https://commons.wikimedia.org/wiki/File:%22North_on_South_Avenue%22,_South_Wedge,_Rochester,_New_York_-_20200111.jpg>) | Andre Carrotflower via Wikimedia Commons · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | 2020 | [At the water’s edge](<https://commons.wikimedia.org/wiki/File:Ontario_Beach_Park,_Rochester,_New_York_-_20201018_-_03.jpg>) | Andre Carrotflower via Wikimedia Commons · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | 2024 | [East Avenue](<https://commons.wikimedia.org/wiki/File:East_Avenue_Marriott_2024_jeh.jpg>) | Jim.henderson via Wikimedia Commons · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+
+## Dubai
+
+| Date | Scene and source | Credit |
+| --- | --- | --- |
+| 2007 | [Spices in Deira](<https://commons.wikimedia.org/wiki/File:Deira_Souk_on_9_May_2007_Pict_1.jpg>) | Imre Solt via Wikimedia Commons · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| 2013 | [Across Dubai Creek](<https://commons.wikimedia.org/wiki/File:Dubai_Abra_(Boat_Service).jpg>) | Ranjith-chemmad via Wikimedia Commons · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| 2013 | [A lane through Al Fahidi](<https://commons.wikimedia.org/wiki/File:Typical_Bastakiya_buildings_-_panoramio.jpg>) | trolvag via Wikimedia Commons · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| 2016 | [Above Dubai Marina](<https://commons.wikimedia.org/wiki/File:Dubai_Marina_The_Observatory.jpg>) | kallerna via Wikimedia Commons · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+
+## Zagreb
+
+| Date | Scene and source | Credit |
+| --- | --- | --- |
+| 1911 | [Jelačić Square, 1911](<https://commons.wikimedia.org/wiki/File:Trg_bana_Jela%C4%8Di%C4%87a_1911,_Zagreb.jpg>) | Unknown photographer, Croatian Historical Museum via Wikimedia Commons · [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) |
+| 2008 | [Evening on Tkalčićeva](<https://commons.wikimedia.org/wiki/File:Zagreb,_Tkalciceva.JPG>) | Modzzak via Wikimedia Commons · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| 2017 | [Morning at Dolac Market](<https://commons.wikimedia.org/wiki/File:Dolac_01.JPG>) | Rilegator via Wikimedia Commons · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| 2017 | [A tram through Jelačić Square](<https://commons.wikimedia.org/wiki/File:Tram_Ban_Josip_Jelacic_Square_Zagreb_Croatia.jpg>) | Naturpuur via Wikimedia Commons · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+
+## Dubrovnik
+
+| Date | Scene and source | Credit |
+| --- | --- | --- |
+| c. 1890–1905 | [Gundulić Square in a photochrom](<https://commons.wikimedia.org/wiki/File:Gundulic_Dubrovnik.jpg>) | Unknown photographer, Library of Congress Photochrom Print Collection (ppmsc.09406) via Wikimedia Commons · [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) |
+| 2009 | [The old harbor at dusk](<https://commons.wikimedia.org/wiki/File:Dubrovnik_Hafen_-_panoramio.jpg>) | Finox via Wikimedia Commons · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
+| 2012 | [Along the Stradun](<https://commons.wikimedia.org/wiki/File:Dubrovnik_-_ulica_Stradun_-_Stradun_street_-_panoramio.jpg>) | Andrzej Harassek via Wikimedia Commons · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| 2014 | [Old Town at dawn](<https://commons.wikimedia.org/wiki/File:Casco_viejo_de_Dubrovnik,_Croacia,_2014-04-14,_DD_07.JPG>) | Diego Delso, delso.photo, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 
 ## Prishtina
 

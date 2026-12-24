@@ -58,6 +58,9 @@
 .sound-extra-controls button:hover,.sound-extra-button:hover { background:#241a15; }
 .sound-extra-button { margin-top:.35cqw; }
 
+.campus-entry { position:absolute; z-index:2; top:19%; left:50%; transform:translateX(-50%); display:flex; align-items:center; gap:.65em; min-height:44px; padding:6px 1em; border:1px solid #d5ab73; border-radius:999px; background:#241a15; color:var(--home-cream); font:650 clamp(14px,1.15cqw,20px)/1 "Home Sans",sans-serif; white-space:nowrap; }
+.campus-entry:hover { background:#413026; border-color:var(--home-cream); }
+.campus-entry-icon { width:1em; aspect-ratio:1; border:1px solid currentColor; border-radius:2px; color:var(--home-amber); background:linear-gradient(currentColor,currentColor) center/100% 1px no-repeat,linear-gradient(currentColor,currentColor) center/1px 100% no-repeat; }
 .city-choice,.era-choice { position:absolute; left:50%; transform:translate(-50%,0); display:flex; align-items:center; justify-content:center; gap:2.0cqw; }
 .city-choice { top:33.55%; width:60%; height:17.2%; }
 .city-name { font-size:10.3cqw; white-space:nowrap; text-align:center; line-height:1; min-width:0; flex:0 1 auto; }
@@ -92,6 +95,36 @@
 .extra-sound-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:10px; margin:20px 0; }
 .extra-sound-grid .sound-tile { min-height:65px; font-size:16px; border:1px solid #765b44; border-radius:12px; }
 #extra-select { position:static; font-size:15px; padding:12px 28px; margin-left:auto; }
+
+.campus-dialog { width:min(940px,calc(100vw - 24px)); max-height:calc(100dvh - 24px); padding:clamp(16px,3vw,34px); border-radius:20px; background:radial-gradient(ellipse at 10% 0%,#3d2c22,var(--home-brown) 62%); }
+.campus-dialog .dialog-title { gap:16px; }
+.campus-dialog .dialog-title h2 { font-size:clamp(30px,5vw,52px); line-height:1; }
+.campus-kicker { margin:0 0 8px; color:#edbb80; text-transform:uppercase; font-size:.72rem; font-weight:700; letter-spacing:.15em; }
+#campus-cities-intro { margin:12px 0 20px; color:#e4d3bf; font-size:.95rem; line-height:1.45; }
+.campus-grid { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:12px; }
+.campus-grid li { grid-column:span 2; min-width:0; }
+.campus-grid li:nth-child(n+4) { grid-column:span 3; }
+.campus-card { display:block; position:relative; isolation:isolate; width:100%; min-height:145px; height:clamp(145px,24dvh,230px); overflow:hidden; padding:0; border:1px solid #a68c72; border-radius:12px; background:#382b23; color:#fff9ef; text-align:left; }
+.campus-cover { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 52%; transition:transform .24s ease; }
+.campus-card::before { content:""; position:absolute; z-index:1; inset:0; background:linear-gradient(180deg,transparent 35%,#170e0888 61%,#170e08 100%); pointer-events:none; }
+.campus-card::after { content:""; position:absolute; z-index:2; bottom:21px; right:17px; width:8px; height:8px; border-top:2px solid currentColor; border-right:2px solid currentColor; transform:rotate(45deg); }
+.campus-label { position:absolute; z-index:2; bottom:12px; left:14px; right:32px; display:grid; gap:3px; }
+.campus-label strong { font:600 clamp(21px,3vw,29px)/1.1 "Home Script",cursive; }
+.campus-region { color:#f4e3d1; font-size:.75rem; line-height:1.15; }
+.campus-card[aria-current="true"] { border-color:#f1bd76; box-shadow:inset 0 0 0 1px #f1bd76; }
+.campus-card[aria-current="true"] .campus-label strong { color:#ffd494; }
+.campus-card:hover .campus-cover,.campus-card:focus-visible .campus-cover { transform:scale(1.05); }
+.campus-card:focus-visible { outline:2px solid var(--home-cream); outline-offset:3px; }
+@media (max-width:620px) {
+  .campus-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px; }
+  .campus-grid li,.campus-grid li:nth-child(n+4) { grid-column:auto; }
+  .campus-grid li:last-child:nth-child(odd) { grid-column:1/-1; }
+  .campus-card { height:145px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .campus-cover { transition:none; }
+  .campus-card:hover .campus-cover,.campus-card:focus-visible .campus-cover { transform:none; }
+}
 
 @media (max-aspect-ratio:4/3) {
   .experience-stage { width:100%; aspect-ratio:auto; min-height:100dvh; background-size:cover; container-type:inline-size; }

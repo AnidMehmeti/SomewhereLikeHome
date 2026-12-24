@@ -24,7 +24,7 @@ test('different postcards select different scenes within Rochester in the 2010s'
     .map(entry => entry.photo.id);
   const shore = ['rochester-before-the-swimmers-arrive'];
   assert.deepEqual(picks('waves', 'birds', 'wind'), shore);
-  assert.deepEqual(picks('steps', 'stream', 'market'), shore);
+  assert.deepEqual(picks('steps', 'stream', 'market'), ['rochester-high-falls']);
   const market = picks('market', 'cafe', 'steps');
   assert.deepEqual(market, ['rochester-park-avenue-shops', 'rochester-food-truck-rodeo']);
   assert.deepEqual(picks('steps', 'market', 'cafe'), market);
@@ -34,8 +34,10 @@ test('different postcards select different scenes within Rochester in the 2010s'
 
 test('every city has a chronological tour and no empty or unrelated decades', () => {
   const library = buildLibrary(catalog.scenes);
-  for (const city of ['Rochester','Prishtina','Gjakova','Mitrovica','New York City','Toronto','Philadelphia','Chicago','Buffalo']) {
-    const tours = library.get(city);
+  for (const city of ['Rochester','Prishtina','Gjakova','Mitrovica','New York City','Toronto','Philadelphia','Chicago','Buffalo','Dubai','Zagreb','Dubrovnik']) {
+    assert.ok(library.has(city), city);
+  }
+  for (const [city, tours] of library) {
     const all = tours.get('All eras');
     assert.ok(tours.size >= 3);
     assert.equal(new Set(all.map(s => s.id)).size, all.length);
@@ -55,6 +57,29 @@ test('every city has a chronological tour and no empty or unrelated decades', ()
       }
     }
     assert.deepEqual(found, new Set(all.map(s => s.id)));
+  }
+});
+
+test('campus city tours match distinct local scenes and preserve archival dates', () => {
+  const library = buildLibrary(catalog.scenes);
+  const examples = [
+    ['Dubai', 'waves', 'dubai-across-the-creek'],
+    ['Dubai', 'market', 'dubai-deira-spice-souk'],
+    ['Zagreb', 'tram', 'zagreb-tram-at-jelacic-square'],
+    ['Zagreb', 'market', 'zagreb-dolac-market'],
+    ['Dubrovnik', 'waves', 'dubrovnik-old-harbor-after-dark'],
+    ['Rochester', 'kids', 'rochester-strong-museum-of-play', '2010s'],
+  ];
+  for (const [city, id, expected, era = 'All eras'] of examples) {
+    const [match] = buildLibrary.matchScenes(library.get(city).get(era), [{id}]);
+    assert.equal(match?.photo.id, expected);
+    assert.deepEqual(match.reasons, [id]);
+    assert.equal(match.score, 3);
+  }
+  assert.ok(library.get('Rochester').get('2000s').some(scene => scene.id === 'rochester-rit-eastman-quad'));
+  assert.deepEqual(library.get('Zagreb').get('1910s').map(s => s.id), ['zagreb-jelacic-square-1911']);
+  for (const era of ['1890s', '1900s']) {
+    assert.deepEqual(library.get('Dubrovnik').get(era).map(s => s.id), ['dubrovnik-gundulic-square']);
   }
 });
 

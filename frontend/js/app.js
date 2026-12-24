@@ -13,6 +13,13 @@
   };
   const library = window.buildLibrary(catalog.scenes);
   const cities = [...library.keys()];
+  const campusCities = [
+    ['Rochester', 'New York, USA', 'rochester-rit-eastman-quad'],
+    ['Prishtina', 'Kosovo', 'prishtina-back-at-the-clock-tower'],
+    ['Dubai', 'United Arab Emirates', 'dubai-marina'],
+    ['Zagreb', 'Croatia', 'zagreb-tram-at-jelacic-square'],
+    ['Dubrovnik', 'Croatia', 'dubrovnik-old-town-at-dawn'],
+  ];
   const eras = () => [...library.get(cities[cityIndex]).keys()];
   const selectedTour = () => library.get(cities[cityIndex]).get(eras()[eraIndex]);
   const soundNames = new Map(catalog.sounds.map(sound => [sound.id, sound.name]));
@@ -321,6 +328,38 @@
     renderPlace();
   }
 
+  function browseCampusCities() {
+    const dialog = $('#campus-cities-dialog');
+    const grid = $('#campus-cities');
+    grid.replaceChildren();
+    for (const [name, region, coverId] of campusCities) {
+      const index = cities.indexOf(name);
+      if (index < 0) continue;
+      const photos = library.get(name).get('All eras');
+      const cover = photos.find(photo => photo.id === coverId) || photos[0];
+      const card = button('campus-card', undefined, () => {
+        cityIndex = index;
+        eraIndex = 0;
+        renderPlace();
+        dialog.close();
+      });
+      card.setAttribute('aria-label', `${name}, ${region}`);
+      if (index === cityIndex) card.setAttribute('aria-current', 'true');
+      const image = element('img', 'campus-cover');
+      image.alt = '';
+      image.decoding = 'async';
+      image.src = cover.reconstruction?.image || cover.image;
+      const label = element('span', 'campus-label');
+      label.append(element('strong', '', name), element('span', 'campus-region', region));
+      card.append(image, label);
+      const item = element('li');
+      item.append(card);
+      grid.append(item);
+    }
+    dialog.showModal();
+    dialog.scrollTop = 0;
+  }
+
   function changeEra(step) {
     const count = eras().length;
     eraIndex = (eraIndex + step + count) % count;
@@ -481,6 +520,8 @@
     compareOnReturn = false;
   });
   $('#places-back').addEventListener('click', () => showPage('sounds'));
+  $('#browse-campus-cities').addEventListener('click', browseCampusCities);
+  $('#close-campus-cities').addEventListener('click', () => $('#campus-cities-dialog').close());
   $('#previous-city').addEventListener('click', () => changeCity(-1));
   $('#next-city').addEventListener('click', () => changeCity(1));
   $('#previous-era').addEventListener('click', () => changeEra(-1));

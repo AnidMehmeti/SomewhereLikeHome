@@ -10,6 +10,7 @@ import requests
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data'
 ESC_URL = 'https://raw.githubusercontent.com/karolpiczak/ESC-50/master/'
+USER_AGENT = 'SomewhereLikeHomeStudentDemo/1.0 (educational exhibit; https://github.com/AnidMehmeti/SomewhereLikeHome)'
 
 SOURCES = {
     'raw/photos/rochester-kodak.jpg': 'https://cdn.loc.gov/service/pnp/det/4a20000/4a23000/4a23000/4a23082v.jpg',
@@ -48,8 +49,8 @@ def download(item):
     if target.exists() and target.stat().st_size > 1000:
         return f'{name}: already present', True
     try:
-        options = dict(stream=True, timeout=(15, 60), headers={'User-Agent': 'SomewhereLikeHomeStudentDemo/1.0 (educational sound and photo exhibit)'})
-        if 'upload.wikimedia.org/' in url:
+        options = dict(stream=True, timeout=(15, 60), headers={'User-Agent': USER_AGENT})
+        if 'upload.wikimedia.org/' in url or 'thumb.wikimedia.org/' in url:
             time.sleep(2)
         response = requests.get(url, **options)
         if response.status_code == 429:
@@ -71,15 +72,29 @@ def download(item):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--gallery', action='store_true', help='Download only archive photos and the depth model')
+    selection = parser.add_mutually_exclusive_group()
+    selection.add_argument('--gallery', action='store_true', help='Download only archive photos and the depth model')
+    scenes = {scene['id']: 'raw/photos/' + scene['filename'] for scene in manifest['scenes']}
+    selection.add_argument('--scene', action='append', metavar='ID', help='Download a gallery scene and the depth model (repeatable)')
     args = parser.parse_args()
-    sources = (
-        [(name, url) for name, url in SOURCES.items() if name.startswith('raw/photos/') or name == 'models/depth.onnx']
-        if args.gallery else list(SOURCES.items())
-    )
+    if args.scene:
+        names = ['models/depth.onnx']
+        for scene in dict.fromkeys(args.scene):
+            if scene not in scenes:
+                parser.error(f'Unknown scene: {scene}')
+            name = scenes[scene]
+            if name not in SOURCES:
+                parser.error(f'Supply {name} manually; {scene} has no download URL.')
+            names.append(name)
+    elif args.gallery:
+        names = [name for name in SOURCES if name.startswith('raw/photos/') or name == 'models/depth.onnx']
+    else:
+        names = SOURCES
+    sources = [(name, SOURCES[name]) for name in names]
     with ThreadPoolExecutor(max_workers=2) as workers:
-        results = list(workers.map(download, sources))
-    for message, _ in results:
-        print(message, flush=True)
-    if not all(success for _, success in results):
+        complete = True
+        for message, success in workers.map(download, sources):
+            print(message, flush=True)
+            complete = complete and success
+    if not complete:
         raise SystemExit('Some assets could not be downloaded. Retry or provide them in the indicated folder.')

@@ -6189,7 +6189,7 @@ window.HOME_CATALOG = {
         "carPassAt": 8.5,
         "url": "assets/motion/rochester-south-wedge-vidu.mp4",
         "description": "Two pedestrians share the sidewalk under umbrellas as cars pass in the rain.",
-        "startY": -0.60
+        "startY": -0.6
       },
       "date": "2020",
       "description": "Red lights reflect in wet pavement as South Avenue bends away between low shops.",
@@ -7879,6 +7879,324 @@ window.HOME_CATALOG = {
         "rain",
         "thunder"
       ]
+    },
+    {
+      "id": "dubai-deira-spice-souk",
+      "city": "Dubai",
+      "title": "Spices in Deira",
+      "date": "2007",
+      "description": "Trays of dried peppers, herbs, and spices fill a stall in Deira’s old souk near Dubai Creek.",
+      "credit": "Imre Solt via Wikimedia Commons · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Deira_Souk_on_9_May_2007_Pict_1.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "soundTags": [
+        "market"
+      ],
+      "ambientTags": [
+        "steps",
+        "cafe"
+      ],
+      "image": "assets/images/archival/dubai-deira-spice-souk.webp",
+      "depth": "assets/images/depth/dubai-deira-spice-souk-depth.webp",
+      "width": 1280,
+      "height": 778
+    },
+    {
+      "id": "dubai-across-the-creek",
+      "city": "Dubai",
+      "title": "Across Dubai Creek",
+      "date": "2013",
+      "description": "A wooden abra carries passengers across Dubai Creek, leaving a white wake in front of the waterfront.",
+      "credit": "Ranjith-chemmad via Wikimedia Commons · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dubai_Abra_(Boat_Service).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "soundTags": [
+        "waves"
+      ],
+      "ambientTags": [
+        "wind",
+        "birds"
+      ],
+      "image": "assets/images/archival/dubai-across-the-creek.webp",
+      "depth": "assets/images/depth/dubai-across-the-creek-depth.webp",
+      "width": 1680,
+      "height": 1260
+    },
+    {
+      "id": "dubai-al-fahidi",
+      "city": "Dubai",
+      "title": "A lane through Al Fahidi",
+      "date": "2013",
+      "description": "Colorful textiles hang beside a stone-paved lane in Al Fahidi, the old neighborhood also known as Al Bastakiya.",
+      "credit": "trolvag via Wikimedia Commons · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Typical_Bastakiya_buildings_-_panoramio.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "soundTags": [
+        "steps"
+      ],
+      "ambientTags": [
+        "wind",
+        "market"
+      ],
+      "image": "assets/images/archival/dubai-al-fahidi.webp",
+      "depth": "assets/images/depth/dubai-al-fahidi-depth.webp",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "id": "dubai-marina",
+      "city": "Dubai",
+      "title": "Above Dubai Marina",
+      "date": "2016",
+      "description": "Seen from high above, Dubai Marina’s water curves between closely spaced towers.",
+      "credit": "kallerna via Wikimedia Commons · CC0 1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dubai_Marina_The_Observatory.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "soundTags": [
+        "wind"
+      ],
+      "ambientTags": [
+        "waves",
+        "car"
+      ],
+      "image": "assets/images/archival/dubai-marina.webp",
+      "depth": "assets/images/depth/dubai-marina-depth.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "zagreb-jelacic-square-1911",
+      "city": "Zagreb",
+      "title": "Jelačić Square, 1911",
+      "date": "1911",
+      "description": "A yellow tram and people crossing the tracks fill this archival view of Zagreb’s central square.",
+      "credit": "Unknown photographer, Croatian Historical Museum via Wikimedia Commons · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Trg_bana_Jela%C4%8Di%C4%87a_1911,_Zagreb.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "soundTags": [
+        "steps",
+        "hooves"
+      ],
+      "ambientTags": [
+        "market",
+        "tram"
+      ],
+      "image": "assets/images/archival/zagreb-jelacic-square-1911.webp",
+      "depth": "assets/images/depth/zagreb-jelacic-square-1911-depth.webp",
+      "width": 800,
+      "height": 504
+    },
+    {
+      "id": "zagreb-tkalciceva",
+      "city": "Zagreb",
+      "title": "Evening on Tkalčićeva",
+      "date": "2008",
+      "description": "Warm lights from restaurants and shops spill into the pedestrian street as evening falls.",
+      "credit": "Modzzak via Wikimedia Commons · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Zagreb,_Tkalciceva.JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "soundTags": [
+        "cafe",
+        "steps"
+      ],
+      "ambientTags": [
+        "market"
+      ],
+      "image": "assets/images/archival/zagreb-tkalciceva.webp",
+      "depth": "assets/images/depth/zagreb-tkalciceva-depth.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "zagreb-dolac-market",
+      "city": "Zagreb",
+      "title": "Morning at Dolac Market",
+      "date": "2017",
+      "description": "Red umbrellas shade the open-air stalls at Dolac, Zagreb’s central market.",
+      "credit": "Rilegator via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dolac_01.JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "soundTags": [
+        "market"
+      ],
+      "ambientTags": [
+        "steps",
+        "cafe"
+      ],
+      "image": "assets/images/archival/zagreb-dolac-market.webp",
+      "depth": "assets/images/depth/zagreb-dolac-market-depth.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "zagreb-tram-at-jelacic-square",
+      "city": "Zagreb",
+      "title": "A tram through Jelačić Square",
+      "date": "2017",
+      "description": "A burgundy tram approaches beneath the overhead wires in Zagreb’s main square.",
+      "credit": "Naturpuur via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tram_Ban_Josip_Jelacic_Square_Zagreb_Croatia.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "soundTags": [
+        "tram"
+      ],
+      "ambientTags": [
+        "crossing",
+        "steps"
+      ],
+      "image": "assets/images/archival/zagreb-tram-at-jelacic-square.webp",
+      "depth": "assets/images/depth/zagreb-tram-at-jelacic-square-depth.webp",
+      "width": 1280,
+      "height": 793
+    },
+    {
+      "id": "dubrovnik-gundulic-square",
+      "city": "Dubrovnik",
+      "title": "Gundulić Square in a photochrom",
+      "date": "c. 1890–1905",
+      "description": "The Ivan Gundulić monument rises above a stone square framed by closely spaced buildings in this archival color print.",
+      "credit": "Unknown photographer, Library of Congress Photochrom Print Collection (ppmsc.09406) via Wikimedia Commons · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Gundulic_Dubrovnik.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "soundTags": [
+        "steps"
+      ],
+      "ambientTags": [
+        "market",
+        "bells"
+      ],
+      "image": "assets/images/archival/dubrovnik-gundulic-square.webp",
+      "depth": "assets/images/depth/dubrovnik-gundulic-square-depth.webp",
+      "width": 1280,
+      "height": 909
+    },
+    {
+      "id": "dubrovnik-old-harbor-after-dark",
+      "city": "Dubrovnik",
+      "title": "The old harbor at dusk",
+      "date": "2009",
+      "description": "Rows of moored boats face the lights of Dubrovnik’s stone waterfront as the sky fades to pink.",
+      "credit": "Finox via Wikimedia Commons · CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dubrovnik_Hafen_-_panoramio.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "soundTags": [
+        "waves"
+      ],
+      "ambientTags": [
+        "wind",
+        "steps"
+      ],
+      "image": "assets/images/archival/dubrovnik-old-harbor-after-dark.webp",
+      "depth": "assets/images/depth/dubrovnik-old-harbor-after-dark-depth.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "dubrovnik-stradun",
+      "city": "Dubrovnik",
+      "title": "Along the Stradun",
+      "date": "2012",
+      "description": "Pale paving leads between rows of stone façades along the Stradun, the main street through the Old Town.",
+      "credit": "Andrzej Harassek via Wikimedia Commons · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dubrovnik_-_ulica_Stradun_-_Stradun_street_-_panoramio.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "soundTags": [
+        "steps"
+      ],
+      "ambientTags": [
+        "bells",
+        "cafe",
+        "market"
+      ],
+      "image": "assets/images/archival/dubrovnik-stradun.webp",
+      "depth": "assets/images/depth/dubrovnik-stradun-depth.webp",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "id": "dubrovnik-old-town-at-dawn",
+      "city": "Dubrovnik",
+      "title": "Old Town at dawn",
+      "date": "2014",
+      "description": "Early light picks out the terracotta roofs and stone walls of Dubrovnik’s Old Town above the Adriatic.",
+      "credit": "Diego Delso, delso.photo, License CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Casco_viejo_de_Dubrovnik,_Croacia,_2014-04-14,_DD_07.JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "soundTags": [
+        "wind"
+      ],
+      "ambientTags": [
+        "waves",
+        "birds"
+      ],
+      "image": "assets/images/archival/dubrovnik-old-town-at-dawn.webp",
+      "depth": "assets/images/depth/dubrovnik-old-town-at-dawn-depth.webp",
+      "width": 1280,
+      "height": 823
+    },
+    {
+      "id": "rochester-rit-eastman-quad",
+      "city": "Rochester",
+      "title": "The Quarter Mile at RIT",
+      "date": "2006",
+      "description": "A brick walkway crosses the Eastman Kodak Quad in front of the George Eastman Building at RIT’s main campus in Henrietta.",
+      "credit": "Matthew D. Wilson (LtPowers) via Wikimedia Commons · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:RIT_building_-_Eastman_Building_and_Kodak_Quad.JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "soundTags": [
+        "steps"
+      ],
+      "ambientTags": [
+        "birds",
+        "bike",
+        "wind"
+      ],
+      "image": "assets/images/archival/rochester-rit-eastman-quad.webp",
+      "depth": "assets/images/depth/rochester-rit-eastman-quad-depth.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "rochester-high-falls",
+      "city": "Rochester",
+      "title": "Over the lip of High Falls",
+      "date": "2010",
+      "description": "The Genesee River drops into its gorge below the old industrial buildings of Brown’s Race, lit against the evening sky.",
+      "credit": "Steven C. Berger via Wikimedia Commons · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:High_Falls_of_Genesee_-_Rochester_NY_-_Browns_Race_Historical_District.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "soundTags": [
+        "stream"
+      ],
+      "ambientTags": [
+        "wind",
+        "birds"
+      ],
+      "image": "assets/images/archival/rochester-high-falls.webp",
+      "depth": "assets/images/depth/rochester-high-falls-depth.webp",
+      "width": 1280,
+      "height": 823
+    },
+    {
+      "id": "rochester-strong-museum-of-play",
+      "city": "Rochester",
+      "title": "Outside the Museum of Play",
+      "date": "2013",
+      "description": "Snowbanks line the entrance to The Strong National Museum of Play below the tall glass atrium.",
+      "credit": "Ruhrfisch via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Strong_National_Museum_of_Play.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "soundTags": [
+        "kids"
+      ],
+      "ambientTags": [
+        "steps",
+        "cafe"
+      ],
+      "image": "assets/images/archival/rochester-strong-museum-of-play.webp",
+      "depth": "assets/images/depth/rochester-strong-museum-of-play-depth.webp",
+      "width": 1280,
+      "height": 966
     }
   ],
   "audioModel": "YAMNet",
