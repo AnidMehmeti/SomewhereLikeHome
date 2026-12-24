@@ -2,7 +2,7 @@ window.HOME_CATALOG = {
   "sounds": [
     {
       "id": "rain",
-      "name": "Rain",
+      "name": "Light rain",
       "description": "Rainfall pattering on a surface",
       "icon": "☂",
       "mode": "bed",
@@ -314,31 +314,31 @@ window.HOME_CATALOG = {
       ]
     },
     {
-      "id": "birds",
-      "name": "Birdsong",
-      "description": "Birds calling and chirping",
-      "icon": "♧",
+      "id": "hooves",
+      "name": "Hoofbeats",
+      "description": "A pair of horses clip-clops along a narrow street",
       "mode": "event",
-      "credit": "soundbytez · CC BY 3.0 (ESC-50 excerpt)",
-      "source": "https://freesound.org/s/100038/",
-      "url": "assets/sounds/birds.wav",
-      "duration": 5.0,
+      "credit": "Nicole Lacroix · BigSoundBank · CC0",
+      "source": "https://bigsoundbank.com/footsteps-of-horses-rue-christine-s0979.html",
+      "level": 0.78,
+      "url": "assets/sounds/hooves.wav",
+      "duration": 12.0,
       "labels": [
         {
-          "label": "Bird",
-          "score": 0.4278
+          "label": "Horse",
+          "score": 0.1421
         },
         {
-          "label": "Wild animals",
-          "score": 0.4023
+          "label": "Clip-clop",
+          "score": 0.1229
         },
         {
-          "label": "Animal",
-          "score": 0.4017
+          "label": "Clapping",
+          "score": 0.0682
         },
         {
-          "label": "Bird vocalization, bird call, bird song",
-          "score": 0.2116
+          "label": "Wood block",
+          "score": 0.0676
         }
       ],
       "frames": [
@@ -346,20 +346,20 @@ window.HOME_CATALOG = {
           "time": 0.0,
           "labels": [
             {
-              "label": "Whistling",
-              "score": 0.5
-            },
-            {
-              "label": "Bird",
-              "score": 0.4141
-            },
-            {
-              "label": "Wild animals",
-              "score": 0.4141
-            },
-            {
-              "label": "Whistle",
+              "label": "Music",
               "score": 0.332
+            },
+            {
+              "label": "Wood block",
+              "score": 0.1992
+            },
+            {
+              "label": "Percussion",
+              "score": 0.1992
+            },
+            {
+              "label": "Drum",
+              "score": 0.082
             }
           ]
         },
@@ -367,20 +367,20 @@ window.HOME_CATALOG = {
           "time": 0.975,
           "labels": [
             {
-              "label": "Animal",
-              "score": 0.5859
-            },
-            {
-              "label": "Bird",
-              "score": 0.4141
-            },
-            {
-              "label": "Wild animals",
+              "label": "Tap",
               "score": 0.332
             },
             {
-              "label": "Bird vocalization, bird call, bird song",
-              "score": 0.2617
+              "label": "Door",
+              "score": 0.1992
+            },
+            {
+              "label": "Clapping",
+              "score": 0.1094
+            },
+            {
+              "label": "Hands",
+              "score": 0.082
             }
           ]
         },
@@ -388,20 +388,20 @@ window.HOME_CATALOG = {
           "time": 1.95,
           "labels": [
             {
-              "label": "Animal",
-              "score": 0.7383
+              "label": "Wood block",
+              "score": 0.1094
             },
             {
-              "label": "Bird",
-              "score": 0.7383
+              "label": "Music",
+              "score": 0.1094
             },
             {
-              "label": "Wild animals",
-              "score": 0.668
+              "label": "Percussion",
+              "score": 0.082
             },
             {
-              "label": "Bird vocalization, bird call, bird song",
-              "score": 0.4141
+              "label": "Tap",
+              "score": 0.0586
             }
           ]
         },
@@ -409,20 +409,20 @@ window.HOME_CATALOG = {
           "time": 2.925,
           "labels": [
             {
+              "label": "Clip-clop",
+              "score": 0.1484
+            },
+            {
+              "label": "Horse",
+              "score": 0.1484
+            },
+            {
+              "label": "Music",
+              "score": 0.1094
+            },
+            {
               "label": "Animal",
-              "score": 0.5859
-            },
-            {
-              "label": "Bird",
-              "score": 0.5
-            },
-            {
-              "label": "Wild animals",
-              "score": 0.5
-            },
-            {
-              "label": "Bird vocalization, bird call, bird song",
-              "score": 0.2617
+              "score": 0.1094
             }
           ]
         },
@@ -430,20 +430,20 @@ window.HOME_CATALOG = {
           "time": 3.9,
           "labels": [
             {
-              "label": "Animal",
-              "score": 0.5
+              "label": "Wood block",
+              "score": 0.1484
             },
             {
-              "label": "Bird",
-              "score": 0.5
+              "label": "Percussion",
+              "score": 0.1094
             },
             {
-              "label": "Wild animals",
-              "score": 0.5
+              "label": "Music",
+              "score": 0.082
             },
             {
-              "label": "Bird vocalization, bird call, bird song",
-              "score": 0.332
+              "label": "Musical instrument",
+              "score": 0.0586
             }
           ]
         },
@@ -451,81 +451,256 @@ window.HOME_CATALOG = {
           "time": 4.875,
           "labels": [
             {
-              "label": "Silence",
+              "label": "Clapping",
+              "score": 0.668
+            },
+            {
+              "label": "Hands",
+              "score": 0.668
+            },
+            {
+              "label": "Tap",
+              "score": 0.332
+            },
+            {
+              "label": "Door",
+              "score": 0.1992
+            }
+          ]
+        },
+        {
+          "time": 5.85,
+          "labels": [
+            {
+              "label": "Horse",
+              "score": 0.332
+            },
+            {
+              "label": "Clip-clop",
+              "score": 0.2617
+            },
+            {
+              "label": "Animal",
+              "score": 0.1484
+            },
+            {
+              "label": "Wood block",
+              "score": 0.082
+            }
+          ]
+        },
+        {
+          "time": 6.825,
+          "labels": [
+            {
+              "label": "Horse",
+              "score": 0.332
+            },
+            {
+              "label": "Clip-clop",
+              "score": 0.2617
+            },
+            {
+              "label": "Animal",
+              "score": 0.1992
+            },
+            {
+              "label": "Livestock, farm animals, working animals",
+              "score": 0.082
+            }
+          ]
+        },
+        {
+          "time": 7.8,
+          "labels": [
+            {
+              "label": "Horse",
+              "score": 0.7383
+            },
+            {
+              "label": "Clip-clop",
+              "score": 0.668
+            },
+            {
+              "label": "Animal",
+              "score": 0.2617
+            },
+            {
+              "label": "Livestock, farm animals, working animals",
+              "score": 0.1992
+            }
+          ]
+        },
+        {
+          "time": 8.775,
+          "labels": [
+            {
+              "label": "Wood block",
+              "score": 0.1484
+            },
+            {
+              "label": "Hands",
               "score": 0.1094
             },
             {
-              "label": "Speech",
-              "score": 0.0586
+              "label": "Percussion",
+              "score": 0.1094
             },
             {
-              "label": "Sound effect",
-              "score": 0.0312
+              "label": "Clapping",
+              "score": 0.1094
+            }
+          ]
+        },
+        {
+          "time": 9.75,
+          "labels": [
+            {
+              "label": "Tap",
+              "score": 0.1484
+            },
+            {
+              "label": "Clip-clop",
+              "score": 0.1484
+            },
+            {
+              "label": "Horse",
+              "score": 0.1484
+            },
+            {
+              "label": "Wood block",
+              "score": 0.082
+            }
+          ]
+        },
+        {
+          "time": 10.725,
+          "labels": [
+            {
+              "label": "Horse",
+              "score": 0.1484
             },
             {
               "label": "Music",
+              "score": 0.1094
+            },
+            {
+              "label": "Wood block",
+              "score": 0.1094
+            },
+            {
+              "label": "Clip-clop",
+              "score": 0.1094
+            }
+          ]
+        },
+        {
+          "time": 11.7,
+          "labels": [
+            {
+              "label": "Sound effect",
+              "score": 0.082
+            },
+            {
+              "label": "Plop",
+              "score": 0.043
+            },
+            {
+              "label": "Alarm",
+              "score": 0.043
+            },
+            {
+              "label": "Siren",
               "score": 0.0312
             }
           ]
         }
       ],
-      "rms": 0.09662804752588272,
+      "rms": 0.044769492000341415,
       "peak": 0.8399999737739563,
       "envelope": [
-        0.24099,
-        0.1605,
-        0.17233,
-        0.16286,
-        0.04824,
-        0.06173,
-        0.0596,
-        0.07788,
-        0.06563,
-        0.04996,
-        0.05142,
-        0.0603,
-        0.04636,
-        0.04257,
-        0.04179,
-        0.04431,
-        0.05805,
-        0.047,
-        0.05553,
-        0.03887
+        0.02242,
+        0.03424,
+        0.02378,
+        0.01431,
+        0.01251,
+        0.02269,
+        0.02415,
+        0.03057,
+        0.01775,
+        0.01866,
+        0.04389,
+        0.03617,
+        0.03434,
+        0.01904,
+        0.0253,
+        0.0462,
+        0.03694,
+        0.02214,
+        0.0213,
+        0.04433,
+        0.02416,
+        0.04218,
+        0.02866,
+        0.05947,
+        0.06485,
+        0.05084,
+        0.03738,
+        0.02645,
+        0.0767,
+        0.07359,
+        0.03584,
+        0.02458,
+        0.06539,
+        0.07086,
+        0.03534,
+        0.08858,
+        0.03636,
+        0.09051,
+        0.0553,
+        0.07195,
+        0.03393,
+        0.02386,
+        0.04871,
+        0.03592,
+        0.05921,
+        0.02678,
+        0.05126,
+        0.04376
       ],
       "bands": [
-        0.0009,
-        0.0663,
-        0.7097,
-        0.2231
+        0.0046,
+        0.8177,
+        0.1542,
+        0.0235
       ]
     },
     {
-      "id": "waves",
-      "name": "Waves",
-      "description": "Water washing against a shore",
-      "icon": "≈",
-      "mode": "bed",
-      "credit": "HerbertBoland · CC BY 3.0 (ESC-10 excerpt)",
-      "source": "https://freesound.org/s/28135/",
-      "url": "assets/sounds/waves.wav",
+      "id": "bells",
+      "name": "Church bells",
+      "description": "Distant resonant bell tones",
+      "icon": "♢",
+      "mode": "event",
+      "credit": "acclivity · CC BY-NC 3.0 (ESC-50 excerpt)",
+      "source": "https://freesound.org/s/13571/",
+      "url": "assets/sounds/bells.wav",
       "duration": 5.0,
       "labels": [
         {
-          "label": "Ocean",
-          "score": 0.5625
+          "label": "Bell",
+          "score": 0.8301
         },
         {
-          "label": "Waves, surf",
-          "score": 0.5521
+          "label": "Church bell",
+          "score": 0.7142
         },
         {
-          "label": "Water",
-          "score": 0.5514
+          "label": "Musical instrument",
+          "score": 0.2005
         },
         {
-          "label": "Wind noise (microphone)",
-          "score": 0.0911
+          "label": "Music",
+          "score": 0.0768
         }
       ],
       "frames": [
@@ -533,20 +708,20 @@ window.HOME_CATALOG = {
           "time": 0.0,
           "labels": [
             {
-              "label": "Waves, surf",
-              "score": 0.668
+              "label": "Bell",
+              "score": 0.9961
             },
             {
-              "label": "Ocean",
-              "score": 0.668
+              "label": "Church bell",
+              "score": 0.8516
             },
             {
-              "label": "Water",
-              "score": 0.5859
+              "label": "Musical instrument",
+              "score": 0.1484
             },
             {
-              "label": "Wind noise (microphone)",
-              "score": 0.1992
+              "label": "Music",
+              "score": 0.043
             }
           ]
         },
@@ -554,20 +729,20 @@ window.HOME_CATALOG = {
           "time": 0.975,
           "labels": [
             {
-              "label": "Water",
-              "score": 0.8008
+              "label": "Bell",
+              "score": 0.9961
             },
             {
-              "label": "Ocean",
-              "score": 0.8008
+              "label": "Church bell",
+              "score": 0.8906
             },
             {
-              "label": "Waves, surf",
-              "score": 0.7383
-            },
-            {
-              "label": "Wind noise (microphone)",
+              "label": "Musical instrument",
               "score": 0.1992
+            },
+            {
+              "label": "Music",
+              "score": 0.043
             }
           ]
         },
@@ -575,19 +750,19 @@ window.HOME_CATALOG = {
           "time": 1.95,
           "labels": [
             {
-              "label": "Waves, surf",
-              "score": 0.7383
+              "label": "Bell",
+              "score": 0.9961
             },
             {
-              "label": "Ocean",
-              "score": 0.7383
+              "label": "Church bell",
+              "score": 0.8906
             },
             {
-              "label": "Water",
-              "score": 0.668
+              "label": "Musical instrument",
+              "score": 0.332
             },
             {
-              "label": "Wind noise (microphone)",
+              "label": "Music",
               "score": 0.1484
             }
           ]
@@ -596,20 +771,20 @@ window.HOME_CATALOG = {
           "time": 2.925,
           "labels": [
             {
-              "label": "Water",
-              "score": 0.5859
+              "label": "Bell",
+              "score": 0.9961
             },
             {
-              "label": "Waves, surf",
-              "score": 0.5
+              "label": "Church bell",
+              "score": 0.8008
             },
             {
-              "label": "Ocean",
-              "score": 0.5
-            },
-            {
-              "label": "Vehicle",
+              "label": "Musical instrument",
               "score": 0.2617
+            },
+            {
+              "label": "Music",
+              "score": 0.0586
             }
           ]
         },
@@ -617,20 +792,20 @@ window.HOME_CATALOG = {
           "time": 3.9,
           "labels": [
             {
-              "label": "Water",
-              "score": 0.668
+              "label": "Bell",
+              "score": 0.9961
             },
             {
-              "label": "Waves, surf",
-              "score": 0.668
+              "label": "Church bell",
+              "score": 0.8516
             },
             {
-              "label": "Ocean",
-              "score": 0.668
-            },
-            {
-              "label": "Stream",
+              "label": "Musical instrument",
               "score": 0.2617
+            },
+            {
+              "label": "Music",
+              "score": 0.0586
             }
           ]
         },
@@ -638,58 +813,170 @@ window.HOME_CATALOG = {
           "time": 4.875,
           "labels": [
             {
-              "label": "Vehicle",
-              "score": 0.0586
+              "label": "Music",
+              "score": 0.1094
             },
             {
-              "label": "Silence",
+              "label": "Vehicle horn, car horn, honking",
               "score": 0.043
             },
             {
-              "label": "Sound effect",
+              "label": "Alarm",
               "score": 0.0312
             },
             {
-              "label": "Motor vehicle (road)",
-              "score": 0.0195
+              "label": "Air horn, truck horn",
+              "score": 0.0312
             }
           ]
         }
       ],
-      "rms": 0.1354048103094101,
-      "peak": 0.8400000333786011,
+      "rms": 0.13484743237495422,
+      "peak": 0.8399999737739563,
       "envelope": [
-        0.17193,
-        0.19541,
-        0.20662,
-        0.2088,
-        0.20668,
-        0.21058,
-        0.13972,
-        0.12369,
-        0.13573,
-        0.11113,
-        0.10532,
-        0.09977,
-        0.08045,
-        0.07305,
-        0.07262,
-        0.07458,
-        0.06081,
-        0.06724,
-        0.06653,
-        0.06055
+        0.14527,
+        0.12031,
+        0.10369,
+        0.08984,
+        0.05929,
+        0.10507,
+        0.12164,
+        0.10438,
+        0.05842,
+        0.20768,
+        0.17957,
+        0.11157,
+        0.08058,
+        0.05837,
+        0.11782,
+        0.10768,
+        0.14201,
+        0.09697,
+        0.1974,
+        0.2718
       ],
       "bands": [
-        0.2807,
-        0.5088,
-        0.1864,
-        0.0242
+        0.0039,
+        0.832,
+        0.1628,
+        0.0014
+      ]
+    },
+    {
+      "id": "bike",
+      "name": "Bicycle bell",
+      "description": "A single bright ring fading into the distance",
+      "mode": "event",
+      "credit": "Joseph Sardin · BigSoundBank · CC0",
+      "source": "https://bigsoundbank.com/bell-bike-3-s1042.html",
+      "level": 0.42,
+      "url": "assets/sounds/bike.wav",
+      "duration": 1.96,
+      "labels": [
+        {
+          "label": "Ding",
+          "score": 0.53
+        },
+        {
+          "label": "Silence",
+          "score": 0.4141
+        },
+        {
+          "label": "Bicycle bell",
+          "score": 0.3503
+        },
+        {
+          "label": "Glass",
+          "score": 0.0495
+        }
+      ],
+      "frames": [
+        {
+          "time": 0.0,
+          "labels": [
+            {
+              "label": "Ding",
+              "score": 0.8516
+            },
+            {
+              "label": "Bicycle bell",
+              "score": 0.8516
+            },
+            {
+              "label": "Silence",
+              "score": 0.1094
+            },
+            {
+              "label": "Sound effect",
+              "score": 0.0586
+            }
+          ]
+        },
+        {
+          "time": 0.975,
+          "labels": [
+            {
+              "label": "Ding",
+              "score": 0.7383
+            },
+            {
+              "label": "Silence",
+              "score": 0.332
+            },
+            {
+              "label": "Bicycle bell",
+              "score": 0.1992
+            },
+            {
+              "label": "Glass",
+              "score": 0.1484
+            }
+          ]
+        },
+        {
+          "time": 1.95,
+          "labels": [
+            {
+              "label": "Silence",
+              "score": 0.8008
+            },
+            {
+              "label": "Sound effect",
+              "score": 0.0078
+            },
+            {
+              "label": "Plop",
+              "score": 0.0039
+            },
+            {
+              "label": "Music",
+              "score": 0.0039
+            }
+          ]
+        }
+      ],
+      "rms": 0.04044466093182564,
+      "peak": 0.8399999737739563,
+      "envelope": [
+        0.10801,
+        0.03651,
+        0.00887,
+        0.00264,
+        0.00076,
+        0.0002,
+        4e-05,
+        0.0
+      ],
+      "bands": [
+        0.0,
+        0.0,
+        0.4858,
+        0.5142
       ]
     },
     {
       "id": "steps",
-      "name": "Footsteps",
+      "name": "Footsteps on gravel",
       "description": "Footfalls on a woodland path",
       "icon": "♟",
       "mode": "event",
@@ -1050,8 +1337,1404 @@ window.HOME_CATALOG = {
       ]
     },
     {
+      "id": "tram",
+      "name": "Tram passing",
+      "description": "A tram passing by",
+      "mode": "event",
+      "credit": "Joseph Sardin / BigSoundBank · CC0",
+      "source": "https://bigsoundbank.com/tram-passing-2-s3372.html",
+      "url": "assets/sounds/tram.wav",
+      "duration": 12.0,
+      "labels": [
+        {
+          "label": "Vehicle",
+          "score": 0.5153
+        },
+        {
+          "label": "Rail transport",
+          "score": 0.2091
+        },
+        {
+          "label": "Train",
+          "score": 0.183
+        },
+        {
+          "label": "Subway, metro, underground",
+          "score": 0.1409
+        }
+      ],
+      "frames": [
+        {
+          "time": 0.0,
+          "labels": [
+            {
+              "label": "Silence",
+              "score": 0.0586
+            },
+            {
+              "label": "Outside, rural or natural",
+              "score": 0.0586
+            },
+            {
+              "label": "Vehicle",
+              "score": 0.0586
+            },
+            {
+              "label": "Motor vehicle (road)",
+              "score": 0.043
+            }
+          ]
+        },
+        {
+          "time": 0.975,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.5
+            },
+            {
+              "label": "Car",
+              "score": 0.332
+            },
+            {
+              "label": "Motor vehicle (road)",
+              "score": 0.332
+            },
+            {
+              "label": "Accelerating, revving, vroom",
+              "score": 0.1094
+            }
+          ]
+        },
+        {
+          "time": 1.95,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.5
+            },
+            {
+              "label": "Motor vehicle (road)",
+              "score": 0.1484
+            },
+            {
+              "label": "Motorcycle",
+              "score": 0.1094
+            },
+            {
+              "label": "Car",
+              "score": 0.082
+            }
+          ]
+        },
+        {
+          "time": 2.925,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.8008
+            },
+            {
+              "label": "Rail transport",
+              "score": 0.5859
+            },
+            {
+              "label": "Train",
+              "score": 0.5
+            },
+            {
+              "label": "Railroad car, train wagon",
+              "score": 0.332
+            }
+          ]
+        },
+        {
+          "time": 3.9,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.668
+            },
+            {
+              "label": "Rail transport",
+              "score": 0.4141
+            },
+            {
+              "label": "Train",
+              "score": 0.332
+            },
+            {
+              "label": "Subway, metro, underground",
+              "score": 0.2617
+            }
+          ]
+        },
+        {
+          "time": 4.875,
+          "labels": [
+            {
+              "label": "Rail transport",
+              "score": 0.8906
+            },
+            {
+              "label": "Vehicle",
+              "score": 0.8906
+            },
+            {
+              "label": "Train",
+              "score": 0.8008
+            },
+            {
+              "label": "Subway, metro, underground",
+              "score": 0.7383
+            }
+          ]
+        },
+        {
+          "time": 5.85,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.7383
+            },
+            {
+              "label": "Rail transport",
+              "score": 0.4141
+            },
+            {
+              "label": "Subway, metro, underground",
+              "score": 0.332
+            },
+            {
+              "label": "Train",
+              "score": 0.332
+            }
+          ]
+        },
+        {
+          "time": 6.825,
+          "labels": [
+            {
+              "label": "Subway, metro, underground",
+              "score": 0.5
+            },
+            {
+              "label": "Vehicle",
+              "score": 0.5
+            },
+            {
+              "label": "Train",
+              "score": 0.4141
+            },
+            {
+              "label": "Rail transport",
+              "score": 0.4141
+            }
+          ]
+        },
+        {
+          "time": 7.8,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.7383
+            },
+            {
+              "label": "Aircraft",
+              "score": 0.1484
+            },
+            {
+              "label": "Fixed-wing aircraft, airplane",
+              "score": 0.1094
+            },
+            {
+              "label": "Bus",
+              "score": 0.082
+            }
+          ]
+        },
+        {
+          "time": 8.775,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.5859
+            },
+            {
+              "label": "Fixed-wing aircraft, airplane",
+              "score": 0.1484
+            },
+            {
+              "label": "Aircraft",
+              "score": 0.1484
+            },
+            {
+              "label": "Bus",
+              "score": 0.0586
+            }
+          ]
+        },
+        {
+          "time": 9.75,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.5
+            },
+            {
+              "label": "Bus",
+              "score": 0.1484
+            },
+            {
+              "label": "Motor vehicle (road)",
+              "score": 0.1484
+            },
+            {
+              "label": "Car",
+              "score": 0.1094
+            }
+          ]
+        },
+        {
+          "time": 10.725,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.1094
+            },
+            {
+              "label": "Whoosh, swoosh, swish",
+              "score": 0.082
+            },
+            {
+              "label": "Motor vehicle (road)",
+              "score": 0.0586
+            },
+            {
+              "label": "Arrow",
+              "score": 0.0586
+            }
+          ]
+        },
+        {
+          "time": 11.7,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.1094
+            },
+            {
+              "label": "Motor vehicle (road)",
+              "score": 0.043
+            },
+            {
+              "label": "Car",
+              "score": 0.0312
+            },
+            {
+              "label": "Silence",
+              "score": 0.0195
+            }
+          ]
+        }
+      ],
+      "rms": 0.09119120240211487,
+      "peak": 0.8400000333786011,
+      "envelope": [
+        0.00038,
+        0.00138,
+        0.00258,
+        0.00389,
+        0.00493,
+        0.00725,
+        0.01096,
+        0.01328,
+        0.0208,
+        0.0277,
+        0.03962,
+        0.04729,
+        0.05308,
+        0.08579,
+        0.14516,
+        0.18248,
+        0.11544,
+        0.11092,
+        0.13693,
+        0.16397,
+        0.1428,
+        0.10962,
+        0.12495,
+        0.15095,
+        0.19196,
+        0.13096,
+        0.12592,
+        0.16231,
+        0.15279,
+        0.11773,
+        0.10402,
+        0.08745,
+        0.07996,
+        0.07322,
+        0.06812,
+        0.05835,
+        0.05872,
+        0.04938,
+        0.04853,
+        0.04142,
+        0.03785,
+        0.02987,
+        0.03287,
+        0.02722,
+        0.02352,
+        0.02052,
+        0.01586,
+        0.0116
+      ],
+      "bands": [
+        0.1484,
+        0.7721,
+        0.0779,
+        0.0015
+      ]
+    },
+    {
+      "id": "crossing",
+      "name": "Street traffic",
+      "description": "Passing traffic at a city intersection",
+      "mode": "bed",
+      "credit": "Joseph Sardin · BigSoundBank · CC0",
+      "source": "https://bigsoundbank.com/parisian-crossing-1-s3030.html",
+      "level": 0.8,
+      "url": "assets/sounds/crossing.wav",
+      "duration": 10.0,
+      "labels": [
+        {
+          "label": "Vehicle",
+          "score": 0.3061
+        },
+        {
+          "label": "Motor vehicle (road)",
+          "score": 0.0973
+        },
+        {
+          "label": "Car",
+          "score": 0.0771
+        },
+        {
+          "label": "Traffic noise, roadway noise",
+          "score": 0.0607
+        }
+      ],
+      "frames": [
+        {
+          "time": 0.0,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.4141
+            },
+            {
+              "label": "Traffic noise, roadway noise",
+              "score": 0.1484
+            },
+            {
+              "label": "Motor vehicle (road)",
+              "score": 0.1484
+            },
+            {
+              "label": "Car",
+              "score": 0.1094
+            }
+          ]
+        },
+        {
+          "time": 0.975,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.4141
+            },
+            {
+              "label": "Motor vehicle (road)",
+              "score": 0.1094
+            },
+            {
+              "label": "Ship",
+              "score": 0.082
+            },
+            {
+              "label": "Boat, Water vehicle",
+              "score": 0.082
+            }
+          ]
+        },
+        {
+          "time": 1.95,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.2617
+            },
+            {
+              "label": "Wind",
+              "score": 0.1094
+            },
+            {
+              "label": "Wind noise (microphone)",
+              "score": 0.1094
+            },
+            {
+              "label": "Boat, Water vehicle",
+              "score": 0.082
+            }
+          ]
+        },
+        {
+          "time": 2.925,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.1484
+            },
+            {
+              "label": "Speech",
+              "score": 0.1484
+            },
+            {
+              "label": "Outside, urban or manmade",
+              "score": 0.1094
+            },
+            {
+              "label": "Car",
+              "score": 0.082
+            }
+          ]
+        },
+        {
+          "time": 3.9,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.2617
+            },
+            {
+              "label": "Traffic noise, roadway noise",
+              "score": 0.1484
+            },
+            {
+              "label": "Car",
+              "score": 0.1484
+            },
+            {
+              "label": "Motor vehicle (road)",
+              "score": 0.1484
+            }
+          ]
+        },
+        {
+          "time": 4.875,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.332
+            },
+            {
+              "label": "Traffic noise, roadway noise",
+              "score": 0.2617
+            },
+            {
+              "label": "Motor vehicle (road)",
+              "score": 0.1992
+            },
+            {
+              "label": "Car",
+              "score": 0.1484
+            }
+          ]
+        },
+        {
+          "time": 5.85,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.2617
+            },
+            {
+              "label": "Bicycle",
+              "score": 0.1484
+            },
+            {
+              "label": "Outside, urban or manmade",
+              "score": 0.082
+            },
+            {
+              "label": "Car",
+              "score": 0.0586
+            }
+          ]
+        },
+        {
+          "time": 6.825,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.332
+            },
+            {
+              "label": "Motor vehicle (road)",
+              "score": 0.1484
+            },
+            {
+              "label": "Car",
+              "score": 0.1484
+            },
+            {
+              "label": "Outside, urban or manmade",
+              "score": 0.082
+            }
+          ]
+        },
+        {
+          "time": 7.8,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.332
+            },
+            {
+              "label": "Field recording",
+              "score": 0.1992
+            },
+            {
+              "label": "Motor vehicle (road)",
+              "score": 0.1094
+            },
+            {
+              "label": "Wind",
+              "score": 0.1094
+            }
+          ]
+        },
+        {
+          "time": 8.775,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.5
+            },
+            {
+              "label": "Motor vehicle (road)",
+              "score": 0.1484
+            },
+            {
+              "label": "Traffic noise, roadway noise",
+              "score": 0.1094
+            },
+            {
+              "label": "Car",
+              "score": 0.1094
+            }
+          ]
+        },
+        {
+          "time": 9.75,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.1094
+            },
+            {
+              "label": "Motor vehicle (road)",
+              "score": 0.0586
+            },
+            {
+              "label": "Car",
+              "score": 0.043
+            },
+            {
+              "label": "Boat, Water vehicle",
+              "score": 0.0312
+            }
+          ]
+        }
+      ],
+      "rms": 0.11730756610631943,
+      "peak": 0.8399999737739563,
+      "envelope": [
+        0.11207,
+        0.10612,
+        0.10744,
+        0.11537,
+        0.12691,
+        0.12661,
+        0.11344,
+        0.13344,
+        0.13628,
+        0.12314,
+        0.11439,
+        0.11436,
+        0.11574,
+        0.10432,
+        0.12124,
+        0.10956,
+        0.09629,
+        0.10585,
+        0.09972,
+        0.10706,
+        0.12056,
+        0.13969,
+        0.14003,
+        0.13159,
+        0.13315,
+        0.12225,
+        0.11614,
+        0.1115,
+        0.10455,
+        0.10295,
+        0.11126,
+        0.10137,
+        0.10625,
+        0.10889,
+        0.13043,
+        0.12598,
+        0.11713,
+        0.12053,
+        0.12227,
+        0.11499
+      ],
+      "bands": [
+        0.5074,
+        0.4261,
+        0.0649,
+        0.0015
+      ]
+    },
+    {
+      "id": "car",
+      "name": "Car passing",
+      "description": "Tires rise and fade as a car passes",
+      "mode": "event",
+      "credit": "Joseph Sardin · BigSoundBank · CC0",
+      "source": "https://bigsoundbank.com/car-passing-50km-h-3-s2987.html",
+      "level": 0.82,
+      "url": "assets/sounds/car.wav",
+      "duration": 12.0,
+      "labels": [
+        {
+          "label": "Vehicle",
+          "score": 0.4408
+        },
+        {
+          "label": "Motor vehicle (road)",
+          "score": 0.1965
+        },
+        {
+          "label": "Car",
+          "score": 0.1565
+        },
+        {
+          "label": "Traffic noise, roadway noise",
+          "score": 0.0853
+        }
+      ],
+      "frames": [
+        {
+          "time": 0.0,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.1992
+            },
+            {
+              "label": "Outside, urban or manmade",
+              "score": 0.1094
+            },
+            {
+              "label": "Wind",
+              "score": 0.1094
+            },
+            {
+              "label": "Car",
+              "score": 0.082
+            }
+          ]
+        },
+        {
+          "time": 0.975,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.1992
+            },
+            {
+              "label": "Outside, urban or manmade",
+              "score": 0.1094
+            },
+            {
+              "label": "Car",
+              "score": 0.1094
+            },
+            {
+              "label": "Motor vehicle (road)",
+              "score": 0.1094
+            }
+          ]
+        },
+        {
+          "time": 1.95,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.5
+            },
+            {
+              "label": "Motor vehicle (road)",
+              "score": 0.1992
+            },
+            {
+              "label": "Car",
+              "score": 0.1992
+            },
+            {
+              "label": "Outside, urban or manmade",
+              "score": 0.1094
+            }
+          ]
+        },
+        {
+          "time": 2.925,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.5
+            },
+            {
+              "label": "Car",
+              "score": 0.2617
+            },
+            {
+              "label": "Motor vehicle (road)",
+              "score": 0.2617
+            },
+            {
+              "label": "Outside, urban or manmade",
+              "score": 0.1484
+            }
+          ]
+        },
+        {
+          "time": 3.9,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.5859
+            },
+            {
+              "label": "Car",
+              "score": 0.332
+            },
+            {
+              "label": "Motor vehicle (road)",
+              "score": 0.332
+            },
+            {
+              "label": "Car passing by",
+              "score": 0.1094
+            }
+          ]
+        },
+        {
+          "time": 4.875,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.7383
+            },
+            {
+              "label": "Motor vehicle (road)",
+              "score": 0.4141
+            },
+            {
+              "label": "Car",
+              "score": 0.332
+            },
+            {
+              "label": "Traffic noise, roadway noise",
+              "score": 0.2617
+            }
+          ]
+        },
+        {
+          "time": 5.85,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.4141
+            },
+            {
+              "label": "Motor vehicle (road)",
+              "score": 0.1992
+            },
+            {
+              "label": "Car",
+              "score": 0.1484
+            },
+            {
+              "label": "Bus",
+              "score": 0.082
+            }
+          ]
+        },
+        {
+          "time": 6.825,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.7383
+            },
+            {
+              "label": "Traffic noise, roadway noise",
+              "score": 0.5859
+            },
+            {
+              "label": "Motor vehicle (road)",
+              "score": 0.4141
+            },
+            {
+              "label": "Bus",
+              "score": 0.1992
+            }
+          ]
+        },
+        {
+          "time": 7.8,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.7383
+            },
+            {
+              "label": "Motor vehicle (road)",
+              "score": 0.2617
+            },
+            {
+              "label": "Traffic noise, roadway noise",
+              "score": 0.2617
+            },
+            {
+              "label": "Car",
+              "score": 0.1484
+            }
+          ]
+        },
+        {
+          "time": 8.775,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.4141
+            },
+            {
+              "label": "Motor vehicle (road)",
+              "score": 0.1992
+            },
+            {
+              "label": "Car",
+              "score": 0.1992
+            },
+            {
+              "label": "Outside, urban or manmade",
+              "score": 0.1484
+            }
+          ]
+        },
+        {
+          "time": 9.75,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.332
+            },
+            {
+              "label": "White noise",
+              "score": 0.1484
+            },
+            {
+              "label": "Bus",
+              "score": 0.082
+            },
+            {
+              "label": "Car",
+              "score": 0.082
+            }
+          ]
+        },
+        {
+          "time": 10.725,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.2617
+            },
+            {
+              "label": "Car",
+              "score": 0.082
+            },
+            {
+              "label": "Motor vehicle (road)",
+              "score": 0.082
+            },
+            {
+              "label": "Outside, urban or manmade",
+              "score": 0.0586
+            }
+          ]
+        },
+        {
+          "time": 11.7,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.1094
+            },
+            {
+              "label": "Motor vehicle (road)",
+              "score": 0.082
+            },
+            {
+              "label": "Car",
+              "score": 0.0586
+            },
+            {
+              "label": "Silence",
+              "score": 0.0312
+            }
+          ]
+        }
+      ],
+      "rms": 0.07297166436910629,
+      "peak": 0.8399999737739563,
+      "envelope": [
+        0.00343,
+        0.00354,
+        0.00478,
+        0.00613,
+        0.00668,
+        0.00802,
+        0.00923,
+        0.01155,
+        0.01259,
+        0.01433,
+        0.01659,
+        0.02222,
+        0.02591,
+        0.03441,
+        0.04357,
+        0.05586,
+        0.07944,
+        0.10201,
+        0.13059,
+        0.15994,
+        0.17581,
+        0.16713,
+        0.1771,
+        0.17474,
+        0.12985,
+        0.11058,
+        0.08795,
+        0.07307,
+        0.05981,
+        0.05545,
+        0.05055,
+        0.04465,
+        0.04228,
+        0.03902,
+        0.0372,
+        0.03531,
+        0.0326,
+        0.03478,
+        0.0322,
+        0.02903,
+        0.02767,
+        0.02575,
+        0.0248,
+        0.02196,
+        0.02006,
+        0.01701,
+        0.01509,
+        0.01335
+      ],
+      "bands": [
+        0.2282,
+        0.4041,
+        0.363,
+        0.0048
+      ]
+    },
+    {
+      "id": "kids",
+      "name": "Kids playing",
+      "description": "Children playing on a playground",
+      "mode": "bed",
+      "credit": "Joseph Sardin · CC0",
+      "source": "https://bigsoundbank.com/recreation-kindergarten-7-s2746.html",
+      "url": "assets/sounds/kids.wav",
+      "duration": 12.0,
+      "labels": [
+        {
+          "label": "Speech",
+          "score": 0.1815
+        },
+        {
+          "label": "Animal",
+          "score": 0.1731
+        },
+        {
+          "label": "Children playing",
+          "score": 0.1088
+        },
+        {
+          "label": "Fowl",
+          "score": 0.0439
+        }
+      ],
+      "frames": [
+        {
+          "time": 0.0,
+          "labels": [
+            {
+              "label": "Animal",
+              "score": 0.082
+            },
+            {
+              "label": "Music",
+              "score": 0.082
+            },
+            {
+              "label": "Bird vocalization, bird call, bird song",
+              "score": 0.0312
+            },
+            {
+              "label": "Wild animals",
+              "score": 0.0312
+            }
+          ]
+        },
+        {
+          "time": 0.975,
+          "labels": [
+            {
+              "label": "Animal",
+              "score": 0.332
+            },
+            {
+              "label": "Wild animals",
+              "score": 0.1992
+            },
+            {
+              "label": "Bird",
+              "score": 0.1992
+            },
+            {
+              "label": "Fowl",
+              "score": 0.1992
+            }
+          ]
+        },
+        {
+          "time": 1.95,
+          "labels": [
+            {
+              "label": "Animal",
+              "score": 0.4141
+            },
+            {
+              "label": "Domestic animals, pets",
+              "score": 0.2617
+            },
+            {
+              "label": "Dog",
+              "score": 0.2617
+            },
+            {
+              "label": "Turkey",
+              "score": 0.082
+            }
+          ]
+        },
+        {
+          "time": 2.925,
+          "labels": [
+            {
+              "label": "Dog",
+              "score": 0.1992
+            },
+            {
+              "label": "Animal",
+              "score": 0.1992
+            },
+            {
+              "label": "Domestic animals, pets",
+              "score": 0.1484
+            },
+            {
+              "label": "Speech",
+              "score": 0.1094
+            }
+          ]
+        },
+        {
+          "time": 3.9,
+          "labels": [
+            {
+              "label": "Speech",
+              "score": 0.2617
+            },
+            {
+              "label": "Children playing",
+              "score": 0.1992
+            },
+            {
+              "label": "Animal",
+              "score": 0.1094
+            },
+            {
+              "label": "Child speech, kid speaking",
+              "score": 0.0586
+            }
+          ]
+        },
+        {
+          "time": 4.875,
+          "labels": [
+            {
+              "label": "Animal",
+              "score": 0.2617
+            },
+            {
+              "label": "Children playing",
+              "score": 0.1484
+            },
+            {
+              "label": "Fowl",
+              "score": 0.1094
+            },
+            {
+              "label": "Livestock, farm animals, working animals",
+              "score": 0.1094
+            }
+          ]
+        },
+        {
+          "time": 5.85,
+          "labels": [
+            {
+              "label": "Animal",
+              "score": 0.1992
+            },
+            {
+              "label": "Chirp, tweet",
+              "score": 0.1484
+            },
+            {
+              "label": "Bird vocalization, bird call, bird song",
+              "score": 0.1094
+            },
+            {
+              "label": "Bird",
+              "score": 0.1094
+            }
+          ]
+        },
+        {
+          "time": 6.825,
+          "labels": [
+            {
+              "label": "Children playing",
+              "score": 0.1992
+            },
+            {
+              "label": "Speech",
+              "score": 0.1484
+            },
+            {
+              "label": "Child speech, kid speaking",
+              "score": 0.0586
+            },
+            {
+              "label": "Animal",
+              "score": 0.043
+            }
+          ]
+        },
+        {
+          "time": 7.8,
+          "labels": [
+            {
+              "label": "Children playing",
+              "score": 0.668
+            },
+            {
+              "label": "Speech",
+              "score": 0.5859
+            },
+            {
+              "label": "Child speech, kid speaking",
+              "score": 0.1992
+            },
+            {
+              "label": "Children shouting",
+              "score": 0.082
+            }
+          ]
+        },
+        {
+          "time": 8.775,
+          "labels": [
+            {
+              "label": "Speech",
+              "score": 0.668
+            },
+            {
+              "label": "Children playing",
+              "score": 0.1992
+            },
+            {
+              "label": "Child speech, kid speaking",
+              "score": 0.082
+            },
+            {
+              "label": "Children shouting",
+              "score": 0.043
+            }
+          ]
+        },
+        {
+          "time": 9.75,
+          "labels": [
+            {
+              "label": "Speech",
+              "score": 0.5859
+            },
+            {
+              "label": "Run",
+              "score": 0.082
+            },
+            {
+              "label": "Outside, rural or natural",
+              "score": 0.0312
+            },
+            {
+              "label": "Outside, urban or manmade",
+              "score": 0.0312
+            }
+          ]
+        },
+        {
+          "time": 10.725,
+          "labels": [
+            {
+              "label": "Animal",
+              "score": 0.5
+            },
+            {
+              "label": "Livestock, farm animals, working animals",
+              "score": 0.332
+            },
+            {
+              "label": "Wild animals",
+              "score": 0.2617
+            },
+            {
+              "label": "Fowl",
+              "score": 0.2617
+            }
+          ]
+        },
+        {
+          "time": 11.7,
+          "labels": [
+            {
+              "label": "Animal",
+              "score": 0.1094
+            },
+            {
+              "label": "Bird",
+              "score": 0.0586
+            },
+            {
+              "label": "Wild animals",
+              "score": 0.0586
+            },
+            {
+              "label": "Livestock, farm animals, working animals",
+              "score": 0.043
+            }
+          ]
+        }
+      ],
+      "rms": 0.061149075627326965,
+      "peak": 0.8399999737739563,
+      "envelope": [
+        0.04283,
+        0.07701,
+        0.06346,
+        0.0575,
+        0.04718,
+        0.03282,
+        0.03076,
+        0.06286,
+        0.21436,
+        0.04388,
+        0.06602,
+        0.06699,
+        0.01559,
+        0.08811,
+        0.07231,
+        0.02807,
+        0.03126,
+        0.02755,
+        0.01684,
+        0.01919,
+        0.04871,
+        0.05751,
+        0.02439,
+        0.03255,
+        0.03028,
+        0.02288,
+        0.02263,
+        0.03792,
+        0.04343,
+        0.02559,
+        0.13622,
+        0.05731,
+        0.03218,
+        0.0379,
+        0.03465,
+        0.06469,
+        0.04814,
+        0.16414,
+        0.08399,
+        0.03033,
+        0.02141,
+        0.02264,
+        0.0185,
+        0.02142,
+        0.01451,
+        0.01405,
+        0.01914,
+        0.01747
+      ],
+      "bands": [
+        0.0021,
+        0.0497,
+        0.9442,
+        0.004
+      ]
+    },
+    {
       "id": "wind",
-      "name": "Wind",
+      "name": "Wind in trees",
       "description": "Wind gusting outside",
       "icon": "≋",
       "mode": "bed",
@@ -1237,218 +2920,31 @@ window.HOME_CATALOG = {
       ]
     },
     {
-      "id": "bells",
-      "name": "Church bells",
-      "description": "Distant resonant bell tones",
-      "icon": "♢",
-      "mode": "event",
-      "credit": "acclivity · CC BY-NC 3.0 (ESC-50 excerpt)",
-      "source": "https://freesound.org/s/13571/",
-      "url": "assets/sounds/bells.wav",
-      "duration": 5.0,
-      "labels": [
-        {
-          "label": "Bell",
-          "score": 0.8301
-        },
-        {
-          "label": "Church bell",
-          "score": 0.7142
-        },
-        {
-          "label": "Musical instrument",
-          "score": 0.2005
-        },
-        {
-          "label": "Music",
-          "score": 0.0768
-        }
-      ],
-      "frames": [
-        {
-          "time": 0.0,
-          "labels": [
-            {
-              "label": "Bell",
-              "score": 0.9961
-            },
-            {
-              "label": "Church bell",
-              "score": 0.8516
-            },
-            {
-              "label": "Musical instrument",
-              "score": 0.1484
-            },
-            {
-              "label": "Music",
-              "score": 0.043
-            }
-          ]
-        },
-        {
-          "time": 0.975,
-          "labels": [
-            {
-              "label": "Bell",
-              "score": 0.9961
-            },
-            {
-              "label": "Church bell",
-              "score": 0.8906
-            },
-            {
-              "label": "Musical instrument",
-              "score": 0.1992
-            },
-            {
-              "label": "Music",
-              "score": 0.043
-            }
-          ]
-        },
-        {
-          "time": 1.95,
-          "labels": [
-            {
-              "label": "Bell",
-              "score": 0.9961
-            },
-            {
-              "label": "Church bell",
-              "score": 0.8906
-            },
-            {
-              "label": "Musical instrument",
-              "score": 0.332
-            },
-            {
-              "label": "Music",
-              "score": 0.1484
-            }
-          ]
-        },
-        {
-          "time": 2.925,
-          "labels": [
-            {
-              "label": "Bell",
-              "score": 0.9961
-            },
-            {
-              "label": "Church bell",
-              "score": 0.8008
-            },
-            {
-              "label": "Musical instrument",
-              "score": 0.2617
-            },
-            {
-              "label": "Music",
-              "score": 0.0586
-            }
-          ]
-        },
-        {
-          "time": 3.9,
-          "labels": [
-            {
-              "label": "Bell",
-              "score": 0.9961
-            },
-            {
-              "label": "Church bell",
-              "score": 0.8516
-            },
-            {
-              "label": "Musical instrument",
-              "score": 0.2617
-            },
-            {
-              "label": "Music",
-              "score": 0.0586
-            }
-          ]
-        },
-        {
-          "time": 4.875,
-          "labels": [
-            {
-              "label": "Music",
-              "score": 0.1094
-            },
-            {
-              "label": "Vehicle horn, car horn, honking",
-              "score": 0.043
-            },
-            {
-              "label": "Alarm",
-              "score": 0.0312
-            },
-            {
-              "label": "Air horn, truck horn",
-              "score": 0.0312
-            }
-          ]
-        }
-      ],
-      "rms": 0.13484743237495422,
-      "peak": 0.8399999737739563,
-      "envelope": [
-        0.14527,
-        0.12031,
-        0.10369,
-        0.08984,
-        0.05929,
-        0.10507,
-        0.12164,
-        0.10438,
-        0.05842,
-        0.20768,
-        0.17957,
-        0.11157,
-        0.08058,
-        0.05837,
-        0.11782,
-        0.10768,
-        0.14201,
-        0.09697,
-        0.1974,
-        0.2718
-      ],
-      "bands": [
-        0.0039,
-        0.832,
-        0.1628,
-        0.0014
-      ]
-    },
-    {
-      "id": "fire",
-      "name": "Crackling fire",
-      "description": "Small crackles of a fire",
-      "icon": "♨",
+      "id": "fountain",
+      "name": "Fountain",
+      "description": "Water trickles and splashes into a basin",
       "mode": "bed",
-      "credit": "lgarrett · CC BY 3.0 (ESC-10 excerpt)",
-      "source": "https://freesound.org/s/17150/",
-      "url": "assets/sounds/fire.wav",
-      "duration": 5.0,
+      "credit": "Olivier du Japon · BigSoundBank · CC0",
+      "source": "https://bigsoundbank.com/fontaine-de-temple-japonais-s0913.html",
+      "level": 0.85,
+      "url": "assets/sounds/fountain.wav",
+      "duration": 12.0,
       "labels": [
         {
-          "label": "Animal",
-          "score": 0.0762
+          "label": "Pour",
+          "score": 0.528
         },
         {
-          "label": "Outside, rural or natural",
-          "score": 0.0677
+          "label": "Trickle, dribble",
+          "score": 0.4627
         },
         {
-          "label": "Fire",
-          "score": 0.0371
+          "label": "Liquid",
+          "score": 0.4327
         },
         {
-          "label": "Wild animals",
-          "score": 0.0345
+          "label": "Water",
+          "score": 0.3987
         }
       ],
       "frames": [
@@ -1456,207 +2952,20 @@ window.HOME_CATALOG = {
           "time": 0.0,
           "labels": [
             {
-              "label": "Animal",
-              "score": 0.082
+              "label": "Water",
+              "score": 0.2617
             },
             {
-              "label": "Wild animals",
-              "score": 0.082
-            },
-            {
-              "label": "Snake",
-              "score": 0.0586
-            },
-            {
-              "label": "Bird",
-              "score": 0.0586
-            }
-          ]
-        },
-        {
-          "time": 0.975,
-          "labels": [
-            {
-              "label": "Fire",
-              "score": 0.082
-            },
-            {
-              "label": "Animal",
-              "score": 0.0586
-            },
-            {
-              "label": "Outside, rural or natural",
-              "score": 0.0586
-            },
-            {
-              "label": "Crackle",
-              "score": 0.0586
-            }
-          ]
-        },
-        {
-          "time": 1.95,
-          "labels": [
-            {
-              "label": "Crackle",
-              "score": 0.082
-            },
-            {
-              "label": "Fire",
-              "score": 0.082
-            },
-            {
-              "label": "Animal",
-              "score": 0.0586
-            },
-            {
-              "label": "Wild animals",
-              "score": 0.043
-            }
-          ]
-        },
-        {
-          "time": 2.925,
-          "labels": [
-            {
-              "label": "Outside, rural or natural",
+              "label": "Liquid",
               "score": 0.1484
             },
             {
-              "label": "Crackle",
-              "score": 0.0586
-            },
-            {
-              "label": "Fire",
-              "score": 0.0586
-            },
-            {
-              "label": "Animal",
-              "score": 0.0586
-            }
-          ]
-        },
-        {
-          "time": 3.9,
-          "labels": [
-            {
-              "label": "Outside, rural or natural",
-              "score": 0.1992
-            },
-            {
-              "label": "Animal",
-              "score": 0.1992
-            },
-            {
-              "label": "Bird",
+              "label": "Water tap, faucet",
               "score": 0.1094
             },
             {
-              "label": "Wild animals",
+              "label": "Pour",
               "score": 0.082
-            }
-          ]
-        },
-        {
-          "time": 4.875,
-          "labels": [
-            {
-              "label": "Sound effect",
-              "score": 0.082
-            },
-            {
-              "label": "Silence",
-              "score": 0.082
-            },
-            {
-              "label": "Crack",
-              "score": 0.0586
-            },
-            {
-              "label": "Breaking",
-              "score": 0.043
-            }
-          ]
-        }
-      ],
-      "rms": 0.029622415080666542,
-      "peak": 0.8399999737739563,
-      "envelope": [
-        0.00975,
-        0.01224,
-        0.0132,
-        0.01963,
-        0.01856,
-        0.01734,
-        0.04284,
-        0.03734,
-        0.03124,
-        0.01686,
-        0.02383,
-        0.05705,
-        0.01888,
-        0.01802,
-        0.05152,
-        0.03768,
-        0.01207,
-        0.03686,
-        0.01019,
-        0.03775
-      ],
-      "bands": [
-        0.5736,
-        0.0286,
-        0.1369,
-        0.2609
-      ]
-    },
-    {
-      "id": "clock",
-      "name": "Clock ticking",
-      "description": "Steady ticks from a clock",
-      "icon": "◷",
-      "mode": "event",
-      "credit": "dobroide · CC BY 3.0 (ESC-10 excerpt)",
-      "source": "https://freesound.org/s/21934/",
-      "url": "assets/sounds/clock.wav",
-      "duration": 5.0,
-      "labels": [
-        {
-          "label": "Music",
-          "score": 0.2663
-        },
-        {
-          "label": "Musical instrument",
-          "score": 0.0365
-        },
-        {
-          "label": "Hammond organ",
-          "score": 0.0332
-        },
-        {
-          "label": "Organ",
-          "score": 0.0332
-        }
-      ],
-      "frames": [
-        {
-          "time": 0.0,
-          "labels": [
-            {
-              "label": "Music",
-              "score": 0.1992
-            },
-            {
-              "label": "Musical instrument",
-              "score": 0.0586
-            },
-            {
-              "label": "Percussion",
-              "score": 0.0586
-            },
-            {
-              "label": "Synthesizer",
-              "score": 0.0312
             }
           ]
         },
@@ -1664,206 +2973,20 @@ window.HOME_CATALOG = {
           "time": 0.975,
           "labels": [
             {
-              "label": "Music",
-              "score": 0.1992
-            },
-            {
-              "label": "Musical instrument",
-              "score": 0.0586
-            },
-            {
-              "label": "Percussion",
-              "score": 0.0586
-            },
-            {
-              "label": "Wood block",
-              "score": 0.043
-            }
-          ]
-        },
-        {
-          "time": 1.95,
-          "labels": [
-            {
-              "label": "Music",
-              "score": 0.8008
-            },
-            {
-              "label": "Hammond organ",
-              "score": 0.1992
-            },
-            {
-              "label": "Organ",
-              "score": 0.1992
-            },
-            {
-              "label": "Keyboard (musical)",
-              "score": 0.1484
-            }
-          ]
-        },
-        {
-          "time": 2.925,
-          "labels": [
-            {
-              "label": "Music",
-              "score": 0.1992
-            },
-            {
-              "label": "Musical instrument",
-              "score": 0.0586
-            },
-            {
-              "label": "Synthesizer",
-              "score": 0.0312
-            },
-            {
-              "label": "Keyboard (musical)",
-              "score": 0.0312
-            }
-          ]
-        },
-        {
-          "time": 3.9,
-          "labels": [
-            {
-              "label": "Music",
-              "score": 0.1992
-            },
-            {
-              "label": "Musical instrument",
-              "score": 0.043
-            },
-            {
-              "label": "Drum machine",
-              "score": 0.0312
-            },
-            {
-              "label": "Percussion",
-              "score": 0.0312
-            }
-          ]
-        },
-        {
-          "time": 4.875,
-          "labels": [
-            {
-              "label": "Speech",
-              "score": 0.1094
-            },
-            {
-              "label": "Silence",
-              "score": 0.082
-            },
-            {
-              "label": "Sound effect",
-              "score": 0.0195
-            },
-            {
-              "label": "Speech synthesizer",
-              "score": 0.0117
-            }
-          ]
-        }
-      ],
-      "rms": 0.06461571902036667,
-      "peak": 0.8399999737739563,
-      "envelope": [
-        0.02151,
-        0.01828,
-        0.12294,
-        0.02154,
-        0.01645,
-        0.01778,
-        0.11401,
-        0.02251,
-        0.02389,
-        0.02221,
-        0.13857,
-        0.02684,
-        0.0169,
-        0.02302,
-        0.11841,
-        0.02056,
-        0.03319,
-        0.02125,
-        0.11981,
-        0.02969
-      ],
-      "bands": [
-        0.4049,
-        0.0809,
-        0.4941,
-        0.0201
-      ]
-    },
-    {
-      "id": "rooster",
-      "name": "Rooster at dawn",
-      "description": "A rooster crowing",
-      "mode": "event",
-      "credit": "philippe b · CC0 (ESC-50 excerpt)",
-      "source": "https://freesound.org/s/27724/",
-      "url": "assets/sounds/rooster.wav",
-      "duration": 5.0,
-      "labels": [
-        {
-          "label": "Silence",
-          "score": 0.4004
-        },
-        {
-          "label": "Animal",
-          "score": 0.1524
-        },
-        {
-          "label": "Neigh, whinny",
-          "score": 0.1113
-        },
-        {
-          "label": "Livestock, farm animals, working animals",
-          "score": 0.0553
-        }
-      ],
-      "frames": [
-        {
-          "time": 0.0,
-          "labels": [
-            {
-              "label": "Animal",
-              "score": 0.5
-            },
-            {
-              "label": "Livestock, farm animals, working animals",
-              "score": 0.332
-            },
-            {
-              "label": "Chicken, rooster",
-              "score": 0.332
-            },
-            {
-              "label": "Fowl",
-              "score": 0.332
-            }
-          ]
-        },
-        {
-          "time": 0.975,
-          "labels": [
-            {
-              "label": "Neigh, whinny",
-              "score": 0.668
-            },
-            {
-              "label": "Animal",
+              "label": "Pour",
               "score": 0.4141
             },
             {
-              "label": "Horse",
-              "score": 0.332
+              "label": "Trickle, dribble",
+              "score": 0.2617
             },
             {
-              "label": "Wild animals",
+              "label": "Liquid",
               "score": 0.2617
+            },
+            {
+              "label": "Water",
+              "score": 0.1484
             }
           ]
         },
@@ -1871,20 +2994,20 @@ window.HOME_CATALOG = {
           "time": 1.95,
           "labels": [
             {
-              "label": "Clang",
+              "label": "Water",
+              "score": 0.4141
+            },
+            {
+              "label": "Pour",
+              "score": 0.2617
+            },
+            {
+              "label": "Trickle, dribble",
               "score": 0.1992
             },
             {
-              "label": "Sound effect",
-              "score": 0.1484
-            },
-            {
-              "label": "Ding",
-              "score": 0.1484
-            },
-            {
-              "label": "Beep, bleep",
-              "score": 0.1484
+              "label": "Liquid",
+              "score": 0.1992
             }
           ]
         },
@@ -1892,20 +3015,20 @@ window.HOME_CATALOG = {
           "time": 2.925,
           "labels": [
             {
-              "label": "Silence",
+              "label": "Pour",
               "score": 0.8008
             },
             {
-              "label": "Sound effect",
-              "score": 0.0078
+              "label": "Trickle, dribble",
+              "score": 0.7383
             },
             {
-              "label": "Plop",
-              "score": 0.0039
+              "label": "Liquid",
+              "score": 0.5859
             },
             {
-              "label": "Music",
-              "score": 0.0039
+              "label": "Water",
+              "score": 0.4141
             }
           ]
         },
@@ -1913,20 +3036,20 @@ window.HOME_CATALOG = {
           "time": 3.9,
           "labels": [
             {
-              "label": "Silence",
-              "score": 0.8008
+              "label": "Trickle, dribble",
+              "score": 0.5
             },
             {
-              "label": "Sound effect",
-              "score": 0.0078
+              "label": "Pour",
+              "score": 0.5
             },
             {
-              "label": "Plop",
-              "score": 0.0039
+              "label": "Liquid",
+              "score": 0.4141
             },
             {
-              "label": "Music",
-              "score": 0.0039
+              "label": "Water",
+              "score": 0.1992
             }
           ]
         },
@@ -1934,80 +3057,256 @@ window.HOME_CATALOG = {
           "time": 4.875,
           "labels": [
             {
-              "label": "Silence",
+              "label": "Water",
+              "score": 0.4141
+            },
+            {
+              "label": "Trickle, dribble",
+              "score": 0.4141
+            },
+            {
+              "label": "Pour",
+              "score": 0.4141
+            },
+            {
+              "label": "Liquid",
+              "score": 0.2617
+            }
+          ]
+        },
+        {
+          "time": 5.85,
+          "labels": [
+            {
+              "label": "Pour",
+              "score": 0.668
+            },
+            {
+              "label": "Trickle, dribble",
+              "score": 0.5859
+            },
+            {
+              "label": "Liquid",
+              "score": 0.5859
+            },
+            {
+              "label": "Water",
+              "score": 0.5
+            }
+          ]
+        },
+        {
+          "time": 6.825,
+          "labels": [
+            {
+              "label": "Pour",
+              "score": 0.668
+            },
+            {
+              "label": "Liquid",
+              "score": 0.5
+            },
+            {
+              "label": "Trickle, dribble",
+              "score": 0.5
+            },
+            {
+              "label": "Water",
+              "score": 0.5
+            }
+          ]
+        },
+        {
+          "time": 7.8,
+          "labels": [
+            {
+              "label": "Pour",
+              "score": 0.668
+            },
+            {
+              "label": "Trickle, dribble",
+              "score": 0.5859
+            },
+            {
+              "label": "Liquid",
+              "score": 0.4141
+            },
+            {
+              "label": "Water",
+              "score": 0.4141
+            }
+          ]
+        },
+        {
+          "time": 8.775,
+          "labels": [
+            {
+              "label": "Trickle, dribble",
               "score": 0.8008
             },
             {
-              "label": "Sound effect",
-              "score": 0.0078
+              "label": "Pour",
+              "score": 0.8008
             },
             {
-              "label": "Plop",
-              "score": 0.0039
+              "label": "Liquid",
+              "score": 0.668
             },
             {
-              "label": "Music",
-              "score": 0.0039
+              "label": "Water",
+              "score": 0.5
+            }
+          ]
+        },
+        {
+          "time": 9.75,
+          "labels": [
+            {
+              "label": "Trickle, dribble",
+              "score": 0.668
+            },
+            {
+              "label": "Pour",
+              "score": 0.668
+            },
+            {
+              "label": "Liquid",
+              "score": 0.5859
+            },
+            {
+              "label": "Water",
+              "score": 0.5859
+            }
+          ]
+        },
+        {
+          "time": 10.725,
+          "labels": [
+            {
+              "label": "Pour",
+              "score": 0.5859
+            },
+            {
+              "label": "Water",
+              "score": 0.5
+            },
+            {
+              "label": "Trickle, dribble",
+              "score": 0.5
+            },
+            {
+              "label": "Liquid",
+              "score": 0.5
+            }
+          ]
+        },
+        {
+          "time": 11.7,
+          "labels": [
+            {
+              "label": "Liquid",
+              "score": 0.5
+            },
+            {
+              "label": "Pour",
+              "score": 0.332
+            },
+            {
+              "label": "Water",
+              "score": 0.332
+            },
+            {
+              "label": "Trickle, dribble",
+              "score": 0.2617
             }
           ]
         }
       ],
-      "rms": 0.10302785784006119,
+      "rms": 0.046827904880046844,
       "peak": 0.8399999737739563,
       "envelope": [
-        0.04987,
-        0.0764,
-        0.15784,
-        0.18284,
-        0.19699,
-        0.1203,
-        0.19702,
-        0.22938,
-        0.03031,
-        5e-05,
-        5e-05,
-        5e-05,
-        5e-05,
-        5e-05,
-        5e-05,
-        5e-05,
-        5e-05,
-        5e-05,
-        5e-05,
-        5e-05
+        0.05146,
+        0.04486,
+        0.04059,
+        0.05188,
+        0.03936,
+        0.0437,
+        0.04819,
+        0.03969,
+        0.04909,
+        0.04554,
+        0.05024,
+        0.05653,
+        0.04271,
+        0.04395,
+        0.04752,
+        0.04863,
+        0.04418,
+        0.0537,
+        0.03531,
+        0.05724,
+        0.0465,
+        0.04216,
+        0.05219,
+        0.06242,
+        0.04842,
+        0.04529,
+        0.04831,
+        0.03458,
+        0.05242,
+        0.03654,
+        0.05269,
+        0.04728,
+        0.04557,
+        0.04043,
+        0.04201,
+        0.05722,
+        0.04327,
+        0.038,
+        0.04148,
+        0.0506,
+        0.05286,
+        0.04395,
+        0.05704,
+        0.04533,
+        0.039,
+        0.0457,
+        0.03641,
+        0.04542
       ],
       "bands": [
-        0.0368,
-        0.0116,
-        0.9382,
-        0.0134
+        0.0581,
+        0.3085,
+        0.5014,
+        0.132
       ]
     },
     {
-      "id": "door",
-      "name": "Door creaking",
-      "description": "A wooden door hinge creaking",
+      "id": "birds",
+      "name": "Soft birdsong",
+      "description": "Small birds chirp between the lower calls of doves at dawn",
       "mode": "event",
-      "credit": "kyles · CC0 (ESC-50 excerpt)",
-      "source": "https://freesound.org/s/51805/",
-      "url": "assets/sounds/door.wav",
-      "duration": 5.0,
+      "credit": "Joseph Sardin · BigSoundBank · CC0",
+      "source": "https://bigsoundbank.com/awakening-birds-s0222.html",
+      "level": 0.48,
+      "url": "assets/sounds/birds.wav",
+      "duration": 12.0,
       "labels": [
         {
-          "label": "Crying, sobbing",
-          "score": 0.1973
+          "label": "Animal",
+          "score": 0.6935
         },
         {
-          "label": "Baby cry, infant cry",
-          "score": 0.155
+          "label": "Bird",
+          "score": 0.6767
         },
         {
-          "label": "Fart",
-          "score": 0.1113
+          "label": "Wild animals",
+          "score": 0.6289
         },
         {
-          "label": "Squeak",
-          "score": 0.0833
+          "label": "Bird vocalization, bird call, bird song",
+          "score": 0.4721
         }
       ],
       "frames": [
@@ -2016,19 +3315,19 @@ window.HOME_CATALOG = {
           "labels": [
             {
               "label": "Animal",
-              "score": 0.0586
+              "score": 0.668
             },
             {
-              "label": "Inside, small room",
-              "score": 0.0586
+              "label": "Wild animals",
+              "score": 0.332
             },
             {
-              "label": "Musical instrument",
-              "score": 0.043
+              "label": "Bird",
+              "score": 0.332
             },
             {
-              "label": "Domestic animals, pets",
-              "score": 0.043
+              "label": "Livestock, farm animals, working animals",
+              "score": 0.1992
             }
           ]
         },
@@ -2036,20 +3335,20 @@ window.HOME_CATALOG = {
           "time": 0.975,
           "labels": [
             {
-              "label": "Fart",
-              "score": 0.668
+              "label": "Bird",
+              "score": 0.8008
             },
             {
-              "label": "Inside, small room",
-              "score": 0.1094
+              "label": "Wild animals",
+              "score": 0.7383
             },
             {
-              "label": "Air horn, truck horn",
-              "score": 0.1094
+              "label": "Animal",
+              "score": 0.7383
             },
             {
-              "label": "Sound effect",
-              "score": 0.082
+              "label": "Bird vocalization, bird call, bird song",
+              "score": 0.5859
             }
           ]
         },
@@ -2057,20 +3356,20 @@ window.HOME_CATALOG = {
           "time": 1.95,
           "labels": [
             {
-              "label": "Squeak",
-              "score": 0.5
+              "label": "Bird",
+              "score": 0.9688
             },
             {
-              "label": "Theremin",
-              "score": 0.1992
+              "label": "Animal",
+              "score": 0.9688
             },
             {
-              "label": "Door",
-              "score": 0.1484
+              "label": "Wild animals",
+              "score": 0.9414
             },
             {
-              "label": "Sound effect",
-              "score": 0.1094
+              "label": "Pigeon, dove",
+              "score": 0.5859
             }
           ]
         },
@@ -2078,20 +3377,20 @@ window.HOME_CATALOG = {
           "time": 2.925,
           "labels": [
             {
-              "label": "Crying, sobbing",
+              "label": "Bird",
               "score": 0.8516
             },
             {
-              "label": "Baby cry, infant cry",
-              "score": 0.668
+              "label": "Wild animals",
+              "score": 0.8008
             },
             {
-              "label": "Whimper",
-              "score": 0.1484
+              "label": "Animal",
+              "score": 0.8008
             },
             {
-              "label": "Screaming",
-              "score": 0.043
+              "label": "Bird vocalization, bird call, bird song",
+              "score": 0.5859
             }
           ]
         },
@@ -2099,20 +3398,20 @@ window.HOME_CATALOG = {
           "time": 3.9,
           "labels": [
             {
-              "label": "Crying, sobbing",
-              "score": 0.332
+              "label": "Bird",
+              "score": 0.8008
             },
             {
-              "label": "Baby cry, infant cry",
-              "score": 0.2617
+              "label": "Wild animals",
+              "score": 0.7383
             },
             {
               "label": "Animal",
-              "score": 0.1094
+              "score": 0.7383
             },
             {
-              "label": "Whimper",
-              "score": 0.0586
+              "label": "Bird vocalization, bird call, bird song",
+              "score": 0.668
             }
           ]
         },
@@ -2120,53 +3419,228 @@ window.HOME_CATALOG = {
           "time": 4.875,
           "labels": [
             {
-              "label": "Music",
-              "score": 0.1094
+              "label": "Animal",
+              "score": 0.668
             },
             {
-              "label": "Silence",
-              "score": 0.082
+              "label": "Bird",
+              "score": 0.5859
             },
             {
-              "label": "Sound effect",
-              "score": 0.0156
+              "label": "Wild animals",
+              "score": 0.5
             },
             {
-              "label": "Meow",
-              "score": 0.0117
+              "label": "Bird vocalization, bird call, bird song",
+              "score": 0.4141
+            }
+          ]
+        },
+        {
+          "time": 5.85,
+          "labels": [
+            {
+              "label": "Bird",
+              "score": 0.5
+            },
+            {
+              "label": "Animal",
+              "score": 0.5
+            },
+            {
+              "label": "Bird vocalization, bird call, bird song",
+              "score": 0.4141
+            },
+            {
+              "label": "Wild animals",
+              "score": 0.4141
+            }
+          ]
+        },
+        {
+          "time": 6.825,
+          "labels": [
+            {
+              "label": "Bird",
+              "score": 0.5
+            },
+            {
+              "label": "Animal",
+              "score": 0.5
+            },
+            {
+              "label": "Wild animals",
+              "score": 0.4141
+            },
+            {
+              "label": "Bird vocalization, bird call, bird song",
+              "score": 0.332
+            }
+          ]
+        },
+        {
+          "time": 7.8,
+          "labels": [
+            {
+              "label": "Animal",
+              "score": 0.8516
+            },
+            {
+              "label": "Wild animals",
+              "score": 0.8008
+            },
+            {
+              "label": "Bird",
+              "score": 0.8008
+            },
+            {
+              "label": "Bird vocalization, bird call, bird song",
+              "score": 0.668
+            }
+          ]
+        },
+        {
+          "time": 8.775,
+          "labels": [
+            {
+              "label": "Bird",
+              "score": 0.918
+            },
+            {
+              "label": "Wild animals",
+              "score": 0.8906
+            },
+            {
+              "label": "Animal",
+              "score": 0.8516
+            },
+            {
+              "label": "Bird vocalization, bird call, bird song",
+              "score": 0.8008
+            }
+          ]
+        },
+        {
+          "time": 9.75,
+          "labels": [
+            {
+              "label": "Bird",
+              "score": 0.7383
+            },
+            {
+              "label": "Animal",
+              "score": 0.668
+            },
+            {
+              "label": "Bird vocalization, bird call, bird song",
+              "score": 0.668
+            },
+            {
+              "label": "Wild animals",
+              "score": 0.668
+            }
+          ]
+        },
+        {
+          "time": 10.725,
+          "labels": [
+            {
+              "label": "Bird vocalization, bird call, bird song",
+              "score": 0.8008
+            },
+            {
+              "label": "Bird",
+              "score": 0.8008
+            },
+            {
+              "label": "Animal",
+              "score": 0.8008
+            },
+            {
+              "label": "Wild animals",
+              "score": 0.7383
+            }
+          ]
+        },
+        {
+          "time": 11.7,
+          "labels": [
+            {
+              "label": "Animal",
+              "score": 0.2617
+            },
+            {
+              "label": "Bird vocalization, bird call, bird song",
+              "score": 0.1992
+            },
+            {
+              "label": "Bird",
+              "score": 0.1992
+            },
+            {
+              "label": "Wild animals",
+              "score": 0.1992
             }
           ]
         }
       ],
-      "rms": 0.12289007753133774,
-      "peak": 0.8399999737739563,
+      "rms": 0.04991831257939339,
+      "peak": 0.6334630250930786,
       "envelope": [
-        0.00463,
-        0.02703,
-        0.01385,
-        0.17973,
-        0.25487,
-        0.16588,
-        0.11162,
-        0.04627,
-        0.01442,
-        0.01838,
-        0.01584,
-        0.08607,
-        0.21608,
-        0.21801,
-        0.1768,
-        0.12578,
-        0.07229,
-        0.05683,
-        0.05995,
-        0.01284
+        0.0203,
+        0.0143,
+        0.02444,
+        0.03074,
+        0.03156,
+        0.04205,
+        0.04815,
+        0.08968,
+        0.09551,
+        0.11528,
+        0.10037,
+        0.10307,
+        0.06598,
+        0.08128,
+        0.05826,
+        0.04315,
+        0.04884,
+        0.03295,
+        0.0203,
+        0.02232,
+        0.02599,
+        0.01543,
+        0.01633,
+        0.01723,
+        0.03156,
+        0.02779,
+        0.03073,
+        0.02673,
+        0.02931,
+        0.01881,
+        0.02656,
+        0.01861,
+        0.02592,
+        0.03172,
+        0.04711,
+        0.06002,
+        0.06204,
+        0.08799,
+        0.07454,
+        0.04301,
+        0.02519,
+        0.01666,
+        0.01958,
+        0.01729,
+        0.02486,
+        0.06061,
+        0.02635,
+        0.01925
       ],
       "bands": [
-        0.0043,
-        0.0235,
-        0.7564,
-        0.2158
+        0.0029,
+        0.1828,
+        0.6597,
+        0.1547
       ]
     },
     {
@@ -2542,402 +4016,31 @@ window.HOME_CATALOG = {
       ]
     },
     {
-      "id": "train",
-      "name": "Train far away",
-      "description": "A passing train",
-      "mode": "event",
-      "credit": "Benboncan · CC BY 3.0 (ESC-50 excerpt)",
-      "source": "https://freesound.org/s/119125/",
-      "url": "assets/sounds/train.wav",
-      "duration": 5.0,
-      "labels": [
-        {
-          "label": "Vehicle",
-          "score": 0.556
-        },
-        {
-          "label": "Rail transport",
-          "score": 0.2838
-        },
-        {
-          "label": "Train",
-          "score": 0.2695
-        },
-        {
-          "label": "Railroad car, train wagon",
-          "score": 0.168
-        }
-      ],
-      "frames": [
-        {
-          "time": 0.0,
-          "labels": [
-            {
-              "label": "Vehicle",
-              "score": 0.7383
-            },
-            {
-              "label": "Rail transport",
-              "score": 0.332
-            },
-            {
-              "label": "Train",
-              "score": 0.332
-            },
-            {
-              "label": "Railroad car, train wagon",
-              "score": 0.2617
-            }
-          ]
-        },
-        {
-          "time": 0.975,
-          "labels": [
-            {
-              "label": "Vehicle",
-              "score": 0.668
-            },
-            {
-              "label": "Train",
-              "score": 0.5
-            },
-            {
-              "label": "Rail transport",
-              "score": 0.5
-            },
-            {
-              "label": "Railroad car, train wagon",
-              "score": 0.4141
-            }
-          ]
-        },
-        {
-          "time": 1.95,
-          "labels": [
-            {
-              "label": "Vehicle",
-              "score": 0.7383
-            },
-            {
-              "label": "Rail transport",
-              "score": 0.5
-            },
-            {
-              "label": "Train",
-              "score": 0.4141
-            },
-            {
-              "label": "Railroad car, train wagon",
-              "score": 0.332
-            }
-          ]
-        },
-        {
-          "time": 2.925,
-          "labels": [
-            {
-              "label": "Vehicle",
-              "score": 0.8008
-            },
-            {
-              "label": "Train",
-              "score": 0.2617
-            },
-            {
-              "label": "Rail transport",
-              "score": 0.2617
-            },
-            {
-              "label": "Aircraft",
-              "score": 0.1992
-            }
-          ]
-        },
-        {
-          "time": 3.9,
-          "labels": [
-            {
-              "label": "Vehicle",
-              "score": 0.332
-            },
-            {
-              "label": "Train",
-              "score": 0.1094
-            },
-            {
-              "label": "Rail transport",
-              "score": 0.1094
-            },
-            {
-              "label": "Wind noise (microphone)",
-              "score": 0.082
-            }
-          ]
-        },
-        {
-          "time": 4.875,
-          "labels": [
-            {
-              "label": "Motor vehicle (road)",
-              "score": 0.0586
-            },
-            {
-              "label": "Vehicle",
-              "score": 0.0586
-            },
-            {
-              "label": "Car",
-              "score": 0.043
-            },
-            {
-              "label": "Silence",
-              "score": 0.0312
-            }
-          ]
-        }
-      ],
-      "rms": 0.19021955132484436,
-      "peak": 0.8400000333786011,
-      "envelope": [
-        0.22988,
-        0.19385,
-        0.146,
-        0.14327,
-        0.16467,
-        0.15541,
-        0.20837,
-        0.23953,
-        0.19214,
-        0.20165,
-        0.20371,
-        0.19658,
-        0.15923,
-        0.16544,
-        0.17237,
-        0.17936,
-        0.21801,
-        0.1858,
-        0.16902,
-        0.23748
-      ],
-      "bands": [
-        0.9419,
-        0.055,
-        0.0024,
-        0.0007
-      ]
-    },
-    {
-      "id": "washing",
-      "name": "Washing machine",
-      "description": "Washing machine pumping",
+      "id": "stream",
+      "name": "Running water",
+      "description": "A small stream runs over stones",
       "mode": "bed",
-      "credit": "dobroide · CC BY 3.0 (ESC-50 excerpt)",
-      "source": "https://freesound.org/s/27165/",
-      "url": "assets/sounds/washing.wav",
-      "duration": 5.0,
-      "labels": [
-        {
-          "label": "Vehicle",
-          "score": 0.5234
-        },
-        {
-          "label": "Motor vehicle (road)",
-          "score": 0.153
-        },
-        {
-          "label": "Car",
-          "score": 0.1094
-        },
-        {
-          "label": "Engine",
-          "score": 0.1081
-        }
-      ],
-      "frames": [
-        {
-          "time": 0.0,
-          "labels": [
-            {
-              "label": "Vehicle",
-              "score": 0.5
-            },
-            {
-              "label": "Blender",
-              "score": 0.1094
-            },
-            {
-              "label": "Motor vehicle (road)",
-              "score": 0.1094
-            },
-            {
-              "label": "Engine",
-              "score": 0.082
-            }
-          ]
-        },
-        {
-          "time": 0.975,
-          "labels": [
-            {
-              "label": "Vehicle",
-              "score": 0.8008
-            },
-            {
-              "label": "Motor vehicle (road)",
-              "score": 0.2617
-            },
-            {
-              "label": "Car",
-              "score": 0.1992
-            },
-            {
-              "label": "Engine",
-              "score": 0.1094
-            }
-          ]
-        },
-        {
-          "time": 1.95,
-          "labels": [
-            {
-              "label": "Vehicle",
-              "score": 0.668
-            },
-            {
-              "label": "Car",
-              "score": 0.1992
-            },
-            {
-              "label": "Engine",
-              "score": 0.1992
-            },
-            {
-              "label": "Motor vehicle (road)",
-              "score": 0.1992
-            }
-          ]
-        },
-        {
-          "time": 2.925,
-          "labels": [
-            {
-              "label": "Vehicle",
-              "score": 0.5859
-            },
-            {
-              "label": "Engine",
-              "score": 0.1484
-            },
-            {
-              "label": "Motor vehicle (road)",
-              "score": 0.1484
-            },
-            {
-              "label": "Car",
-              "score": 0.1094
-            }
-          ]
-        },
-        {
-          "time": 3.9,
-          "labels": [
-            {
-              "label": "Vehicle",
-              "score": 0.5859
-            },
-            {
-              "label": "Motor vehicle (road)",
-              "score": 0.1992
-            },
-            {
-              "label": "Car",
-              "score": 0.1484
-            },
-            {
-              "label": "Engine",
-              "score": 0.1094
-            }
-          ]
-        },
-        {
-          "time": 4.875,
-          "labels": [
-            {
-              "label": "Sound effect",
-              "score": 0.082
-            },
-            {
-              "label": "Music",
-              "score": 0.0312
-            },
-            {
-              "label": "Silence",
-              "score": 0.0312
-            },
-            {
-              "label": "Whoosh, swoosh, swish",
-              "score": 0.0312
-            }
-          ]
-        }
-      ],
-      "rms": 0.1806705892086029,
-      "peak": 0.8399999737739563,
-      "envelope": [
-        0.1722,
-        0.17357,
-        0.17933,
-        0.17956,
-        0.18651,
-        0.16578,
-        0.19022,
-        0.18602,
-        0.1885,
-        0.18068,
-        0.19074,
-        0.18891,
-        0.16725,
-        0.17216,
-        0.17481,
-        0.16551,
-        0.20376,
-        0.18193,
-        0.18137,
-        0.17966
-      ],
-      "bands": [
-        0.4603,
-        0.0459,
-        0.4104,
-        0.0834
-      ]
-    },
-    {
-      "id": "kettle",
-      "name": "Kettle boiling",
-      "description": "Whistle of a boiling kettle",
-      "mode": "event",
-      "credit": "Konrad Gutkowski / Annette Hudemann · CC BY 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:WWS_Whistlingkettle.ogg",
-      "url": "assets/sounds/kettle.wav",
+      "credit": "Joseph Sardin · BigSoundBank · CC0",
+      "source": "https://bigsoundbank.com/small-stream-s0823.html",
+      "level": 0.9,
+      "url": "assets/sounds/stream.wav",
       "duration": 12.0,
       "labels": [
         {
-          "label": "Animal",
-          "score": 0.1529
+          "label": "Stream",
+          "score": 0.826
         },
         {
-          "label": "Wild animals",
-          "score": 0.1235
+          "label": "Water",
+          "score": 0.7034
         },
         {
-          "label": "Bird",
-          "score": 0.1085
+          "label": "Pour",
+          "score": 0.1022
         },
         {
-          "label": "Whistle",
-          "score": 0.0868
+          "label": "Trickle, dribble",
+          "score": 0.0871
         }
       ],
       "frames": [
@@ -2945,1464 +4048,20 @@ window.HOME_CATALOG = {
           "time": 0.0,
           "labels": [
             {
-              "label": "Animal",
-              "score": 0.2617
-            },
-            {
-              "label": "Bird",
-              "score": 0.1992
-            },
-            {
-              "label": "Wild animals",
-              "score": 0.1992
-            },
-            {
-              "label": "Bird vocalization, bird call, bird song",
-              "score": 0.1484
-            }
-          ]
-        },
-        {
-          "time": 0.975,
-          "labels": [
-            {
-              "label": "Animal",
-              "score": 0.1992
-            },
-            {
-              "label": "Horse",
-              "score": 0.1094
-            },
-            {
-              "label": "Music",
-              "score": 0.082
-            },
-            {
-              "label": "Clip-clop",
-              "score": 0.082
-            }
-          ]
-        },
-        {
-          "time": 1.95,
-          "labels": [
-            {
-              "label": "Animal",
-              "score": 0.1094
-            },
-            {
-              "label": "Music",
-              "score": 0.082
-            },
-            {
-              "label": "Bird",
-              "score": 0.082
-            },
-            {
-              "label": "Wild animals",
-              "score": 0.0586
-            }
-          ]
-        },
-        {
-          "time": 2.925,
-          "labels": [
-            {
-              "label": "Fireworks",
-              "score": 0.1484
-            },
-            {
-              "label": "Neigh, whinny",
-              "score": 0.1094
-            },
-            {
-              "label": "Explosion",
-              "score": 0.1094
-            },
-            {
-              "label": "Animal",
-              "score": 0.1094
-            }
-          ]
-        },
-        {
-          "time": 3.9,
-          "labels": [
-            {
-              "label": "Whistling",
-              "score": 0.0586
-            },
-            {
-              "label": "Bird",
-              "score": 0.0586
-            },
-            {
-              "label": "Wild animals",
-              "score": 0.0586
-            },
-            {
-              "label": "Animal",
-              "score": 0.0586
-            }
-          ]
-        },
-        {
-          "time": 4.875,
-          "labels": [
-            {
-              "label": "Animal",
-              "score": 0.1992
-            },
-            {
-              "label": "Wild animals",
-              "score": 0.1484
-            },
-            {
-              "label": "Fireworks",
-              "score": 0.1094
-            },
-            {
-              "label": "Bird",
-              "score": 0.1094
-            }
-          ]
-        },
-        {
-          "time": 5.85,
-          "labels": [
-            {
-              "label": "Animal",
-              "score": 0.1992
-            },
-            {
-              "label": "Bird",
-              "score": 0.1484
-            },
-            {
-              "label": "Wild animals",
-              "score": 0.1484
-            },
-            {
-              "label": "Bird vocalization, bird call, bird song",
-              "score": 0.1094
-            }
-          ]
-        },
-        {
-          "time": 6.825,
-          "labels": [
-            {
-              "label": "Bird",
-              "score": 0.4141
-            },
-            {
-              "label": "Wild animals",
-              "score": 0.332
-            },
-            {
-              "label": "Animal",
-              "score": 0.332
-            },
-            {
-              "label": "Bird vocalization, bird call, bird song",
-              "score": 0.2617
-            }
-          ]
-        },
-        {
-          "time": 7.8,
-          "labels": [
-            {
-              "label": "Animal",
-              "score": 0.2617
-            },
-            {
-              "label": "Bird",
-              "score": 0.1992
-            },
-            {
-              "label": "Wild animals",
-              "score": 0.1992
-            },
-            {
-              "label": "Bird vocalization, bird call, bird song",
-              "score": 0.082
-            }
-          ]
-        },
-        {
-          "time": 8.775,
-          "labels": [
-            {
-              "label": "Squeal",
-              "score": 0.332
-            },
-            {
-              "label": "Fireworks",
-              "score": 0.332
-            },
-            {
-              "label": "Wild animals",
-              "score": 0.2617
-            },
-            {
-              "label": "Whistle",
-              "score": 0.2617
-            }
-          ]
-        },
-        {
-          "time": 9.75,
-          "labels": [
-            {
-              "label": "Bird",
-              "score": 0.1992
-            },
-            {
-              "label": "Whistle",
-              "score": 0.1992
-            },
-            {
-              "label": "Wild animals",
-              "score": 0.1992
-            },
-            {
-              "label": "Animal",
-              "score": 0.1992
-            }
-          ]
-        },
-        {
-          "time": 10.725,
-          "labels": [
-            {
-              "label": "Whistle",
-              "score": 0.668
-            },
-            {
-              "label": "Whistling",
-              "score": 0.5859
-            },
-            {
-              "label": "Alarm",
-              "score": 0.1484
-            },
-            {
-              "label": "Animal",
-              "score": 0.0586
-            }
-          ]
-        },
-        {
-          "time": 11.7,
-          "labels": [
-            {
-              "label": "Beep, bleep",
-              "score": 0.2617
-            },
-            {
-              "label": "Camera",
-              "score": 0.1484
-            },
-            {
-              "label": "Bicycle bell",
-              "score": 0.1484
-            },
-            {
-              "label": "Single-lens reflex camera",
-              "score": 0.1094
-            }
-          ]
-        }
-      ],
-      "rms": 0.01855148933827877,
-      "peak": 0.1374838501214981,
-      "envelope": [
-        0.00078,
-        0.00298,
-        0.00364,
-        0.00467,
-        0.00831,
-        0.00911,
-        0.00695,
-        0.01082,
-        0.00825,
-        0.00567,
-        0.00805,
-        0.01436,
-        0.01572,
-        0.01418,
-        0.01391,
-        0.01433,
-        0.00923,
-        0.01328,
-        0.01376,
-        0.0124,
-        0.01407,
-        0.01554,
-        0.01476,
-        0.0122,
-        0.01072,
-        0.01031,
-        0.01194,
-        0.01788,
-        0.02886,
-        0.01248,
-        0.01237,
-        0.0145,
-        0.01486,
-        0.01614,
-        0.01725,
-        0.01996,
-        0.0312,
-        0.01828,
-        0.01716,
-        0.01705,
-        0.02871,
-        0.03722,
-        0.03491,
-        0.03757,
-        0.02633,
-        0.02829,
-        0.03339,
-        0.03123
-      ],
-      "bands": [
-        0.0484,
-        0.0273,
-        0.886,
-        0.0384
-      ]
-    },
-    {
-      "id": "tram",
-      "name": "Tram passing",
-      "description": "A tram passing by",
-      "mode": "event",
-      "credit": "Joseph Sardin / BigSoundBank · CC0",
-      "source": "https://bigsoundbank.com/tram-passing-2-s3372.html",
-      "url": "assets/sounds/tram.wav",
-      "duration": 12.0,
-      "labels": [
-        {
-          "label": "Vehicle",
-          "score": 0.5153
-        },
-        {
-          "label": "Rail transport",
-          "score": 0.2091
-        },
-        {
-          "label": "Train",
-          "score": 0.183
-        },
-        {
-          "label": "Subway, metro, underground",
-          "score": 0.1409
-        }
-      ],
-      "frames": [
-        {
-          "time": 0.0,
-          "labels": [
-            {
-              "label": "Silence",
-              "score": 0.0586
-            },
-            {
-              "label": "Outside, rural or natural",
-              "score": 0.0586
-            },
-            {
-              "label": "Vehicle",
-              "score": 0.0586
-            },
-            {
-              "label": "Motor vehicle (road)",
-              "score": 0.043
-            }
-          ]
-        },
-        {
-          "time": 0.975,
-          "labels": [
-            {
-              "label": "Vehicle",
-              "score": 0.5
-            },
-            {
-              "label": "Car",
-              "score": 0.332
-            },
-            {
-              "label": "Motor vehicle (road)",
-              "score": 0.332
-            },
-            {
-              "label": "Accelerating, revving, vroom",
-              "score": 0.1094
-            }
-          ]
-        },
-        {
-          "time": 1.95,
-          "labels": [
-            {
-              "label": "Vehicle",
-              "score": 0.5
-            },
-            {
-              "label": "Motor vehicle (road)",
-              "score": 0.1484
-            },
-            {
-              "label": "Motorcycle",
-              "score": 0.1094
-            },
-            {
-              "label": "Car",
-              "score": 0.082
-            }
-          ]
-        },
-        {
-          "time": 2.925,
-          "labels": [
-            {
-              "label": "Vehicle",
-              "score": 0.8008
-            },
-            {
-              "label": "Rail transport",
-              "score": 0.5859
-            },
-            {
-              "label": "Train",
-              "score": 0.5
-            },
-            {
-              "label": "Railroad car, train wagon",
-              "score": 0.332
-            }
-          ]
-        },
-        {
-          "time": 3.9,
-          "labels": [
-            {
-              "label": "Vehicle",
-              "score": 0.668
-            },
-            {
-              "label": "Rail transport",
-              "score": 0.4141
-            },
-            {
-              "label": "Train",
-              "score": 0.332
-            },
-            {
-              "label": "Subway, metro, underground",
-              "score": 0.2617
-            }
-          ]
-        },
-        {
-          "time": 4.875,
-          "labels": [
-            {
-              "label": "Rail transport",
+              "label": "Stream",
               "score": 0.8906
-            },
-            {
-              "label": "Vehicle",
-              "score": 0.8906
-            },
-            {
-              "label": "Train",
-              "score": 0.8008
-            },
-            {
-              "label": "Subway, metro, underground",
-              "score": 0.7383
-            }
-          ]
-        },
-        {
-          "time": 5.85,
-          "labels": [
-            {
-              "label": "Vehicle",
-              "score": 0.7383
-            },
-            {
-              "label": "Rail transport",
-              "score": 0.4141
-            },
-            {
-              "label": "Subway, metro, underground",
-              "score": 0.332
-            },
-            {
-              "label": "Train",
-              "score": 0.332
-            }
-          ]
-        },
-        {
-          "time": 6.825,
-          "labels": [
-            {
-              "label": "Subway, metro, underground",
-              "score": 0.5
-            },
-            {
-              "label": "Vehicle",
-              "score": 0.5
-            },
-            {
-              "label": "Train",
-              "score": 0.4141
-            },
-            {
-              "label": "Rail transport",
-              "score": 0.4141
-            }
-          ]
-        },
-        {
-          "time": 7.8,
-          "labels": [
-            {
-              "label": "Vehicle",
-              "score": 0.7383
-            },
-            {
-              "label": "Aircraft",
-              "score": 0.1484
-            },
-            {
-              "label": "Fixed-wing aircraft, airplane",
-              "score": 0.1094
-            },
-            {
-              "label": "Bus",
-              "score": 0.082
-            }
-          ]
-        },
-        {
-          "time": 8.775,
-          "labels": [
-            {
-              "label": "Vehicle",
-              "score": 0.5859
-            },
-            {
-              "label": "Fixed-wing aircraft, airplane",
-              "score": 0.1484
-            },
-            {
-              "label": "Aircraft",
-              "score": 0.1484
-            },
-            {
-              "label": "Bus",
-              "score": 0.0586
-            }
-          ]
-        },
-        {
-          "time": 9.75,
-          "labels": [
-            {
-              "label": "Vehicle",
-              "score": 0.5
-            },
-            {
-              "label": "Bus",
-              "score": 0.1484
-            },
-            {
-              "label": "Motor vehicle (road)",
-              "score": 0.1484
-            },
-            {
-              "label": "Car",
-              "score": 0.1094
-            }
-          ]
-        },
-        {
-          "time": 10.725,
-          "labels": [
-            {
-              "label": "Vehicle",
-              "score": 0.1094
-            },
-            {
-              "label": "Whoosh, swoosh, swish",
-              "score": 0.082
-            },
-            {
-              "label": "Motor vehicle (road)",
-              "score": 0.0586
-            },
-            {
-              "label": "Arrow",
-              "score": 0.0586
-            }
-          ]
-        },
-        {
-          "time": 11.7,
-          "labels": [
-            {
-              "label": "Vehicle",
-              "score": 0.1094
-            },
-            {
-              "label": "Motor vehicle (road)",
-              "score": 0.043
-            },
-            {
-              "label": "Car",
-              "score": 0.0312
-            },
-            {
-              "label": "Silence",
-              "score": 0.0195
-            }
-          ]
-        }
-      ],
-      "rms": 0.09119120240211487,
-      "peak": 0.8400000333786011,
-      "envelope": [
-        0.00038,
-        0.00138,
-        0.00258,
-        0.00389,
-        0.00493,
-        0.00725,
-        0.01096,
-        0.01328,
-        0.0208,
-        0.0277,
-        0.03962,
-        0.04729,
-        0.05308,
-        0.08579,
-        0.14516,
-        0.18248,
-        0.11544,
-        0.11092,
-        0.13693,
-        0.16397,
-        0.1428,
-        0.10962,
-        0.12495,
-        0.15095,
-        0.19196,
-        0.13096,
-        0.12592,
-        0.16231,
-        0.15279,
-        0.11773,
-        0.10402,
-        0.08745,
-        0.07996,
-        0.07322,
-        0.06812,
-        0.05835,
-        0.05872,
-        0.04938,
-        0.04853,
-        0.04142,
-        0.03785,
-        0.02987,
-        0.03287,
-        0.02722,
-        0.02352,
-        0.02052,
-        0.01586,
-        0.0116
-      ],
-      "bands": [
-        0.1484,
-        0.7721,
-        0.0779,
-        0.0015
-      ]
-    },
-    {
-      "id": "mower",
-      "name": "Lawn mower",
-      "description": "A lawn mower running",
-      "mode": "bed",
-      "credit": "Joseph Sardin · CC0",
-      "source": "https://bigsoundbank.com/mower-s0765.html",
-      "url": "assets/sounds/mower.wav",
-      "duration": 12.0,
-      "labels": [
-        {
-          "label": "Aircraft",
-          "score": 0.6262
-        },
-        {
-          "label": "Helicopter",
-          "score": 0.576
-        },
-        {
-          "label": "Vehicle",
-          "score": 0.573
-        },
-        {
-          "label": "Lawn mower",
-          "score": 0.0934
-        }
-      ],
-      "frames": [
-        {
-          "time": 0.0,
-          "labels": [
-            {
-              "label": "Light engine (high frequency)",
-              "score": 0.332
-            },
-            {
-              "label": "Lawn mower",
-              "score": 0.332
-            },
-            {
-              "label": "Helicopter",
-              "score": 0.332
-            },
-            {
-              "label": "Aircraft",
-              "score": 0.332
-            }
-          ]
-        },
-        {
-          "time": 0.975,
-          "labels": [
-            {
-              "label": "Lawn mower",
-              "score": 0.7383
-            },
-            {
-              "label": "Light engine (high frequency)",
-              "score": 0.5859
-            },
-            {
-              "label": "Engine",
-              "score": 0.2617
-            },
-            {
-              "label": "Aircraft",
-              "score": 0.1992
-            }
-          ]
-        },
-        {
-          "time": 1.95,
-          "labels": [
-            {
-              "label": "Aircraft",
-              "score": 0.668
-            },
-            {
-              "label": "Helicopter",
-              "score": 0.668
-            },
-            {
-              "label": "Vehicle",
-              "score": 0.668
-            },
-            {
-              "label": "Speech",
-              "score": 0.0117
-            }
-          ]
-        },
-        {
-          "time": 2.925,
-          "labels": [
-            {
-              "label": "Aircraft",
-              "score": 0.4141
-            },
-            {
-              "label": "Vehicle",
-              "score": 0.332
-            },
-            {
-              "label": "Helicopter",
-              "score": 0.2617
-            },
-            {
-              "label": "Engine",
-              "score": 0.0156
-            }
-          ]
-        },
-        {
-          "time": 3.9,
-          "labels": [
-            {
-              "label": "Helicopter",
-              "score": 0.9414
-            },
-            {
-              "label": "Aircraft",
-              "score": 0.918
-            },
-            {
-              "label": "Vehicle",
-              "score": 0.8906
-            },
-            {
-              "label": "Speech",
-              "score": 0.0039
-            }
-          ]
-        },
-        {
-          "time": 4.875,
-          "labels": [
-            {
-              "label": "Aircraft",
-              "score": 0.4141
-            },
-            {
-              "label": "Helicopter",
-              "score": 0.332
-            },
-            {
-              "label": "Vehicle",
-              "score": 0.332
-            },
-            {
-              "label": "Speech",
-              "score": 0.0156
-            }
-          ]
-        },
-        {
-          "time": 5.85,
-          "labels": [
-            {
-              "label": "Aircraft",
-              "score": 0.9688
-            },
-            {
-              "label": "Helicopter",
-              "score": 0.9688
-            },
-            {
-              "label": "Vehicle",
-              "score": 0.9688
-            },
-            {
-              "label": "Propeller, airscrew",
-              "score": 0.0156
-            }
-          ]
-        },
-        {
-          "time": 6.825,
-          "labels": [
-            {
-              "label": "Vehicle",
-              "score": 0.9688
-            },
-            {
-              "label": "Aircraft",
-              "score": 0.918
-            },
-            {
-              "label": "Helicopter",
-              "score": 0.8906
-            },
-            {
-              "label": "Engine",
-              "score": 0.0039
-            }
-          ]
-        },
-        {
-          "time": 7.8,
-          "labels": [
-            {
-              "label": "Aircraft",
-              "score": 0.918
-            },
-            {
-              "label": "Helicopter",
-              "score": 0.918
-            },
-            {
-              "label": "Vehicle",
-              "score": 0.8008
-            },
-            {
-              "label": "Lawn mower",
-              "score": 0.0156
-            }
-          ]
-        },
-        {
-          "time": 8.775,
-          "labels": [
-            {
-              "label": "Aircraft",
-              "score": 0.8008
-            },
-            {
-              "label": "Helicopter",
-              "score": 0.7383
-            },
-            {
-              "label": "Vehicle",
-              "score": 0.668
-            },
-            {
-              "label": "Lawn mower",
-              "score": 0.1094
-            }
-          ]
-        },
-        {
-          "time": 9.75,
-          "labels": [
-            {
-              "label": "Aircraft",
-              "score": 0.7383
-            },
-            {
-              "label": "Vehicle",
-              "score": 0.668
-            },
-            {
-              "label": "Helicopter",
-              "score": 0.5859
-            },
-            {
-              "label": "Speech",
-              "score": 0.0039
-            }
-          ]
-        },
-        {
-          "time": 10.725,
-          "labels": [
-            {
-              "label": "Aircraft",
-              "score": 0.8516
-            },
-            {
-              "label": "Helicopter",
-              "score": 0.8516
-            },
-            {
-              "label": "Vehicle",
-              "score": 0.7383
-            },
-            {
-              "label": "Lawn mower",
-              "score": 0.0195
-            }
-          ]
-        },
-        {
-          "time": 11.7,
-          "labels": [
-            {
-              "label": "Vehicle",
-              "score": 0.4141
-            },
-            {
-              "label": "Motorcycle",
-              "score": 0.1484
-            },
-            {
-              "label": "Engine",
-              "score": 0.082
-            },
-            {
-              "label": "Motor vehicle (road)",
-              "score": 0.082
-            }
-          ]
-        }
-      ],
-      "rms": 0.14187869429588318,
-      "peak": 0.8399999737739563,
-      "envelope": [
-        0.1434,
-        0.15043,
-        0.14143,
-        0.13879,
-        0.12791,
-        0.1432,
-        0.14121,
-        0.1601,
-        0.14927,
-        0.13276,
-        0.12728,
-        0.1173,
-        0.13069,
-        0.12334,
-        0.12813,
-        0.12156,
-        0.12913,
-        0.12531,
-        0.13126,
-        0.12678,
-        0.12992,
-        0.12858,
-        0.12989,
-        0.13264,
-        0.13598,
-        0.1386,
-        0.13779,
-        0.14606,
-        0.15347,
-        0.1343,
-        0.15108,
-        0.16332,
-        0.17775,
-        0.16649,
-        0.15317,
-        0.15959,
-        0.15002,
-        0.16935,
-        0.15346,
-        0.14956,
-        0.1482,
-        0.15357,
-        0.15304,
-        0.1302,
-        0.12342,
-        0.14224,
-        0.14313,
-        0.13449
-      ],
-      "bands": [
-        0.2487,
-        0.4863,
-        0.2308,
-        0.0342
-      ]
-    },
-    {
-      "id": "cicadas",
-      "name": "Cicadas",
-      "description": "Cicadas calling outdoors",
-      "mode": "bed",
-      "credit": "Clarisse · CC0",
-      "source": "https://bigsoundbank.com/cicadas-s3002.html",
-      "url": "assets/sounds/cicadas.wav",
-      "duration": 12.0,
-      "labels": [
-        {
-          "label": "Snake",
-          "score": 0.5276
-        },
-        {
-          "label": "Hiss",
-          "score": 0.4096
-        },
-        {
-          "label": "Wild animals",
-          "score": 0.2969
-        },
-        {
-          "label": "Steam",
-          "score": 0.2046
-        }
-      ],
-      "frames": [
-        {
-          "time": 0.0,
-          "labels": [
-            {
-              "label": "Hiss",
-              "score": 0.668
-            },
-            {
-              "label": "Steam",
-              "score": 0.4141
-            },
-            {
-              "label": "Snake",
-              "score": 0.332
-            },
-            {
-              "label": "Rattle (instrument)",
-              "score": 0.332
-            }
-          ]
-        },
-        {
-          "time": 0.975,
-          "labels": [
-            {
-              "label": "Snake",
-              "score": 0.918
-            },
-            {
-              "label": "Wild animals",
-              "score": 0.7383
-            },
-            {
-              "label": "Hiss",
-              "score": 0.5
-            },
-            {
-              "label": "Animal",
-              "score": 0.5
-            }
-          ]
-        },
-        {
-          "time": 1.95,
-          "labels": [
-            {
-              "label": "Snake",
-              "score": 0.957
-            },
-            {
-              "label": "Wild animals",
-              "score": 0.7383
-            },
-            {
-              "label": "Animal",
-              "score": 0.5859
-            },
-            {
-              "label": "Rattle (instrument)",
-              "score": 0.5
-            }
-          ]
-        },
-        {
-          "time": 2.925,
-          "labels": [
-            {
-              "label": "Snake",
-              "score": 0.8008
-            },
-            {
-              "label": "Hiss",
-              "score": 0.668
-            },
-            {
-              "label": "Steam",
-              "score": 0.4141
-            },
-            {
-              "label": "Wild animals",
-              "score": 0.4141
-            }
-          ]
-        },
-        {
-          "time": 3.9,
-          "labels": [
-            {
-              "label": "Snake",
-              "score": 0.7383
-            },
-            {
-              "label": "Wild animals",
-              "score": 0.5
-            },
-            {
-              "label": "Hiss",
-              "score": 0.4141
-            },
-            {
-              "label": "Animal",
-              "score": 0.332
-            }
-          ]
-        },
-        {
-          "time": 4.875,
-          "labels": [
-            {
-              "label": "Snake",
-              "score": 0.4141
-            },
-            {
-              "label": "Hiss",
-              "score": 0.332
-            },
-            {
-              "label": "Wild animals",
-              "score": 0.2617
-            },
-            {
-              "label": "Animal",
-              "score": 0.1992
-            }
-          ]
-        },
-        {
-          "time": 5.85,
-          "labels": [
-            {
-              "label": "Steam",
-              "score": 0.5
-            },
-            {
-              "label": "Hiss",
-              "score": 0.5
-            },
-            {
-              "label": "Whistle",
-              "score": 0.1484
             },
             {
               "label": "Water",
-              "score": 0.1484
-            }
-          ]
-        },
-        {
-          "time": 6.825,
-          "labels": [
-            {
-              "label": "Hiss",
-              "score": 0.5859
+              "score": 0.7383
             },
             {
-              "label": "Steam",
-              "score": 0.5
-            },
-            {
-              "label": "Snake",
-              "score": 0.5
-            },
-            {
-              "label": "Wild animals",
-              "score": 0.1992
-            }
-          ]
-        },
-        {
-          "time": 7.8,
-          "labels": [
-            {
-              "label": "Snake",
-              "score": 0.5859
-            },
-            {
-              "label": "Wild animals",
-              "score": 0.332
-            },
-            {
-              "label": "Hiss",
-              "score": 0.2617
-            },
-            {
-              "label": "Animal",
-              "score": 0.2617
-            }
-          ]
-        },
-        {
-          "time": 8.775,
-          "labels": [
-            {
-              "label": "Snake",
-              "score": 0.668
-            },
-            {
-              "label": "Hiss",
-              "score": 0.332
-            },
-            {
-              "label": "Wild animals",
-              "score": 0.332
-            },
-            {
-              "label": "Animal",
-              "score": 0.2617
-            }
-          ]
-        },
-        {
-          "time": 9.75,
-          "labels": [
-            {
-              "label": "Snake",
-              "score": 0.4141
-            },
-            {
-              "label": "Hiss",
-              "score": 0.4141
-            },
-            {
-              "label": "Steam",
-              "score": 0.332
-            },
-            {
-              "label": "Wild animals",
-              "score": 0.2617
-            }
-          ]
-        },
-        {
-          "time": 10.725,
-          "labels": [
-            {
-              "label": "Steam",
-              "score": 0.5
-            },
-            {
-              "label": "Hiss",
-              "score": 0.5
-            },
-            {
-              "label": "Snake",
-              "score": 0.332
-            },
-            {
-              "label": "Whistle",
-              "score": 0.1992
-            }
-          ]
-        },
-        {
-          "time": 11.7,
-          "labels": [
-            {
-              "label": "Snake",
-              "score": 0.1992
-            },
-            {
-              "label": "Hiss",
+              "label": "Liquid",
               "score": 0.1484
             },
             {
-              "label": "Rattle",
+              "label": "Gurgling",
               "score": 0.1094
-            },
-            {
-              "label": "Wild animals",
-              "score": 0.082
-            }
-          ]
-        }
-      ],
-      "rms": 0.1442503184080124,
-      "peak": 0.8399999737739563,
-      "envelope": [
-        0.12262,
-        0.1331,
-        0.14618,
-        0.14019,
-        0.1423,
-        0.14388,
-        0.15399,
-        0.15241,
-        0.14608,
-        0.14331,
-        0.1396,
-        0.14544,
-        0.13877,
-        0.15267,
-        0.15543,
-        0.15245,
-        0.14868,
-        0.15817,
-        0.15172,
-        0.15191,
-        0.15183,
-        0.14951,
-        0.15546,
-        0.15738,
-        0.15202,
-        0.14533,
-        0.13411,
-        0.13323,
-        0.13431,
-        0.13838,
-        0.13055,
-        0.12589,
-        0.1182,
-        0.12076,
-        0.12605,
-        0.1318,
-        0.13728,
-        0.13642,
-        0.13736,
-        0.14704,
-        0.15582,
-        0.15614,
-        0.15945,
-        0.14241,
-        0.14303,
-        0.15172,
-        0.15756,
-        0.1569
-      ],
-      "bands": [
-        0.0,
-        0.0,
-        0.0134,
-        0.9866
-      ]
-    },
-    {
-      "id": "kids",
-      "name": "Kids playing",
-      "description": "Children playing on a playground",
-      "mode": "bed",
-      "credit": "Joseph Sardin · CC0",
-      "source": "https://bigsoundbank.com/recreation-kindergarten-7-s2746.html",
-      "url": "assets/sounds/kids.wav",
-      "duration": 12.0,
-      "labels": [
-        {
-          "label": "Speech",
-          "score": 0.1815
-        },
-        {
-          "label": "Animal",
-          "score": 0.1731
-        },
-        {
-          "label": "Children playing",
-          "score": 0.1088
-        },
-        {
-          "label": "Fowl",
-          "score": 0.0439
-        }
-      ],
-      "frames": [
-        {
-          "time": 0.0,
-          "labels": [
-            {
-              "label": "Animal",
-              "score": 0.082
-            },
-            {
-              "label": "Music",
-              "score": 0.082
-            },
-            {
-              "label": "Bird vocalization, bird call, bird song",
-              "score": 0.0312
-            },
-            {
-              "label": "Wild animals",
-              "score": 0.0312
             }
           ]
         },
@@ -4410,20 +4069,20 @@ window.HOME_CATALOG = {
           "time": 0.975,
           "labels": [
             {
-              "label": "Animal",
-              "score": 0.332
+              "label": "Stream",
+              "score": 0.918
             },
             {
-              "label": "Wild animals",
-              "score": 0.1992
+              "label": "Water",
+              "score": 0.668
             },
             {
-              "label": "Bird",
-              "score": 0.1992
+              "label": "Liquid",
+              "score": 0.082
             },
             {
-              "label": "Fowl",
-              "score": 0.1992
+              "label": "Rowboat, canoe, kayak",
+              "score": 0.082
             }
           ]
         },
@@ -4431,19 +4090,19 @@ window.HOME_CATALOG = {
           "time": 1.95,
           "labels": [
             {
-              "label": "Animal",
-              "score": 0.4141
+              "label": "Stream",
+              "score": 0.918
             },
             {
-              "label": "Domestic animals, pets",
-              "score": 0.2617
+              "label": "Water",
+              "score": 0.8516
             },
             {
-              "label": "Dog",
-              "score": 0.2617
+              "label": "Waterfall",
+              "score": 0.1094
             },
             {
-              "label": "Turkey",
+              "label": "Liquid",
               "score": 0.082
             }
           ]
@@ -4452,20 +4111,20 @@ window.HOME_CATALOG = {
           "time": 2.925,
           "labels": [
             {
-              "label": "Dog",
+              "label": "Stream",
+              "score": 0.8516
+            },
+            {
+              "label": "Water",
+              "score": 0.5859
+            },
+            {
+              "label": "Pour",
               "score": 0.1992
             },
             {
-              "label": "Animal",
+              "label": "Liquid",
               "score": 0.1992
-            },
-            {
-              "label": "Domestic animals, pets",
-              "score": 0.1484
-            },
-            {
-              "label": "Speech",
-              "score": 0.1094
             }
           ]
         },
@@ -4473,20 +4132,20 @@ window.HOME_CATALOG = {
           "time": 3.9,
           "labels": [
             {
-              "label": "Speech",
+              "label": "Stream",
+              "score": 0.8906
+            },
+            {
+              "label": "Water",
+              "score": 0.8516
+            },
+            {
+              "label": "Trickle, dribble",
               "score": 0.2617
             },
             {
-              "label": "Children playing",
-              "score": 0.1992
-            },
-            {
-              "label": "Animal",
-              "score": 0.1094
-            },
-            {
-              "label": "Child speech, kid speaking",
-              "score": 0.0586
+              "label": "Pour",
+              "score": 0.2617
             }
           ]
         },
@@ -4494,19 +4153,19 @@ window.HOME_CATALOG = {
           "time": 4.875,
           "labels": [
             {
-              "label": "Animal",
-              "score": 0.2617
+              "label": "Stream",
+              "score": 0.8906
             },
             {
-              "label": "Children playing",
-              "score": 0.1484
+              "label": "Water",
+              "score": 0.8516
             },
             {
-              "label": "Fowl",
+              "label": "Pour",
               "score": 0.1094
             },
             {
-              "label": "Livestock, farm animals, working animals",
+              "label": "Liquid",
               "score": 0.1094
             }
           ]
@@ -4515,20 +4174,20 @@ window.HOME_CATALOG = {
           "time": 5.85,
           "labels": [
             {
-              "label": "Animal",
-              "score": 0.1992
+              "label": "Stream",
+              "score": 0.957
             },
             {
-              "label": "Chirp, tweet",
-              "score": 0.1484
+              "label": "Water",
+              "score": 0.918
             },
             {
-              "label": "Bird vocalization, bird call, bird song",
+              "label": "Waterfall",
               "score": 0.1094
             },
             {
-              "label": "Bird",
-              "score": 0.1094
+              "label": "Gurgling",
+              "score": 0.0312
             }
           ]
         },
@@ -4536,20 +4195,20 @@ window.HOME_CATALOG = {
           "time": 6.825,
           "labels": [
             {
-              "label": "Children playing",
-              "score": 0.1992
+              "label": "Stream",
+              "score": 0.8516
             },
             {
-              "label": "Speech",
-              "score": 0.1484
+              "label": "Water",
+              "score": 0.8008
             },
             {
-              "label": "Child speech, kid speaking",
-              "score": 0.0586
+              "label": "Trickle, dribble",
+              "score": 0.2617
             },
             {
-              "label": "Animal",
-              "score": 0.043
+              "label": "Pour",
+              "score": 0.2617
             }
           ]
         },
@@ -4557,20 +4216,20 @@ window.HOME_CATALOG = {
           "time": 7.8,
           "labels": [
             {
-              "label": "Children playing",
+              "label": "Stream",
+              "score": 0.918
+            },
+            {
+              "label": "Water",
               "score": 0.668
             },
             {
-              "label": "Speech",
-              "score": 0.5859
+              "label": "Trickle, dribble",
+              "score": 0.2617
             },
             {
-              "label": "Child speech, kid speaking",
+              "label": "Pour",
               "score": 0.1992
-            },
-            {
-              "label": "Children shouting",
-              "score": 0.082
             }
           ]
         },
@@ -4578,20 +4237,20 @@ window.HOME_CATALOG = {
           "time": 8.775,
           "labels": [
             {
-              "label": "Speech",
-              "score": 0.668
+              "label": "Stream",
+              "score": 0.8516
             },
             {
-              "label": "Children playing",
-              "score": 0.1992
+              "label": "Water",
+              "score": 0.8008
             },
             {
-              "label": "Child speech, kid speaking",
-              "score": 0.082
+              "label": "Trickle, dribble",
+              "score": 0.1484
             },
             {
-              "label": "Children shouting",
-              "score": 0.043
+              "label": "Pour",
+              "score": 0.1484
             }
           ]
         },
@@ -4599,20 +4258,20 @@ window.HOME_CATALOG = {
           "time": 9.75,
           "labels": [
             {
-              "label": "Speech",
-              "score": 0.5859
+              "label": "Stream",
+              "score": 0.9414
             },
             {
-              "label": "Run",
-              "score": 0.082
+              "label": "Water",
+              "score": 0.8008
             },
             {
-              "label": "Outside, rural or natural",
-              "score": 0.0312
+              "label": "Liquid",
+              "score": 0.0586
             },
             {
-              "label": "Outside, urban or manmade",
-              "score": 0.0312
+              "label": "Gurgling",
+              "score": 0.0586
             }
           ]
         },
@@ -4620,20 +4279,20 @@ window.HOME_CATALOG = {
           "time": 10.725,
           "labels": [
             {
-              "label": "Animal",
+              "label": "Stream",
+              "score": 0.8008
+            },
+            {
+              "label": "Water",
               "score": 0.5
             },
             {
-              "label": "Livestock, farm animals, working animals",
-              "score": 0.332
+              "label": "Trickle, dribble",
+              "score": 0.1992
             },
             {
-              "label": "Wild animals",
-              "score": 0.2617
-            },
-            {
-              "label": "Fowl",
-              "score": 0.2617
+              "label": "Pour",
+              "score": 0.1484
             }
           ]
         },
@@ -4641,81 +4300,81 @@ window.HOME_CATALOG = {
           "time": 11.7,
           "labels": [
             {
-              "label": "Animal",
+              "label": "Water",
               "score": 0.1094
             },
             {
-              "label": "Bird",
+              "label": "Silence",
               "score": 0.0586
             },
             {
-              "label": "Wild animals",
+              "label": "Stream",
               "score": 0.0586
             },
             {
-              "label": "Livestock, farm animals, working animals",
+              "label": "Rain",
               "score": 0.043
             }
           ]
         }
       ],
-      "rms": 0.061149075627326965,
+      "rms": 0.0710894763469696,
       "peak": 0.8399999737739563,
       "envelope": [
-        0.04283,
-        0.07701,
-        0.06346,
-        0.0575,
-        0.04718,
-        0.03282,
-        0.03076,
-        0.06286,
-        0.21436,
-        0.04388,
-        0.06602,
-        0.06699,
-        0.01559,
-        0.08811,
-        0.07231,
-        0.02807,
-        0.03126,
-        0.02755,
-        0.01684,
-        0.01919,
-        0.04871,
-        0.05751,
-        0.02439,
-        0.03255,
-        0.03028,
-        0.02288,
-        0.02263,
-        0.03792,
-        0.04343,
-        0.02559,
-        0.13622,
-        0.05731,
-        0.03218,
-        0.0379,
-        0.03465,
-        0.06469,
-        0.04814,
-        0.16414,
-        0.08399,
-        0.03033,
-        0.02141,
-        0.02264,
-        0.0185,
-        0.02142,
-        0.01451,
-        0.01405,
-        0.01914,
-        0.01747
+        0.06513,
+        0.06982,
+        0.07647,
+        0.07845,
+        0.06877,
+        0.07013,
+        0.07067,
+        0.06432,
+        0.06762,
+        0.0722,
+        0.07116,
+        0.07525,
+        0.07013,
+        0.07355,
+        0.07342,
+        0.07194,
+        0.0726,
+        0.06809,
+        0.07161,
+        0.07554,
+        0.07149,
+        0.06635,
+        0.07263,
+        0.06956,
+        0.07214,
+        0.07315,
+        0.07007,
+        0.07667,
+        0.07453,
+        0.07087,
+        0.0756,
+        0.07384,
+        0.0705,
+        0.06766,
+        0.06768,
+        0.06748,
+        0.07149,
+        0.06408,
+        0.07207,
+        0.07447,
+        0.06773,
+        0.07986,
+        0.07349,
+        0.06811,
+        0.06548,
+        0.06821,
+        0.06991,
+        0.06596
       ],
       "bands": [
-        0.0021,
-        0.0497,
-        0.9442,
-        0.004
+        0.006,
+        0.2772,
+        0.5668,
+        0.15
       ]
     },
     {
@@ -5080,30 +4739,30 @@ window.HOME_CATALOG = {
       ]
     },
     {
-      "id": "frying",
-      "name": "Frying pan",
-      "description": "Food sizzling in a frying pan",
-      "mode": "bed",
-      "credit": "Joseph Sardin · CC0",
-      "source": "https://bigsoundbank.com/frying-in-the-pan-1-s0143.html",
-      "url": "assets/sounds/frying.wav",
-      "duration": 6.49,
+      "id": "train",
+      "name": "Train far away",
+      "description": "A passing train",
+      "mode": "event",
+      "credit": "Benboncan · CC BY 3.0 (ESC-50 excerpt)",
+      "source": "https://freesound.org/s/119125/",
+      "url": "assets/sounds/train.wav",
+      "duration": 5.0,
       "labels": [
         {
-          "label": "Frying (food)",
-          "score": 0.4275
+          "label": "Vehicle",
+          "score": 0.556
         },
         {
-          "label": "Sizzle",
-          "score": 0.3024
+          "label": "Rail transport",
+          "score": 0.2838
         },
         {
-          "label": "Water",
-          "score": 0.135
+          "label": "Train",
+          "score": 0.2695
         },
         {
-          "label": "Rain",
-          "score": 0.0742
+          "label": "Railroad car, train wagon",
+          "score": 0.168
         }
       ],
       "frames": [
@@ -5111,20 +4770,20 @@ window.HOME_CATALOG = {
           "time": 0.0,
           "labels": [
             {
-              "label": "Rail transport",
-              "score": 0.2617
+              "label": "Vehicle",
+              "score": 0.7383
             },
             {
-              "label": "Bicycle",
-              "score": 0.2617
+              "label": "Rail transport",
+              "score": 0.332
             },
             {
               "label": "Train",
-              "score": 0.2617
+              "score": 0.332
             },
             {
-              "label": "Ratchet, pawl",
-              "score": 0.1992
+              "label": "Railroad car, train wagon",
+              "score": 0.2617
             }
           ]
         },
@@ -5132,20 +4791,20 @@ window.HOME_CATALOG = {
           "time": 0.975,
           "labels": [
             {
-              "label": "Sizzle",
-              "score": 0.332
+              "label": "Vehicle",
+              "score": 0.668
             },
             {
-              "label": "Frying (food)",
-              "score": 0.332
+              "label": "Train",
+              "score": 0.5
             },
             {
-              "label": "Water",
-              "score": 0.1094
+              "label": "Rail transport",
+              "score": 0.5
             },
             {
-              "label": "Rain",
-              "score": 0.1094
+              "label": "Railroad car, train wagon",
+              "score": 0.4141
             }
           ]
         },
@@ -5153,20 +4812,20 @@ window.HOME_CATALOG = {
           "time": 1.95,
           "labels": [
             {
-              "label": "Frying (food)",
-              "score": 0.668
+              "label": "Vehicle",
+              "score": 0.7383
             },
             {
-              "label": "Sizzle",
+              "label": "Rail transport",
               "score": 0.5
             },
             {
-              "label": "Water tap, faucet",
-              "score": 0.082
+              "label": "Train",
+              "score": 0.4141
             },
             {
-              "label": "Water",
-              "score": 0.082
+              "label": "Railroad car, train wagon",
+              "score": 0.332
             }
           ]
         },
@@ -5174,20 +4833,20 @@ window.HOME_CATALOG = {
           "time": 2.925,
           "labels": [
             {
-              "label": "Water",
-              "score": 0.4141
+              "label": "Vehicle",
+              "score": 0.8008
             },
             {
-              "label": "Frying (food)",
+              "label": "Train",
               "score": 0.2617
             },
             {
-              "label": "Rain",
+              "label": "Rail transport",
               "score": 0.2617
             },
             {
-              "label": "Raindrop",
-              "score": 0.1484
+              "label": "Aircraft",
+              "score": 0.1992
             }
           ]
         },
@@ -5195,19 +4854,19 @@ window.HOME_CATALOG = {
           "time": 3.9,
           "labels": [
             {
-              "label": "Frying (food)",
-              "score": 0.668
+              "label": "Vehicle",
+              "score": 0.332
             },
             {
-              "label": "Sizzle",
-              "score": 0.5
+              "label": "Train",
+              "score": 0.1094
             },
             {
-              "label": "Water tap, faucet",
-              "score": 0.082
+              "label": "Rail transport",
+              "score": 0.1094
             },
             {
-              "label": "Water",
+              "label": "Wind noise (microphone)",
               "score": 0.082
             }
           ]
@@ -5216,19 +4875,567 @@ window.HOME_CATALOG = {
           "time": 4.875,
           "labels": [
             {
-              "label": "Frying (food)",
-              "score": 0.8008
-            },
-            {
-              "label": "Sizzle",
-              "score": 0.5859
-            },
-            {
-              "label": "Inside, small room",
+              "label": "Motor vehicle (road)",
               "score": 0.0586
             },
             {
+              "label": "Vehicle",
+              "score": 0.0586
+            },
+            {
+              "label": "Car",
+              "score": 0.043
+            },
+            {
+              "label": "Silence",
+              "score": 0.0312
+            }
+          ]
+        }
+      ],
+      "rms": 0.19021955132484436,
+      "peak": 0.8400000333786011,
+      "envelope": [
+        0.22988,
+        0.19385,
+        0.146,
+        0.14327,
+        0.16467,
+        0.15541,
+        0.20837,
+        0.23953,
+        0.19214,
+        0.20165,
+        0.20371,
+        0.19658,
+        0.15923,
+        0.16544,
+        0.17237,
+        0.17936,
+        0.21801,
+        0.1858,
+        0.16902,
+        0.23748
+      ],
+      "bands": [
+        0.9419,
+        0.055,
+        0.0024,
+        0.0007
+      ]
+    },
+    {
+      "id": "cicadas",
+      "name": "Cicadas",
+      "description": "Cicadas calling outdoors",
+      "mode": "bed",
+      "credit": "Clarisse · CC0",
+      "source": "https://bigsoundbank.com/cicadas-s3002.html",
+      "url": "assets/sounds/cicadas.wav",
+      "duration": 12.0,
+      "labels": [
+        {
+          "label": "Snake",
+          "score": 0.5276
+        },
+        {
+          "label": "Hiss",
+          "score": 0.4096
+        },
+        {
+          "label": "Wild animals",
+          "score": 0.2969
+        },
+        {
+          "label": "Steam",
+          "score": 0.2046
+        }
+      ],
+      "frames": [
+        {
+          "time": 0.0,
+          "labels": [
+            {
+              "label": "Hiss",
+              "score": 0.668
+            },
+            {
+              "label": "Steam",
+              "score": 0.4141
+            },
+            {
+              "label": "Snake",
+              "score": 0.332
+            },
+            {
+              "label": "Rattle (instrument)",
+              "score": 0.332
+            }
+          ]
+        },
+        {
+          "time": 0.975,
+          "labels": [
+            {
+              "label": "Snake",
+              "score": 0.918
+            },
+            {
+              "label": "Wild animals",
+              "score": 0.7383
+            },
+            {
+              "label": "Hiss",
+              "score": 0.5
+            },
+            {
+              "label": "Animal",
+              "score": 0.5
+            }
+          ]
+        },
+        {
+          "time": 1.95,
+          "labels": [
+            {
+              "label": "Snake",
+              "score": 0.957
+            },
+            {
+              "label": "Wild animals",
+              "score": 0.7383
+            },
+            {
+              "label": "Animal",
+              "score": 0.5859
+            },
+            {
+              "label": "Rattle (instrument)",
+              "score": 0.5
+            }
+          ]
+        },
+        {
+          "time": 2.925,
+          "labels": [
+            {
+              "label": "Snake",
+              "score": 0.8008
+            },
+            {
+              "label": "Hiss",
+              "score": 0.668
+            },
+            {
+              "label": "Steam",
+              "score": 0.4141
+            },
+            {
+              "label": "Wild animals",
+              "score": 0.4141
+            }
+          ]
+        },
+        {
+          "time": 3.9,
+          "labels": [
+            {
+              "label": "Snake",
+              "score": 0.7383
+            },
+            {
+              "label": "Wild animals",
+              "score": 0.5
+            },
+            {
+              "label": "Hiss",
+              "score": 0.4141
+            },
+            {
+              "label": "Animal",
+              "score": 0.332
+            }
+          ]
+        },
+        {
+          "time": 4.875,
+          "labels": [
+            {
+              "label": "Snake",
+              "score": 0.4141
+            },
+            {
+              "label": "Hiss",
+              "score": 0.332
+            },
+            {
+              "label": "Wild animals",
+              "score": 0.2617
+            },
+            {
+              "label": "Animal",
+              "score": 0.1992
+            }
+          ]
+        },
+        {
+          "time": 5.85,
+          "labels": [
+            {
+              "label": "Steam",
+              "score": 0.5
+            },
+            {
+              "label": "Hiss",
+              "score": 0.5
+            },
+            {
+              "label": "Whistle",
+              "score": 0.1484
+            },
+            {
               "label": "Water",
+              "score": 0.1484
+            }
+          ]
+        },
+        {
+          "time": 6.825,
+          "labels": [
+            {
+              "label": "Hiss",
+              "score": 0.5859
+            },
+            {
+              "label": "Steam",
+              "score": 0.5
+            },
+            {
+              "label": "Snake",
+              "score": 0.5
+            },
+            {
+              "label": "Wild animals",
+              "score": 0.1992
+            }
+          ]
+        },
+        {
+          "time": 7.8,
+          "labels": [
+            {
+              "label": "Snake",
+              "score": 0.5859
+            },
+            {
+              "label": "Wild animals",
+              "score": 0.332
+            },
+            {
+              "label": "Hiss",
+              "score": 0.2617
+            },
+            {
+              "label": "Animal",
+              "score": 0.2617
+            }
+          ]
+        },
+        {
+          "time": 8.775,
+          "labels": [
+            {
+              "label": "Snake",
+              "score": 0.668
+            },
+            {
+              "label": "Hiss",
+              "score": 0.332
+            },
+            {
+              "label": "Wild animals",
+              "score": 0.332
+            },
+            {
+              "label": "Animal",
+              "score": 0.2617
+            }
+          ]
+        },
+        {
+          "time": 9.75,
+          "labels": [
+            {
+              "label": "Snake",
+              "score": 0.4141
+            },
+            {
+              "label": "Hiss",
+              "score": 0.4141
+            },
+            {
+              "label": "Steam",
+              "score": 0.332
+            },
+            {
+              "label": "Wild animals",
+              "score": 0.2617
+            }
+          ]
+        },
+        {
+          "time": 10.725,
+          "labels": [
+            {
+              "label": "Steam",
+              "score": 0.5
+            },
+            {
+              "label": "Hiss",
+              "score": 0.5
+            },
+            {
+              "label": "Snake",
+              "score": 0.332
+            },
+            {
+              "label": "Whistle",
+              "score": 0.1992
+            }
+          ]
+        },
+        {
+          "time": 11.7,
+          "labels": [
+            {
+              "label": "Snake",
+              "score": 0.1992
+            },
+            {
+              "label": "Hiss",
+              "score": 0.1484
+            },
+            {
+              "label": "Rattle",
+              "score": 0.1094
+            },
+            {
+              "label": "Wild animals",
+              "score": 0.082
+            }
+          ]
+        }
+      ],
+      "rms": 0.1442503184080124,
+      "peak": 0.8399999737739563,
+      "envelope": [
+        0.12262,
+        0.1331,
+        0.14618,
+        0.14019,
+        0.1423,
+        0.14388,
+        0.15399,
+        0.15241,
+        0.14608,
+        0.14331,
+        0.1396,
+        0.14544,
+        0.13877,
+        0.15267,
+        0.15543,
+        0.15245,
+        0.14868,
+        0.15817,
+        0.15172,
+        0.15191,
+        0.15183,
+        0.14951,
+        0.15546,
+        0.15738,
+        0.15202,
+        0.14533,
+        0.13411,
+        0.13323,
+        0.13431,
+        0.13838,
+        0.13055,
+        0.12589,
+        0.1182,
+        0.12076,
+        0.12605,
+        0.1318,
+        0.13728,
+        0.13642,
+        0.13736,
+        0.14704,
+        0.15582,
+        0.15614,
+        0.15945,
+        0.14241,
+        0.14303,
+        0.15172,
+        0.15756,
+        0.1569
+      ],
+      "bands": [
+        0.0,
+        0.0,
+        0.0134,
+        0.9866
+      ]
+    },
+    {
+      "id": "cafe",
+      "name": "Café terrace",
+      "description": "A crowd talking at outdoor tables in a public square",
+      "mode": "bed",
+      "credit": "Joseph Sardin · BigSoundBank · CC0",
+      "source": "https://bigsoundbank.com/pedestrian-place-s0526.html",
+      "level": 0.88,
+      "url": "assets/sounds/cafe.wav",
+      "duration": 12.0,
+      "labels": [
+        {
+          "label": "Speech",
+          "score": 0.5733
+        },
+        {
+          "label": "Inside, public space",
+          "score": 0.0529
+        },
+        {
+          "label": "Vehicle",
+          "score": 0.0442
+        },
+        {
+          "label": "Rail transport",
+          "score": 0.0213
+        }
+      ],
+      "frames": [
+        {
+          "time": 0.0,
+          "labels": [
+            {
+              "label": "Speech",
+              "score": 0.2617
+            },
+            {
+              "label": "Vehicle",
+              "score": 0.0586
+            },
+            {
+              "label": "Inside, public space",
+              "score": 0.043
+            },
+            {
+              "label": "Skateboard",
+              "score": 0.043
+            }
+          ]
+        },
+        {
+          "time": 0.975,
+          "labels": [
+            {
+              "label": "Vehicle",
+              "score": 0.332
+            },
+            {
+              "label": "Train",
+              "score": 0.1992
+            },
+            {
+              "label": "Rail transport",
+              "score": 0.1992
+            },
+            {
+              "label": "Railroad car, train wagon",
+              "score": 0.1094
+            }
+          ]
+        },
+        {
+          "time": 1.95,
+          "labels": [
+            {
+              "label": "Speech",
+              "score": 0.8906
+            },
+            {
+              "label": "Inside, public space",
+              "score": 0.1484
+            },
+            {
+              "label": "Inside, large room or hall",
+              "score": 0.0312
+            },
+            {
+              "label": "Chatter",
+              "score": 0.0312
+            }
+          ]
+        },
+        {
+          "time": 2.925,
+          "labels": [
+            {
+              "label": "Speech",
+              "score": 0.5
+            },
+            {
+              "label": "Vehicle",
+              "score": 0.082
+            },
+            {
+              "label": "Bus",
+              "score": 0.0586
+            },
+            {
+              "label": "Rail transport",
+              "score": 0.043
+            }
+          ]
+        },
+        {
+          "time": 3.9,
+          "labels": [
+            {
+              "label": "Speech",
+              "score": 0.5
+            },
+            {
+              "label": "Inside, public space",
+              "score": 0.082
+            },
+            {
+              "label": "Inside, large room or hall",
+              "score": 0.0312
+            },
+            {
+              "label": "Rail transport",
+              "score": 0.0156
+            }
+          ]
+        },
+        {
+          "time": 4.875,
+          "labels": [
+            {
+              "label": "Speech",
+              "score": 0.5859
+            },
+            {
+              "label": "Inside, public space",
+              "score": 0.082
+            },
+            {
+              "label": "Hubbub, speech noise, speech babble",
+              "score": 0.082
+            },
+            {
+              "label": "Chatter",
               "score": 0.0586
             }
           ]
@@ -5237,86 +5444,235 @@ window.HOME_CATALOG = {
           "time": 5.85,
           "labels": [
             {
-              "label": "Frying (food)",
-              "score": 0.2617
+              "label": "Speech",
+              "score": 0.8516
             },
             {
-              "label": "Sizzle",
-              "score": 0.1992
+              "label": "Inside, public space",
+              "score": 0.1094
             },
             {
-              "label": "Water",
-              "score": 0.1992
+              "label": "Run",
+              "score": 0.1094
             },
             {
-              "label": "Rain",
+              "label": "Clip-clop",
+              "score": 0.043
+            }
+          ]
+        },
+        {
+          "time": 6.825,
+          "labels": [
+            {
+              "label": "Speech",
+              "score": 0.8906
+            },
+            {
+              "label": "Inside, public space",
+              "score": 0.082
+            },
+            {
+              "label": "Vehicle",
+              "score": 0.0195
+            },
+            {
+              "label": "Rail transport",
+              "score": 0.0195
+            }
+          ]
+        },
+        {
+          "time": 7.8,
+          "labels": [
+            {
+              "label": "Speech",
+              "score": 0.4141
+            },
+            {
+              "label": "Inside, public space",
+              "score": 0.0586
+            },
+            {
+              "label": "Outside, urban or manmade",
+              "score": 0.0312
+            },
+            {
+              "label": "Vehicle",
+              "score": 0.0195
+            }
+          ]
+        },
+        {
+          "time": 8.775,
+          "labels": [
+            {
+              "label": "Speech",
+              "score": 0.8906
+            },
+            {
+              "label": "Inside, public space",
+              "score": 0.082
+            },
+            {
+              "label": "Hubbub, speech noise, speech babble",
+              "score": 0.0195
+            },
+            {
+              "label": "Chatter",
+              "score": 0.0195
+            }
+          ]
+        },
+        {
+          "time": 9.75,
+          "labels": [
+            {
+              "label": "Speech",
+              "score": 0.668
+            },
+            {
+              "label": "Outside, urban or manmade",
+              "score": 0.043
+            },
+            {
+              "label": "Vehicle",
+              "score": 0.043
+            },
+            {
+              "label": "Hubbub, speech noise, speech babble",
+              "score": 0.0312
+            }
+          ]
+        },
+        {
+          "time": 10.725,
+          "labels": [
+            {
+              "label": "Speech",
+              "score": 0.8516
+            },
+            {
+              "label": "Run",
+              "score": 0.0586
+            },
+            {
+              "label": "Clip-clop",
+              "score": 0.0586
+            },
+            {
+              "label": "Horse",
+              "score": 0.043
+            }
+          ]
+        },
+        {
+          "time": 11.7,
+          "labels": [
+            {
+              "label": "Speech",
               "score": 0.1484
+            },
+            {
+              "label": "Wind noise (microphone)",
+              "score": 0.0195
+            },
+            {
+              "label": "Vehicle",
+              "score": 0.0195
+            },
+            {
+              "label": "Wind",
+              "score": 0.0195
             }
           ]
         }
       ],
-      "rms": 0.057220663875341415,
+      "rms": 0.15843085944652557,
       "peak": 0.8399999737739563,
       "envelope": [
-        0.06069,
-        0.05435,
-        0.05179,
-        0.06055,
-        0.06697,
-        0.05884,
-        0.05737,
-        0.05429,
-        0.06083,
-        0.05111,
-        0.05936,
-        0.05533,
-        0.05394,
-        0.05152,
-        0.06184,
-        0.06301,
-        0.05984,
-        0.05736,
-        0.05719,
-        0.05223,
-        0.05574,
-        0.06341,
-        0.05047,
-        0.05935,
-        0.0553,
-        0.05073
+        0.15818,
+        0.15444,
+        0.14757,
+        0.16208,
+        0.16084,
+        0.16776,
+        0.15433,
+        0.17054,
+        0.15723,
+        0.15461,
+        0.16367,
+        0.14297,
+        0.13307,
+        0.1187,
+        0.12198,
+        0.14057,
+        0.15976,
+        0.13854,
+        0.15872,
+        0.15226,
+        0.17667,
+        0.1734,
+        0.15055,
+        0.18193,
+        0.17383,
+        0.1698,
+        0.18522,
+        0.19256,
+        0.16597,
+        0.16575,
+        0.1517,
+        0.13774,
+        0.14689,
+        0.1727,
+        0.18296,
+        0.17365,
+        0.17181,
+        0.16544,
+        0.13819,
+        0.12074,
+        0.13263,
+        0.16015,
+        0.13814,
+        0.1556,
+        0.20686,
+        0.17972,
+        0.127,
+        0.13334
       ],
       "bands": [
-        0.0001,
-        0.0046,
-        0.0348,
-        0.9606
+        0.2695,
+        0.6814,
+        0.0462,
+        0.0028
       ]
     },
     {
-      "id": "radio",
-      "name": "Old radio",
-      "description": "Static and crackling when tuning a radio",
-      "mode": "event",
-      "credit": "DenisChardonnet · CC0",
-      "source": "https://bigsoundbank.com/crackling-radio-1-s0312.html",
-      "url": "assets/sounds/radio.wav",
-      "duration": 4.44,
+      "id": "waves",
+      "name": "Waves on shore",
+      "description": "Water washing against a shore",
+      "icon": "≈",
+      "mode": "bed",
+      "credit": "HerbertBoland · CC BY 3.0 (ESC-10 excerpt)",
+      "source": "https://freesound.org/s/28135/",
+      "url": "assets/sounds/waves.wav",
+      "duration": 5.0,
       "labels": [
         {
-          "label": "Explosion",
-          "score": 0.2711
+          "label": "Ocean",
+          "score": 0.5625
         },
         {
-          "label": "Fireworks",
-          "score": 0.2
+          "label": "Waves, surf",
+          "score": 0.5521
         },
         {
-          "label": "Firecracker",
-          "score": 0.1062
+          "label": "Water",
+          "score": 0.5514
         },
         {
-          "label": "Radio",
-          "score": 0.0641
+          "label": "Wind noise (microphone)",
+          "score": 0.0911
         }
       ],
       "frames": [
@@ -5324,20 +5680,20 @@ window.HOME_CATALOG = {
           "time": 0.0,
           "labels": [
             {
-              "label": "Radio",
-              "score": 0.2617
+              "label": "Waves, surf",
+              "score": 0.668
             },
             {
-              "label": "Speech",
-              "score": 0.082
+              "label": "Ocean",
+              "score": 0.668
             },
             {
-              "label": "Telephone",
-              "score": 0.0586
+              "label": "Water",
+              "score": 0.5859
             },
             {
-              "label": "Sidetone",
-              "score": 0.0586
+              "label": "Wind noise (microphone)",
+              "score": 0.1992
             }
           ]
         },
@@ -5345,20 +5701,20 @@ window.HOME_CATALOG = {
           "time": 0.975,
           "labels": [
             {
-              "label": "Music",
-              "score": 0.0586
+              "label": "Water",
+              "score": 0.8008
             },
             {
-              "label": "Radio",
-              "score": 0.0586
+              "label": "Ocean",
+              "score": 0.8008
             },
             {
-              "label": "Explosion",
-              "score": 0.0312
+              "label": "Waves, surf",
+              "score": 0.7383
             },
             {
-              "label": "Speech",
-              "score": 0.0195
+              "label": "Wind noise (microphone)",
+              "score": 0.1992
             }
           ]
         },
@@ -5366,20 +5722,20 @@ window.HOME_CATALOG = {
           "time": 1.95,
           "labels": [
             {
-              "label": "Explosion",
+              "label": "Waves, surf",
               "score": 0.7383
             },
             {
-              "label": "Fireworks",
-              "score": 0.5
+              "label": "Ocean",
+              "score": 0.7383
             },
             {
-              "label": "Firecracker",
-              "score": 0.332
+              "label": "Water",
+              "score": 0.668
             },
             {
-              "label": "Gunshot, gunfire",
-              "score": 0.1992
+              "label": "Wind noise (microphone)",
+              "score": 0.1484
             }
           ]
         },
@@ -5387,20 +5743,20 @@ window.HOME_CATALOG = {
           "time": 2.925,
           "labels": [
             {
-              "label": "Explosion",
+              "label": "Water",
               "score": 0.5859
             },
             {
-              "label": "Fireworks",
+              "label": "Waves, surf",
               "score": 0.5
             },
             {
-              "label": "Firecracker",
-              "score": 0.1992
+              "label": "Ocean",
+              "score": 0.5
             },
             {
-              "label": "Gunshot, gunfire",
-              "score": 0.1094
+              "label": "Vehicle",
+              "score": 0.2617
             }
           ]
         },
@@ -5408,11 +5764,28 @@ window.HOME_CATALOG = {
           "time": 3.9,
           "labels": [
             {
-              "label": "Applause",
-              "score": 0.0586
+              "label": "Water",
+              "score": 0.668
             },
             {
-              "label": "Sound effect",
+              "label": "Waves, surf",
+              "score": 0.668
+            },
+            {
+              "label": "Ocean",
+              "score": 0.668
+            },
+            {
+              "label": "Stream",
+              "score": 0.2617
+            }
+          ]
+        },
+        {
+          "time": 4.875,
+          "labels": [
+            {
+              "label": "Vehicle",
               "score": 0.0586
             },
             {
@@ -5420,39 +5793,45 @@ window.HOME_CATALOG = {
               "score": 0.043
             },
             {
-              "label": "Narration, monologue",
+              "label": "Sound effect",
               "score": 0.0312
+            },
+            {
+              "label": "Motor vehicle (road)",
+              "score": 0.0195
             }
           ]
         }
       ],
-      "rms": 0.08862023055553436,
-      "peak": 0.8399999737739563,
+      "rms": 0.1354048103094101,
+      "peak": 0.8400000333786011,
       "envelope": [
-        0.02732,
-        0.03663,
-        0.02029,
-        0.03332,
-        0.04309,
-        0.0671,
-        0.04337,
-        0.10833,
-        0.0796,
-        0.10753,
-        0.13911,
-        0.03441,
-        0.03109,
-        0.0616,
-        0.19411,
-        0.11699,
-        0.11898,
-        0.0952
+        0.17193,
+        0.19541,
+        0.20662,
+        0.2088,
+        0.20668,
+        0.21058,
+        0.13972,
+        0.12369,
+        0.13573,
+        0.11113,
+        0.10532,
+        0.09977,
+        0.08045,
+        0.07305,
+        0.07262,
+        0.07458,
+        0.06081,
+        0.06724,
+        0.06653,
+        0.06055
       ],
       "bands": [
-        0.0007,
-        0.2651,
-        0.7095,
-        0.0247
+        0.2807,
+        0.5088,
+        0.1864,
+        0.0242
       ]
     }
   ],
@@ -5549,6 +5928,1228 @@ window.HOME_CATALOG = {
       "depth": "assets/images/depth/prishtina-street-depth.png",
       "width": 800,
       "height": 580
+    },
+    {
+      "id": "rochester-main-street-at-the-tracks",
+      "city": "Rochester",
+      "title": "Main Street at the tracks",
+      "date": "c. 1904",
+      "description": "Rails lead down the middle of a broad street. Striped awnings shelter the pavement on the right.",
+      "credit": "Detroit Publishing Co. via Wikimedia Commons · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Main_Street,_Rochester,_N.Y._det.4a12151.jpg",
+      "image": "assets/images/archival/rochester-main-street-at-the-tracks.webp",
+      "depth": "assets/images/depth/rochester-main-street-at-the-tracks-depth.webp",
+      "width": 1574,
+      "height": 1260
+    },
+    {
+      "id": "rochester-erie-depot",
+      "city": "Rochester",
+      "title": "Erie Depot",
+      "date": "1908",
+      "description": "A long platform runs past the turret of a brick station in this tinted postcard.",
+      "credit": "Souvenir Post Card Co. 1908 via Wikimedia Commons · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Rochester_Erie_Depot.jpg",
+      "image": "assets/images/archival/rochester-erie-depot.webp",
+      "depth": "assets/images/depth/rochester-erie-depot-depth.webp",
+      "width": 815,
+      "height": 534
+    },
+    {
+      "id": "rochester-morning-on-main-street",
+      "city": "Rochester",
+      "title": "Morning on Main Street",
+      "date": "c. 1910",
+      "description": "Horse carts and pedestrians fill the space between tall storefronts and rows of awnings.",
+      "credit": "Detroit Publishing Co. via Wikimedia Commons · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Main_Street,_Rochester,_N.Y._det.4a18812a.jpg",
+      "image": "assets/images/archival/rochester-morning-on-main-street.webp",
+      "depth": "assets/images/depth/rochester-morning-on-main-street-depth.webp",
+      "width": 1591,
+      "height": 1260
+    },
+    {
+      "id": "rochester-red-wing-stadium",
+      "city": "Rochester",
+      "title": "Red Wing Stadium",
+      "date": "c. 1963",
+      "description": "From the stands behind the infield, the pitcher and batter are framed by a crowd and low buildings.",
+      "credit": "Michael Russo via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Red_Wing_Stadium_1963.webp",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image": "assets/images/archival/rochester-red-wing-stadium.webp",
+      "depth": "assets/images/depth/rochester-red-wing-stadium-depth.webp",
+      "width": 1080,
+      "height": 720
+    },
+    {
+      "id": "rochester-looking-east-on-main-street",
+      "city": "Rochester",
+      "title": "Looking east on Main Street",
+      "date": "2008",
+      "description": "Winter sunlight reaches across an open intersection beneath the downtown towers.",
+      "credit": "Apete2 at en.wikipedia via Wikimedia Commons · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Rochester_-_Main_Street_looking_east.jpg",
+      "image": "assets/images/archival/rochester-looking-east-on-main-street.webp",
+      "depth": "assets/images/depth/rochester-looking-east-on-main-street-depth.webp",
+      "width": 1280,
+      "height": 920
+    },
+    {
+      "id": "rochester-park-avenue-shops",
+      "city": "Rochester",
+      "title": "Park Avenue shops",
+      "date": "2012",
+      "description": "A sidewalk under deep green trees passes parked cars, signs and café entrances.",
+      "credit": "EastOfWest via Wikimedia Commons · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Park_Avenue_Shops_2.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image": "assets/images/archival/rochester-park-avenue-shops.webp",
+      "depth": "assets/images/depth/rochester-park-avenue-shops-depth.webp",
+      "width": 1680,
+      "height": 1260
+    },
+    {
+      "id": "rochester-oxford-street-porches",
+      "city": "Rochester",
+      "title": "Oxford Street porches",
+      "date": "2012",
+      "description": "Large porches sit back from the curb under a canopy of leaves.",
+      "credit": "EastOfWest via Wikimedia Commons · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Oxford_Street_Homes_1.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image": "assets/images/archival/rochester-oxford-street-porches.webp",
+      "depth": "assets/images/depth/rochester-oxford-street-porches-depth.webp",
+      "width": 1680,
+      "height": 980
+    },
+    {
+      "id": "rochester-saint-paul-quarter",
+      "city": "Rochester",
+      "title": "Saint Paul Quarter",
+      "date": "2013",
+      "description": "A sunlit corner of brick storefronts opens onto a street in deep shade.",
+      "credit": "EastOfWest via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:SaintPaulQuarter4.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image": "assets/images/archival/rochester-saint-paul-quarter.webp",
+      "depth": "assets/images/depth/rochester-saint-paul-quarter-depth.webp",
+      "width": 1680,
+      "height": 838
+    },
+    {
+      "id": "rochester-food-truck-rodeo",
+      "city": "Rochester",
+      "title": "Food Truck Rodeo",
+      "date": "2018",
+      "description": "Visitors sit at a picnic table in the light spilling from a food stall at the Public Market.",
+      "credit": "DanielPenfield via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:RochesterPublicMarketFoodTruckRodeo2018JuanAndMarias.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image": "assets/images/archival/rochester-food-truck-rodeo.webp",
+      "depth": "assets/images/depth/rochester-food-truck-rodeo-depth.webp",
+      "width": 1680,
+      "height": 1260
+    },
+    {
+      "id": "rochester-atkinson-street-corn-hill",
+      "city": "Rochester",
+      "title": "Atkinson Street, Corn Hill",
+      "date": "2019",
+      "description": "A leafy residential street curves past front gardens and brick houses.",
+      "credit": "Andre Carrotflower via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Corn_Hill,_Rochester_-_20190914_-_09.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image": "assets/images/archival/rochester-atkinson-street-corn-hill.webp",
+      "depth": "assets/images/depth/rochester-atkinson-street-corn-hill-depth.webp",
+      "width": 1677,
+      "height": 1260
+    },
+    {
+      "id": "rochester-south-wedge-in-the-rain",
+      "city": "Rochester",
+      "title": "South Wedge in the rain",
+      "date": "2020",
+      "description": "Red lights reflect in wet pavement as South Avenue bends away between low shops.",
+      "credit": "Andre Carrotflower via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%22North_on_South_Avenue%22,_South_Wedge,_Rochester,_New_York_-_20200111.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image": "assets/images/archival/rochester-south-wedge-in-the-rain.webp",
+      "depth": "assets/images/depth/rochester-south-wedge-in-the-rain-depth.webp",
+      "width": 1680,
+      "height": 1260
+    },
+    {
+      "id": "rochester-east-avenue",
+      "city": "Rochester",
+      "title": "East Avenue",
+      "date": "2024",
+      "description": "A long brick façade faces a broad sunlit crossing.",
+      "credit": "Jim.henderson via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:East_Avenue_Marriott_2024_jeh.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image": "assets/images/archival/rochester-east-avenue.webp",
+      "depth": "assets/images/depth/rochester-east-avenue-depth.webp",
+      "width": 1680,
+      "height": 945
+    },
+    {
+      "id": "prishtina-along-the-old-walls",
+      "city": "Prishtina",
+      "title": "Along the old walls",
+      "date": "1914–1918",
+      "description": "People walk along a muddy lane between high walls in this dark wartime photograph.",
+      "credit": "K.u.k. Kriegspressequartier, Lichtbildstelle - Wien / Austrian National Library via Wikimedia Commons · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Stra%C3%9Fe_in_Pristina._(BildID_15587216).jpg",
+      "image": "assets/images/archival/prishtina-along-the-old-walls.webp",
+      "depth": "assets/images/depth/prishtina-along-the-old-walls-depth.webp",
+      "width": 1570,
+      "height": 1260
+    },
+    {
+      "id": "prishtina-back-at-the-clock-tower",
+      "city": "Prishtina",
+      "title": "Back at the clock tower",
+      "date": "2010",
+      "description": "The tall clock tower stands above a sunny crossing, a white wall and a line of trees.",
+      "credit": "Arianselmani via Wikimedia Commons · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Prishtina2.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image": "assets/images/archival/prishtina-back-at-the-clock-tower.webp",
+      "depth": "assets/images/depth/prishtina-back-at-the-clock-tower-depth.webp",
+      "width": 1680,
+      "height": 1117
+    },
+    {
+      "id": "prishtina-flags-on-the-boulevard",
+      "city": "Prishtina",
+      "title": "Flags on the boulevard",
+      "date": "2012",
+      "description": "Flags trail from a passing car under streetlights during the centenary of Albanian independence.",
+      "credit": "Bleron Çaka via Wikimedia Commons · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Independence_Day_Celebrations_02.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image": "assets/images/archival/prishtina-flags-on-the-boulevard.webp",
+      "depth": "assets/images/depth/prishtina-flags-on-the-boulevard-depth.webp",
+      "width": 1680,
+      "height": 1141
+    },
+    {
+      "id": "prishtina-rush-hour-at-sunset",
+      "city": "Prishtina",
+      "title": "Rush hour at sunset",
+      "date": "2014",
+      "description": "Sunlight filters through the traffic and catches the roofs of cars stretching into the distance.",
+      "credit": "AgronBeqiri via Wikimedia Commons · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Prishtina_n%C3%AB_per%C3%ABndim_t%C3%AB_diellit.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image": "assets/images/archival/prishtina-rush-hour-at-sunset.webp",
+      "depth": "assets/images/depth/prishtina-rush-hour-at-sunset-depth.webp",
+      "width": 1680,
+      "height": 1120
+    },
+    {
+      "id": "prishtina-under-the-plane-trees",
+      "city": "Prishtina",
+      "title": "Under the plane trees",
+      "date": "2018",
+      "description": "Pedestrians pass a kiosk under spreading branches on a narrow street lined by apartment buildings.",
+      "credit": "Arianit via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Prishtina_street.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image": "assets/images/archival/prishtina-under-the-plane-trees.webp",
+      "depth": "assets/images/depth/prishtina-under-the-plane-trees-depth.webp",
+      "width": 1680,
+      "height": 1115
+    },
+    {
+      "id": "prishtina-rruga-b",
+      "city": "Prishtina",
+      "title": "Rruga B",
+      "date": "2018",
+      "description": "A long row of red apartment blocks runs alongside a broad road under a bright blue sky.",
+      "credit": "Fitore Syla via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:PRISHTINE_KOSOVE_(14).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image": "assets/images/archival/prishtina-rruga-b.webp",
+      "depth": "assets/images/depth/prishtina-rruga-b-depth.webp",
+      "width": 1680,
+      "height": 1260
+    },
+    {
+      "id": "prishtina-at-the-crosswalk",
+      "city": "Prishtina",
+      "title": "At the crosswalk",
+      "date": "2023",
+      "description": "Pedestrians step onto the crossing beside a yellow bus and a tree-lined corner.",
+      "credit": "Erica Fischer via Wikimedia Commons · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Crosswalk,_Pristina,_Kosovo_June_2023.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "image": "assets/images/archival/prishtina-at-the-crosswalk.webp",
+      "depth": "assets/images/depth/prishtina-at-the-crosswalk-depth.webp",
+      "width": 1680,
+      "height": 1260
+    },
+    {
+      "id": "mitrovica-beneath-the-shop-awnings",
+      "city": "Mitrovica",
+      "title": "Beneath the shop awnings",
+      "date": "1916",
+      "description": "People and horses crowd the street outside a two-storey building with a deep overhang.",
+      "credit": "K.u.k. Kriegspressequartier, Lichtbildstelle - Wien / Austrian National Library via Wikimedia Commons · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Strassenscenen_in_Mitrovica._Aufgenommen_im_J%C3%A4nner_1916._(BildID_15454531).jpg",
+      "image": "assets/images/archival/mitrovica-beneath-the-shop-awnings.webp",
+      "depth": "assets/images/depth/mitrovica-beneath-the-shop-awnings-depth.webp",
+      "width": 1250,
+      "height": 900
+    },
+    {
+      "id": "mitrovica-market-road",
+      "city": "Mitrovica",
+      "title": "Market road",
+      "date": "1916",
+      "description": "A line of covered stalls recedes towards the hills along a busy, unpaved road.",
+      "credit": "K.u.k. Kriegspressequartier, Lichtbildstelle - Wien / Austrian National Library via Wikimedia Commons · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Strassenscenen_in_Mitrovica._Aufgenommen_im_J%C3%A4nner_1916._(BildID_15454552).jpg",
+      "image": "assets/images/archival/mitrovica-market-road.webp",
+      "depth": "assets/images/depth/mitrovica-market-road-depth.webp",
+      "width": 1230,
+      "height": 930
+    },
+    {
+      "id": "mitrovica-a-gathering-in-january",
+      "city": "Mitrovica",
+      "title": "A gathering in January",
+      "date": "1916",
+      "description": "A crowd gathers outside a pale building with a projecting upper storey.",
+      "credit": "K.u.k. Kriegspressequartier, Lichtbildstelle - Wien / Austrian National Library via Wikimedia Commons · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Strassenscenen_in_Mitrovica._Aufgenommen_im_J%C3%A4nner_1916._(BildID_15454524).jpg",
+      "image": "assets/images/archival/mitrovica-a-gathering-in-january.webp",
+      "depth": "assets/images/depth/mitrovica-a-gathering-in-january-depth.webp",
+      "width": 1225,
+      "height": 930
+    },
+    {
+      "id": "mitrovica-a-cart-by-the-curb",
+      "city": "Mitrovica",
+      "title": "A cart by the curb",
+      "date": "2005",
+      "description": "A horse waits beside a low wooden cart outside a row of shops.",
+      "credit": "d_proffer via Wikimedia Commons · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kosovska_Mitrovica_001.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "image": "assets/images/archival/mitrovica-a-cart-by-the-curb.webp",
+      "depth": "assets/images/depth/mitrovica-a-cart-by-the-curb-depth.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "mitrovica-fog-in-the-city-centre",
+      "city": "Mitrovica",
+      "title": "Fog in the city centre",
+      "date": "2012",
+      "description": "Amber lamps form halos above the wet road. Headlights disappear into the fog.",
+      "credit": "AgronBeqiri via Wikimedia Commons · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Qendra_e_qytetit_Mitrovic%C3%AB.JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image": "assets/images/archival/mitrovica-fog-in-the-city-centre.webp",
+      "depth": "assets/images/depth/mitrovica-fog-in-the-city-centre-depth.webp",
+      "width": 1680,
+      "height": 1120
+    },
+    {
+      "id": "mitrovica-by-the-bus-station",
+      "city": "Mitrovica",
+      "title": "By the bus station",
+      "date": "2012",
+      "description": "A bus and cars climb towards the centre between rows of buildings backed by hills.",
+      "credit": "AgronBeqiri via Wikimedia Commons · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mitrovic%C3%AB,_te_stacioni_i_autobus%C3%ABve.JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image": "assets/images/archival/mitrovica-by-the-bus-station.webp",
+      "depth": "assets/images/depth/mitrovica-by-the-bus-station-depth.webp",
+      "width": 1680,
+      "height": 1120
+    },
+    {
+      "id": "mitrovica-fruit-market-at-dusk",
+      "city": "Mitrovica",
+      "title": "Fruit market at dusk",
+      "date": "2013",
+      "description": "Shoppers pass crates of fruit under an awning, with a lit dome and minaret ahead.",
+      "credit": "AgronBeqiri via Wikimedia Commons · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mitrovica,_tregu_i_pem%C3%ABve.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image": "assets/images/archival/mitrovica-fruit-market-at-dusk.webp",
+      "depth": "assets/images/depth/mitrovica-fruit-market-at-dusk-depth.webp",
+      "width": 1680,
+      "height": 1120
+    },
+    {
+      "id": "mitrovica-winter-wood-market",
+      "city": "Mitrovica",
+      "title": "Winter wood market",
+      "date": "2013",
+      "description": "Small carts piled with split wood line the curb beneath frosted trees.",
+      "credit": "AgronBeqiri via Wikimedia Commons · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Af%C3%ABr_dimrit.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image": "assets/images/archival/mitrovica-winter-wood-market.webp",
+      "depth": "assets/images/depth/mitrovica-winter-wood-market-depth.webp",
+      "width": 1680,
+      "height": 1120
+    },
+    {
+      "id": "mitrovica-a-sudden-downpour",
+      "city": "Mitrovica",
+      "title": "A sudden downpour",
+      "date": "2013",
+      "description": "A yellow van splashes through standing water in front of red brick walls.",
+      "credit": "AgronBeqiri via Wikimedia Commons · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dit%C3%AB_shiu.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image": "assets/images/archival/mitrovica-a-sudden-downpour.webp",
+      "depth": "assets/images/depth/mitrovica-a-sudden-downpour-depth.webp",
+      "width": 1680,
+      "height": 1120
+    },
+    {
+      "id": "mitrovica-the-main-bridge",
+      "city": "Mitrovica",
+      "title": "The main bridge",
+      "date": "2013",
+      "description": "White steel trusses frame a blocked roadway and apartment blocks on the far bank.",
+      "credit": "Albanarexha1 via Wikimedia Commons · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Main_bridge.JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image": "assets/images/archival/mitrovica-the-main-bridge.webp",
+      "depth": "assets/images/depth/mitrovica-the-main-bridge-depth.webp",
+      "width": 1680,
+      "height": 1118
+    },
+    {
+      "id": "mitrovica-mbretresha-teute",
+      "city": "Mitrovica",
+      "title": "Mbretresha Teutë",
+      "date": "2014",
+      "description": "People walk between apartment buildings and shopfronts on a wide pedestrian street.",
+      "credit": "Jan Pešula via Wikimedia Commons · CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mitrovica_pedestrian_street.JPG",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "image": "assets/images/archival/mitrovica-mbretresha-teute.webp",
+      "depth": "assets/images/depth/mitrovica-mbretresha-teute-depth.webp",
+      "width": 1680,
+      "height": 1260
+    },
+    {
+      "id": "mitrovica-mother-teresa-square",
+      "city": "Mitrovica",
+      "title": "Mother Teresa Square",
+      "date": "2025",
+      "description": "Benches and leafy trees surround a statue in a shaded garden.",
+      "credit": "KushtrimHoti7 via Wikimedia Commons · CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sheshi_N%C3%ABn%C3%AB_Tereza,_Mitrovic%C3%AB.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "image": "assets/images/archival/mitrovica-mother-teresa-square.webp",
+      "depth": "assets/images/depth/mitrovica-mother-teresa-square-depth.webp",
+      "width": 1680,
+      "height": 944
+    },
+    {
+      "id": "gjakova-the-market-corner",
+      "city": "Gjakova",
+      "title": "The market corner",
+      "date": "2005",
+      "description": "A cobbled lane turns past stalls hung with bright clothes and small shops with tiled roofs.",
+      "credit": "d_proffer via Wikimedia Commons · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Streets_in_%C4%90akovica_005.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "image": "assets/images/archival/gjakova-the-market-corner.webp",
+      "depth": "assets/images/depth/gjakova-the-market-corner-depth.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gjakova-beneath-the-eaves",
+      "city": "Gjakova",
+      "title": "Beneath the eaves",
+      "date": "2005",
+      "description": "A person sits under a wooden overhang beside a narrow street lined with lamps.",
+      "credit": "d_proffer via Wikimedia Commons · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Streets_in_%C4%90akovica_003.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "image": "assets/images/archival/gjakova-beneath-the-eaves.webp",
+      "depth": "assets/images/depth/gjakova-beneath-the-eaves-depth.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gjakova-a-quiet-bazaar-lane",
+      "city": "Gjakova",
+      "title": "A quiet bazaar lane",
+      "date": "2006",
+      "description": "A lamp stands midway down a sunlit street between low wooden shutters.",
+      "credit": "Shkumbin Saneja via Wikimedia Commons · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Streets_in_%C4%90akovica_001.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "image": "assets/images/archival/gjakova-a-quiet-bazaar-lane.webp",
+      "depth": "assets/images/depth/gjakova-a-quiet-bazaar-lane-depth.webp",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "gjakova-carshia-e-madhe",
+      "city": "Gjakova",
+      "title": "Çarshia e Madhe",
+      "date": "2014",
+      "description": "Sunlight falls across the cobbles and white upper floors of the Grand Bazaar.",
+      "credit": "Nentor Oseku via Wikimedia Commons · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Big_Bazaar_-_Gjakov%C3%AB_(_%C3%87arshia_e_Madhe_).JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image": "assets/images/archival/gjakova-carshia-e-madhe.webp",
+      "depth": "assets/images/depth/gjakova-carshia-e-madhe-depth.webp",
+      "width": 1680,
+      "height": 1260
+    },
+    {
+      "id": "gjakova-the-craft-shops",
+      "city": "Gjakova",
+      "title": "The craft shops",
+      "date": "2014",
+      "description": "A bare tree and overhead wires frame an ornamental lamp between timber shopfronts.",
+      "credit": "Nentor Oseku via Wikimedia Commons · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Case_box_workers_street_-_Gjakov%C3%AB.JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image": "assets/images/archival/gjakova-the-craft-shops.webp",
+      "depth": "assets/images/depth/gjakova-the-craft-shops-depth.webp",
+      "width": 1680,
+      "height": 1260
+    },
+    {
+      "id": "gjakova-the-corner-by-the-cart",
+      "city": "Gjakova",
+      "title": "The corner by the cart",
+      "date": "2014",
+      "description": "A horse cart stands beside the corner of a traditional market building.",
+      "credit": "VeronaYH via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pamje_e_%C3%A7arshis%C3%AB.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image": "assets/images/archival/gjakova-the-corner-by-the-cart.webp",
+      "depth": "assets/images/depth/gjakova-the-corner-by-the-cart-depth.webp",
+      "width": 1680,
+      "height": 1260
+    },
+    {
+      "id": "gjakova-mother-teresa-street",
+      "city": "Gjakova",
+      "title": "Mother Teresa Street",
+      "date": "2018",
+      "description": "A broad avenue runs between pavement trees, parked cars and shops.",
+      "credit": "Arianit via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gjakova_street_view_Mother_Teresa.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image": "assets/images/archival/gjakova-mother-teresa-street.webp",
+      "depth": "assets/images/depth/gjakova-mother-teresa-street-depth.webp",
+      "width": 1680,
+      "height": 1121
+    },
+    {
+      "id": "gjakova-a-cafe-in-the-old-town",
+      "city": "Gjakova",
+      "title": "A café in the old town",
+      "date": "2018",
+      "description": "Purple cushions and small tables line the shaded side of a cobbled lane.",
+      "credit": "OrgenKelmendi via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nj%C3%AB_lokal_n%C3%AB_Qarshin%C3%AB_e_vjet%C3%ABr_t%C3%AB_Gjakov%C3%ABs.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image": "assets/images/archival/gjakova-a-cafe-in-the-old-town.webp",
+      "depth": "assets/images/depth/gjakova-a-cafe-in-the-old-town-depth.webp",
+      "width": 1680,
+      "height": 1260
+    },
+    {
+      "id": "gjakova-summer-in-the-old-bazaar",
+      "city": "Gjakova",
+      "title": "Summer in the Old Bazaar",
+      "date": "2025",
+      "description": "Whitewashed shopfronts face one another across cobblestones. A person walks past outdoor tables.",
+      "credit": "Bdx via Wikimedia Commons · CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Street_in_the_Old_Bazaar_of_Gjakova,_2025.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "image": "assets/images/archival/gjakova-summer-in-the-old-bazaar.webp",
+      "depth": "assets/images/depth/gjakova-summer-in-the-old-bazaar-depth.webp",
+      "width": 1680,
+      "height": 1260
+    },
+    {
+      "id": "gjakova-the-pottery-stalls",
+      "city": "Gjakova",
+      "title": "The pottery stalls",
+      "date": "2025",
+      "description": "Rows of bowls and tall baskets spill out onto the pavement under a tree.",
+      "credit": "Bdx via Wikimedia Commons · CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Shops_in_the_Old_Bazaar_of_Gjakova,_2025.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "image": "assets/images/archival/gjakova-the-pottery-stalls.webp",
+      "depth": "assets/images/depth/gjakova-the-pottery-stalls-depth.webp",
+      "width": 1680,
+      "height": 1260
+    },
+    {
+      "id": "new-york-city-mulberry-street",
+      "city": "New York City",
+      "title": "Mulberry Street",
+      "date": "c. 1900",
+      "description": "Pushcarts and shoppers fill the road between crowded tenements in this historic color print.",
+      "credit": "Detroit Publishing Co. via Wikimedia Commons · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Mulberry_Street_NYC_c1900_LOC_3g04637u_edit.jpg",
+      "image": "assets/images/archival/new-york-city-mulberry-street.webp",
+      "depth": "assets/images/depth/new-york-city-mulberry-street-depth.webp",
+      "width": 1680,
+      "height": 1240
+    },
+    {
+      "id": "new-york-city-mulberry-and-prince",
+      "city": "New York City",
+      "title": "Mulberry and Prince",
+      "date": "1935",
+      "description": "A passerby rounds the brick corner beneath a large rooftop sign.",
+      "credit": "Berenice Abbott via Wikimedia Commons · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Mulberry_and_Prince_Streets,_Manhattan_(NYPL_b13668355-482588).jpg",
+      "image": "assets/images/archival/new-york-city-mulberry-and-prince.webp",
+      "depth": "assets/images/depth/new-york-city-mulberry-and-prince-depth.webp",
+      "width": 1553,
+      "height": 1260
+    },
+    {
+      "id": "new-york-city-times-square-by-bus",
+      "city": "New York City",
+      "title": "Times Square by bus",
+      "date": "1943",
+      "description": "A bus passes beneath a towering billboard while pedestrians wait at the curb.",
+      "credit": "John Vachon via Wikimedia Commons · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Camel_cigarette_advertisement_at_Times_Square.jpg",
+      "image": "assets/images/archival/new-york-city-times-square-by-bus.webp",
+      "depth": "assets/images/depth/new-york-city-times-square-by-bus-depth.webp",
+      "width": 894,
+      "height": 659
+    },
+    {
+      "id": "new-york-city-crossing-times-square",
+      "city": "New York City",
+      "title": "Crossing Times Square",
+      "date": "1977",
+      "description": "A pedestrian steps across several lanes of traffic in front of signs and yellow taxis.",
+      "credit": "Derzsi Elekes Andor via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Times_Square_New_York_City_-_1977.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image": "assets/images/archival/new-york-city-crossing-times-square.webp",
+      "depth": "assets/images/depth/new-york-city-crossing-times-square-depth.webp",
+      "width": 1680,
+      "height": 1112
+    },
+    {
+      "id": "new-york-city-broadway-lights-by-day",
+      "city": "New York City",
+      "title": "Broadway lights by day",
+      "date": "1982",
+      "description": "Billboards and taxis flank a broad pavement that leads into Times Square.",
+      "credit": "Gerd Eichmann via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:New_York-Manhattan-50-Times_Square-1982-gje.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image": "assets/images/archival/new-york-city-broadway-lights-by-day.webp",
+      "depth": "assets/images/depth/new-york-city-broadway-lights-by-day-depth.webp",
+      "width": 1680,
+      "height": 1008
+    },
+    {
+      "id": "new-york-city-feast-of-san-gennaro",
+      "city": "New York City",
+      "title": "Feast of San Gennaro",
+      "date": "2006",
+      "description": "A vendor stands behind a brightly lit counter at the Little Italy street festival.",
+      "credit": "Nightscream via Wikimedia Commons · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:06SanGennaroFestival.jpg",
+      "image": "assets/images/archival/new-york-city-feast-of-san-gennaro.webp",
+      "depth": "assets/images/depth/new-york-city-feast-of-san-gennaro-depth.webp",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "id": "new-york-city-little-italy",
+      "city": "New York City",
+      "title": "Little Italy",
+      "date": "2012",
+      "description": "Signs and fire escapes project over a busy corner of Mulberry Street.",
+      "credit": "Ken Lund from Reno, Nevada, USA via Wikimedia Commons · CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Little_Italy,_Mulberry_Street,_Manhattan,_New_York_(7237373364).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "image": "assets/images/archival/new-york-city-little-italy.webp",
+      "depth": "assets/images/depth/new-york-city-little-italy-depth.webp",
+      "width": 1680,
+      "height": 1260
+    },
+    {
+      "id": "toronto-palmerston-avenue",
+      "city": "Toronto",
+      "title": "Palmerston Avenue",
+      "date": "1920s",
+      "description": "Two rows of houses and trees converge on a quiet residential street.",
+      "credit": "City of Toronto Archives via Wikimedia Commons · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Palmerston_Avenue,_looking_south_from_Harbourd_Street_-_fonds_1244,_item_7209.jpg",
+      "image": "assets/images/archival/toronto-palmerston-avenue.webp",
+      "depth": "assets/images/depth/toronto-palmerston-avenue-depth.webp",
+      "width": 1012,
+      "height": 656
+    },
+    {
+      "id": "toronto-a-queen-street-corner",
+      "city": "Toronto",
+      "title": "A Queen Street corner",
+      "date": "1922",
+      "description": "A bicycle rests by the sidewalk below large shop windows and painted signs.",
+      "credit": "City of Toronto Archives, William James family fonds, item 1548 via Wikimedia Commons · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Southeast_corner_of_Queen_Street_East_and_Yonge_Street,_Toronto_in_1922.jpg",
+      "image": "assets/images/archival/toronto-a-queen-street-corner.webp",
+      "depth": "assets/images/depth/toronto-a-queen-street-corner-depth.webp",
+      "width": 1000,
+      "height": 700
+    },
+    {
+      "id": "toronto-kennedy-road",
+      "city": "Toronto",
+      "title": "Kennedy Road",
+      "date": "c. 1954",
+      "description": "An older wooden building stands beside a wide unpaved verge and overhead wires.",
+      "credit": "James V. Salmon via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kennedy_Rd.,_south_west_corner_St._Clair_Ave._E.,_Toronto,_Ont.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image": "assets/images/archival/toronto-kennedy-road.webp",
+      "depth": "assets/images/depth/toronto-kennedy-road-depth.webp",
+      "width": 700,
+      "height": 448
+    },
+    {
+      "id": "toronto-university-avenue",
+      "city": "Toronto",
+      "title": "University Avenue",
+      "date": "1964",
+      "description": "Cars move along the divided avenue towards a domed building in the distance.",
+      "credit": "wilford peloquin via Wikimedia Commons · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:6409_27_University_Avenue_Toronto_1964_(51189011402).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "image": "assets/images/archival/toronto-university-avenue.webp",
+      "depth": "assets/images/depth/toronto-university-avenue-depth.webp",
+      "width": 1680,
+      "height": 1087
+    },
+    {
+      "id": "toronto-front-and-draper",
+      "city": "Toronto",
+      "title": "Front and Draper",
+      "date": "c. 1986–1987",
+      "description": "A low house and overhead wires stand on the left as the CN Tower rises straight ahead.",
+      "credit": "Toronto Planning and Development Department, City of Toronto Archives, Fonds 200, Series 1465, File 429, Item 38 via Wikimedia Commons · Attribution",
+      "source": "https://commons.wikimedia.org/wiki/File:Front_Street_at_Draper_Street,_c.1986-87_(S1465_fl0429_it0038).jpg",
+      "image": "assets/images/archival/toronto-front-and-draper.webp",
+      "depth": "assets/images/depth/toronto-front-and-draper-depth.webp",
+      "width": 1050,
+      "height": 727
+    },
+    {
+      "id": "toronto-kensington-market-alley",
+      "city": "Toronto",
+      "title": "Kensington Market alley",
+      "date": "2010",
+      "description": "A narrow passage leads past bright pink and purple murals towards a sunlit street.",
+      "credit": "Diego Torres Silvestre from Sao Paulo, Brazil via Wikimedia Commons · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Alleys_of_Kensington_Market_(4905791851).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "image": "assets/images/archival/toronto-kensington-market-alley.webp",
+      "depth": "assets/images/depth/toronto-kensington-market-alley-depth.webp",
+      "width": 1680,
+      "height": 1260
+    },
+    {
+      "id": "toronto-richmond-and-yonge",
+      "city": "Toronto",
+      "title": "Richmond and Yonge",
+      "date": "2016",
+      "description": "A church spire rises at the end of a canyon of older buildings and new offices.",
+      "credit": "Ken Lund from Reno, Nevada, USA via Wikimedia Commons · CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Richmond_Street_and_Yonge,_Toronto,_Ontario_(30002865375).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "image": "assets/images/archival/toronto-richmond-and-yonge.webp",
+      "depth": "assets/images/depth/toronto-richmond-and-yonge-depth.webp",
+      "width": 1680,
+      "height": 1125
+    },
+    {
+      "id": "toronto-market-day-on-wheels",
+      "city": "Toronto",
+      "title": "Market day on wheels",
+      "date": "2022",
+      "description": "Two bright blue scooters with chrome mirrors stand outside a Kensington Market shop.",
+      "credit": "Moskito The Great via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bikes_at_Kensington_Market.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image": "assets/images/archival/toronto-market-day-on-wheels.webp",
+      "depth": "assets/images/depth/toronto-market-day-on-wheels-depth.webp",
+      "width": 1680,
+      "height": 1100
+    },
+    {
+      "id": "philadelphia-franklin-on-the-steps",
+      "city": "Philadelphia",
+      "title": "Franklin on the steps",
+      "date": "1900–1906",
+      "description": "A seated statue overlooks the pavement between massive stone columns.",
+      "credit": "Detroit Publishing Company unidentified photographer via Wikimedia Commons · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Franklin_statue,_Philadelphia,_PA_Detroit_Pub._Co._c.1906_(cropped).jpg",
+      "image": "assets/images/archival/philadelphia-franklin-on-the-steps.webp",
+      "depth": "assets/images/depth/philadelphia-franklin-on-the-steps-depth.webp",
+      "width": 865,
+      "height": 675
+    },
+    {
+      "id": "philadelphia-dock-street-market",
+      "city": "Philadelphia",
+      "title": "Dock Street Market",
+      "date": "1910",
+      "description": "Canvas awnings shelter vendors on a busy street filled with wagons.",
+      "credit": "Unknown photographer via Wikimedia Commons · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:1910DOCKSTPHILADELPHIA.jpg",
+      "image": "assets/images/archival/philadelphia-dock-street-market.webp",
+      "depth": "assets/images/depth/philadelphia-dock-street-market-depth.webp",
+      "width": 1583,
+      "height": 1260
+    },
+    {
+      "id": "philadelphia-broad-and-cherry",
+      "city": "Philadelphia",
+      "title": "Broad and Cherry",
+      "date": "1910",
+      "description": "Pedestrians and horse-drawn traffic cross in front of a row of theatre signs.",
+      "credit": "Samuel Castner via Wikimedia Commons · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:BroadStreetCherry.png",
+      "image": "assets/images/archival/philadelphia-broad-and-cherry.webp",
+      "depth": "assets/images/depth/philadelphia-broad-and-cherry-depth.webp",
+      "width": 1313,
+      "height": 792
+    },
+    {
+      "id": "philadelphia-hirst-street",
+      "city": "Philadelphia",
+      "title": "Hirst Street",
+      "date": "c. 1910",
+      "description": "Two long rows of porches stretch away from the viewer on a residential block.",
+      "credit": "Unknown photographer via Wikimedia Commons · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Hirst_Street,_Philadelphia.jpg",
+      "image": "assets/images/archival/philadelphia-hirst-street.webp",
+      "depth": "assets/images/depth/philadelphia-hirst-street-depth.webp",
+      "width": 1128,
+      "height": 728
+    },
+    {
+      "id": "philadelphia-back-at-dock-street",
+      "city": "Philadelphia",
+      "title": "Back at Dock Street",
+      "date": "1957",
+      "description": "Trucks and parked cars cluster around a loading area surrounded by market buildings.",
+      "credit": "Morris Levin via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:214DOCKST_1950S_LEVIN.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image": "assets/images/archival/philadelphia-back-at-dock-street.webp",
+      "depth": "assets/images/depth/philadelphia-back-at-dock-street-depth.webp",
+      "width": 1680,
+      "height": 1158
+    },
+    {
+      "id": "philadelphia-fifth-and-market",
+      "city": "Philadelphia",
+      "title": "Fifth and Market",
+      "date": "1976",
+      "description": "A blue and white trolley pulls up beside a bus on a tree-lined downtown street.",
+      "credit": "Drew Jacksich from San Jose, California via Wikimedia Commons · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:SEPTA_2275_5th_and_Market_May_1976xRP_-_Flickr_-_drewj1946.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "image": "assets/images/archival/philadelphia-fifth-and-market.webp",
+      "depth": "assets/images/depth/philadelphia-fifth-and-market-depth.webp",
+      "width": 1008,
+      "height": 685
+    },
+    {
+      "id": "philadelphia-south-front-street",
+      "city": "Philadelphia",
+      "title": "South Front Street",
+      "date": "2010",
+      "description": "The sidewalk follows red brick warehouses towards a shadowed crossing.",
+      "credit": "Davidt8 via Wikimedia Commons · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Phila_FrontStreet030.jpg",
+      "image": "assets/images/archival/philadelphia-south-front-street.webp",
+      "depth": "assets/images/depth/philadelphia-south-front-street-depth.webp",
+      "width": 1674,
+      "height": 1260
+    },
+    {
+      "id": "philadelphia-the-lit-brothers-corner",
+      "city": "Philadelphia",
+      "title": "The Lit Brothers corner",
+      "date": "2013",
+      "description": "A long white building with rows of arched windows wraps around the intersection.",
+      "credit": "Beyond My Ken via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lit_Brothers_Store_east_end_7th_Street.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image": "assets/images/archival/philadelphia-the-lit-brothers-corner.webp",
+      "depth": "assets/images/depth/philadelphia-the-lit-brothers-corner-depth.webp",
+      "width": 1680,
+      "height": 1225
+    },
+    {
+      "id": "philadelphia-south-and-13th",
+      "city": "Philadelphia",
+      "title": "South and 13th",
+      "date": "2014",
+      "description": "A brick corner shop with dark awnings faces two intersecting streets.",
+      "credit": "Андрей Романенко via Wikimedia Commons · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Corner_of_South_and_13th_Streets,_Philadelphia.JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image": "assets/images/archival/philadelphia-south-and-13th.webp",
+      "depth": "assets/images/depth/philadelphia-south-and-13th-depth.webp",
+      "width": 1680,
+      "height": 1260
+    },
+    {
+      "id": "buffalo-north-on-main-street",
+      "city": "Buffalo",
+      "title": "North on Main Street",
+      "date": "1900",
+      "description": "Pedestrians, wagons and streetcars share the road between tall commercial buildings.",
+      "credit": "Detroit Publishing Co. via Wikimedia Commons · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Main_Street_-_Buffalo,_New_York.jpg",
+      "image": "assets/images/archival/buffalo-north-on-main-street.webp",
+      "depth": "assets/images/depth/buffalo-north-on-main-street-depth.webp",
+      "width": 1680,
+      "height": 1118
+    },
+    {
+      "id": "buffalo-broadway-market",
+      "city": "Buffalo",
+      "title": "Broadway Market",
+      "date": "c. 1915–1919",
+      "description": "Crowds and horse carts gather under the peaked roof of the old market in a tinted postcard.",
+      "credit": "Unknown photographer via Wikimedia Commons · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Broadway_Market_-_1889_building.jpg",
+      "image": "assets/images/archival/buffalo-broadway-market.webp",
+      "depth": "assets/images/depth/buffalo-broadway-market-depth.webp",
+      "width": 800,
+      "height": 500
+    },
+    {
+      "id": "buffalo-the-500-block",
+      "city": "Buffalo",
+      "title": "The 500 block",
+      "date": "2019",
+      "description": "Colorful storefronts line the light rail tracks under a patchwork of clouds.",
+      "credit": "Andre Carrotflower via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:500_Block_of_Main_Street_Historic_District,_Buffalo,_New_York_-_20190825.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image": "assets/images/archival/buffalo-the-500-block.webp",
+      "depth": "assets/images/depth/buffalo-the-500-block-depth.webp",
+      "width": 1680,
+      "height": 1260
+    },
+    {
+      "id": "buffalo-after-the-rain",
+      "city": "Buffalo",
+      "title": "After the rain",
+      "date": "2019",
+      "description": "An empty wet roadway reflects the sky between bare trees and brick buildings.",
+      "credit": "Andre Carrotflower via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Quietude_on_Main_Street,_Buffalo,_New_York_-_Thanksgiving_2019.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image": "assets/images/archival/buffalo-after-the-rain.webp",
+      "depth": "assets/images/depth/buffalo-after-the-rain-depth.webp",
+      "width": 1680,
+      "height": 1260
+    },
+    {
+      "id": "buffalo-main-street-at-sunset",
+      "city": "Buffalo",
+      "title": "Main Street at sunset",
+      "date": "2020",
+      "description": "Amber traffic signals glow against a blue sky and a silhouetted church tower.",
+      "credit": "Andre Carrotflower via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Main_Street_at_sunset,_Buffalo,_New_York_-_20201112.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image": "assets/images/archival/buffalo-main-street-at-sunset.webp",
+      "depth": "assets/images/depth/buffalo-main-street-at-sunset-depth.webp",
+      "width": 1680,
+      "height": 1260
+    },
+    {
+      "id": "buffalo-snow-at-north-street",
+      "city": "Buffalo",
+      "title": "Snow at North Street",
+      "date": "2021",
+      "description": "Cars edge down a snow-covered street as falling snow obscures the next block.",
+      "credit": "Andre Carrotflower via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Snowy_Main_Street,_Buffalo,_New_York_-_20210206.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image": "assets/images/archival/buffalo-snow-at-north-street.webp",
+      "depth": "assets/images/depth/buffalo-snow-at-north-street-depth.webp",
+      "width": 1680,
+      "height": 1260
+    },
+    {
+      "id": "buffalo-lafayette-square-station",
+      "city": "Buffalo",
+      "title": "Lafayette Square station",
+      "date": "2022",
+      "description": "Tracks emerge through deep snow between the downtown buildings.",
+      "credit": "Andre Carrotflower via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:November_2022_Winter_Storm_-_Main_Street,_Downtown_Buffalo,_New_York_-_20221118_-_01.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image": "assets/images/archival/buffalo-lafayette-square-station.webp",
+      "depth": "assets/images/depth/buffalo-lafayette-square-station-depth.webp",
+      "width": 1680,
+      "height": 945
+    },
+    {
+      "id": "buffalo-a-train-at-the-curb",
+      "city": "Buffalo",
+      "title": "A train at the curb",
+      "date": "2025",
+      "description": "A white light rail train passes a low platform beside a row of trees.",
+      "credit": "G. Edward Johnson via Wikimedia Commons · CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Buffalo_light_rail_train_111_Buffalo_NY_2025-09-09_09-38-18_1.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "image": "assets/images/archival/buffalo-a-train-at-the-curb.webp",
+      "depth": "assets/images/depth/buffalo-a-train-at-the-curb-depth.webp",
+      "width": 1680,
+      "height": 1120
+    },
+    {
+      "id": "chicago-holiday-lights-on-state",
+      "city": "Chicago",
+      "title": "Holiday lights on State",
+      "date": "1949",
+      "description": "Streetcars pass a festive figure and the bright Chicago Theatre sign below the elevated platform.",
+      "credit": "Joe+Jeanette Archie via Wikimedia Commons · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:1949-CM02002_(3552977398).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "image": "assets/images/archival/chicago-holiday-lights-on-state.webp",
+      "depth": "assets/images/depth/chicago-holiday-lights-on-state-depth.webp",
+      "width": 1568,
+      "height": 1024
+    },
+    {
+      "id": "chicago-state-lake-theatre",
+      "city": "Chicago",
+      "title": "State-Lake Theatre",
+      "date": "1955",
+      "description": "People wait under a cinema marquee beside the elevated tracks.",
+      "credit": "Unknown photographer via Wikimedia Commons · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Lady_and_the_Tramp_State_Lake_Theater.jpg",
+      "image": "assets/images/archival/chicago-state-lake-theatre.webp",
+      "depth": "assets/images/depth/chicago-state-lake-theatre-depth.webp",
+      "width": 1440,
+      "height": 1080
+    },
+    {
+      "id": "chicago-state-and-division",
+      "city": "Chicago",
+      "title": "State and Division",
+      "date": "1969",
+      "description": "Shop signs project over a shadowed sidewalk. Parked cars line the road.",
+      "credit": "David Wilson from Oak Park, Illinois, USA via Wikimedia Commons · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:19690200_04_State_St._@_Division_St._(6965685325).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "image": "assets/images/archival/chicago-state-and-division.webp",
+      "depth": "assets/images/depth/chicago-state-and-division-depth.webp",
+      "width": 1680,
+      "height": 1046
+    },
+    {
+      "id": "chicago-a-skater-at-elm-street",
+      "city": "Chicago",
+      "title": "A skater at Elm Street",
+      "date": "1997",
+      "description": "A skater passes through the intersection between stopped cars and leafy trees.",
+      "credit": "David Wilson from Oak Park, Illinois, USA via Wikimedia Commons · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:19970706_07a_State_St._@_Elm_St._(5869679360).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "image": "assets/images/archival/chicago-a-skater-at-elm-street.webp",
+      "depth": "assets/images/depth/chicago-a-skater-at-elm-street-depth.webp",
+      "width": 1196,
+      "height": 808
+    },
+    {
+      "id": "chicago-snow-near-madison",
+      "city": "Chicago",
+      "title": "Snow near Madison",
+      "date": "2005",
+      "description": "Pedestrians in heavy coats pass warmly lit windows as snow settles on the sidewalk.",
+      "credit": "David Wilson from Oak Park, Illinois, USA via Wikimedia Commons · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20051208_35_State_St._near_Madison_St._(13050025503).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "image": "assets/images/archival/chicago-snow-near-madison.webp",
+      "depth": "assets/images/depth/chicago-snow-near-madison-depth.webp",
+      "width": 1680,
+      "height": 1260
+    },
+    {
+      "id": "chicago-kinzie-and-state",
+      "city": "Chicago",
+      "title": "Kinzie and State",
+      "date": "2011",
+      "description": "A glass façade mirrors the street across from it while pedestrians cross in shade.",
+      "credit": "David Wilson from Oak Park, Illinois, USA via Wikimedia Commons · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20110219_232_Kinzie_%26_State_Sts._(5626845129).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "image": "assets/images/archival/chicago-kinzie-and-state.webp",
+      "depth": "assets/images/depth/chicago-kinzie-and-state-depth.webp",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "chicago-state-and-wacker",
+      "city": "Chicago",
+      "title": "State and Wacker",
+      "date": "2017",
+      "description": "The last light of the day shines between buildings beyond a long crosswalk.",
+      "credit": "David Wilson from Oak Park, Illinois, USA via Wikimedia Commons · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20171128_03_State_St._@_Wacker_Drive_(49606696243).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "image": "assets/images/archival/chicago-state-and-wacker.webp",
+      "depth": "assets/images/depth/chicago-state-and-wacker-depth.webp",
+      "width": 1680,
+      "height": 1260
+    },
+    {
+      "id": "chicago-the-bloomingdale-trail",
+      "city": "Chicago",
+      "title": "The Bloomingdale Trail",
+      "date": "2023",
+      "description": "Tree branches reach over parked cars and a raised path at the eastern end of the trail.",
+      "credit": "AlphaBeta135 via Wikimedia Commons · CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bloomingdale_Trail_at_its_eastern_terminus_at_Marshfield_Ave_-_Chicago,_IL_-_April_2023.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "image": "assets/images/archival/chicago-the-bloomingdale-trail.webp",
+      "depth": "assets/images/depth/chicago-the-bloomingdale-trail-depth.webp",
+      "width": 1680,
+      "height": 1120
+    },
+    {
+      "id": "new-york-city-harlem-125th-street",
+      "city": "New York City",
+      "title": "Harlem, 125th Street",
+      "date": "2007",
+      "description": "A yellow cab turns in front of the busy storefronts of 125th Street.",
+      "credit": "Phil Whitehouse from London, United Kingdom via Wikimedia Commons · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:125th_Street_-_Harlem_(2114353135).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "image": "assets/images/archival/new-york-city-harlem-125th-street.webp",
+      "depth": "assets/images/depth/new-york-city-harlem-125th-street-depth.webp",
+      "width": 1680,
+      "height": 1260
+    },
+    {
+      "id": "new-york-city-beneath-broadway",
+      "city": "New York City",
+      "title": "Beneath Broadway",
+      "date": "2012",
+      "description": "An arch of steel spans a crossing below the elevated tracks in West Harlem.",
+      "credit": "Magnus Bäck via Wikimedia Commons · CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Broadway_and_W_125th_St_intersection,_Manhattan.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "image": "assets/images/archival/new-york-city-beneath-broadway.webp",
+      "depth": "assets/images/depth/new-york-city-beneath-broadway-depth.webp",
+      "width": 1680,
+      "height": 1120
+    },
+    {
+      "id": "new-york-city-joralemon-street",
+      "city": "New York City",
+      "title": "Joralemon Street",
+      "date": "2013",
+      "description": "Bare branches reach across a row of Brooklyn Heights stoops and parked cars.",
+      "credit": "Beyond My Ken via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:55_-_75_Joralemon_Street.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image": "assets/images/archival/new-york-city-joralemon-street.webp",
+      "depth": "assets/images/depth/new-york-city-joralemon-street-depth.webp",
+      "width": 1680,
+      "height": 1260
+    },
+    {
+      "id": "gjakova-at-hadum-mosque",
+      "city": "Gjakova",
+      "title": "At Hadum Mosque",
+      "date": "2014",
+      "description": "The pale stone walls and arched windows of the mosque appear between two dark tree trunks.",
+      "credit": "Endrittemaj via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hadum_Mosque_in_Gjakove.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image": "assets/images/archival/gjakova-at-hadum-mosque.webp",
+      "depth": "assets/images/depth/gjakova-at-hadum-mosque-depth.webp",
+      "width": 1680,
+      "height": 1120
+    },
+    {
+      "id": "rochester-a-day-at-ontario-beach",
+      "city": "Rochester",
+      "title": "A day at Ontario Beach",
+      "date": "c. 1910",
+      "description": "Crowds gather in front of the looping Virginia Reel ride on a tinted amusement park postcard.",
+      "credit": "Unknown photographer via Wikimedia Commons · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Virginia_Reel,_Charlotte,_NY.jpg",
+      "image": "assets/images/archival/rochester-a-day-at-ontario-beach.webp",
+      "depth": "assets/images/depth/rochester-a-day-at-ontario-beach-depth.webp",
+      "width": 885,
+      "height": 560
+    },
+    {
+      "id": "rochester-the-pier-at-charlotte",
+      "city": "Rochester",
+      "title": "The pier at Charlotte",
+      "date": "2006",
+      "description": "A sailboat glides behind the long breakwater towards a red and white beacon.",
+      "credit": "Magnolia677 via Wikimedia Commons · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_Ontario_from_Rochester,_New_York.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image": "assets/images/archival/rochester-the-pier-at-charlotte.webp",
+      "depth": "assets/images/depth/rochester-the-pier-at-charlotte-depth.webp",
+      "width": 1680,
+      "height": 1120
+    },
+    {
+      "id": "rochester-before-the-swimmers-arrive",
+      "city": "Rochester",
+      "title": "Before the swimmers arrive",
+      "date": "2018",
+      "description": "Empty lifeguard chairs stand in a row on the sand beside Lake Ontario.",
+      "credit": "DanielPenfield via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:OntarioBeachParkLifeguardChairs.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image": "assets/images/archival/rochester-before-the-swimmers-arrive.webp",
+      "depth": "assets/images/depth/rochester-before-the-swimmers-arrive-depth.webp",
+      "width": 1680,
+      "height": 1260
+    },
+    {
+      "id": "rochester-at-the-waters-edge",
+      "city": "Rochester",
+      "title": "At the water’s edge",
+      "date": "2020",
+      "description": "Low waves wash the wet sand as a thin strip of orange light breaks through heavy cloud.",
+      "credit": "Andre Carrotflower via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ontario_Beach_Park,_Rochester,_New_York_-_20201018_-_03.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image": "assets/images/archival/rochester-at-the-waters-edge.webp",
+      "depth": "assets/images/depth/rochester-at-the-waters-edge-depth.webp",
+      "width": 1680,
+      "height": 1008
     }
   ],
   "audioModel": "YAMNet",

@@ -51,7 +51,7 @@
   function levelAndPosition(sound, style, random, pan, energy, bed) {
     const prominence=between(random,style.id==='changing'?.55:.75,1.22);
     const target=(bed?style.bedLevel:style.eventLevel)*prominence;
-    const gain=Math.min(5,target/Math.max(.009,energy));
+    const gain=(sound.level ?? 1)*Math.min(5,target/Math.max(.009,energy));
     const p=clamp(pan+between(random,-style.motion,style.motion),-.52,.52);
     return {gain, pan:p, endPan:clamp(p+between(random,-style.motion,style.motion),-.65,.65), swell:between(random,.06,.28), phase:random()*Math.PI*2};
   }
@@ -78,7 +78,7 @@
 
   function eventSegments(sound,style,random,pan) {
     const count=style.eventCount[0]+Math.floor(random()*(style.eventCount[1]-style.eventCount[0]+1));
-    const limits=sound.id==='bells'?[2.4,4.75]:sound.id==='steps'?[2.0,4.5]:sound.id==='clock'?[2.5,4.3]:[1.3,3.45];
+    const limits=sound.id==='bells'?[2.4,4.75]:sound.id==='steps'?[2.0,4.5]:sound.id==='car'?[4.5,6]:sound.id==='bike'?[1.9,2]:[1.3,3.45];
     const usedOffsets=[],segments=[];
     for(let i=0;i<count;i++){
       const length=Math.min(sound.duration-.05,between(random,...limits));

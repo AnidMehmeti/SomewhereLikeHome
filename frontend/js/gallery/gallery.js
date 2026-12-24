@@ -2,8 +2,11 @@
   const canvas = document.querySelector('#scene-canvas');
   const viewer = document.querySelector('#viewer');
   const photo = document.querySelector('#scene-image');
-  const stage = document.querySelector('#gallery-stage');
-  const fullscreenDialog = document.querySelector('#gallery-fullscreen');
+  const stage = document.querySelector('#gallery');
+  const lookLeft = document.querySelector('#look-left');
+  const lookRight = document.querySelector('#look-right');
+  const details = document.querySelector('#scene-info');
+  const infoButton = document.querySelector('#gallery-info');
   const fullscreenButton = document.querySelector('#toggle-fullscreen');
   const originalButton = document.querySelector('#toggle-original');
   const framingButton = document.querySelector('#toggle-framing');
@@ -11,7 +14,6 @@
   const zoomOut = document.querySelector('#zoom-out');
   const resetButton = document.querySelector('#reset-view');
   const depthInput = document.querySelector('#depth-strength');
-  const depthOptions = depthInput.closest('details');
   const previousButton = document.querySelector('#previous-scene');
   const nextButton = document.querySelector('#next-scene');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -21,8 +23,8 @@
   const {clamp, frame: frameCamera} = window.HomeCamera;
   let ready = false, original = false, sceneAspect = 1.6, count = 0, sequence = 0, drag = null, program;
   let activeScene, colorized = false, frame = 0, previousTime = 0, fullscreenTransition = false;
-  let stageHome, fullscreenActive = false, inlineFill = false, immersiveFill = true;
-  const fillsView = () => fullscreenActive ? immersiveFill : inlineFill;
+  let fill = true;
+  let depthReady = false;
   let vertexBuffer, indexBuffer, texture, controls;
 
   function shader(type, source) {
@@ -98,12 +100,16 @@
   }
 
   function draw() {
-    if (!ready || original || !gl || !program || !viewer.clientWidth || !viewer.clientHeight) return;
+    if (!ready || original || !viewer.clientWidth || !viewer.clientHeight) return;
+    if (!depthReady) {
+      const {extent, pan} = frameCamera(sceneAspect, viewer.clientWidth / viewer.clientHeight, {fill, ...camera, strength: 0});
+      photo.style.transform = 'translate(' + (-50 * pan[0]) + '%, ' + (50 * pan[1]) + '%) scale(' + extent.join(',') + ')';
+      return;
+    }
     const width = Math.max(1, Math.round(viewer.clientWidth * Math.min(2,window.devicePixelRatio || 1)));
     const height = Math.max(1, Math.round(viewer.clientHeight * Math.min(2,window.devicePixelRatio || 1)));
     if (canvas.width !== width || canvas.height !== height) { canvas.width=width;canvas.height=height; }
     gl.viewport(0,0,width,height); gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
-    const fill = fillsView();
     const strength = Number(depthInput.value) / 100 * (activeScene?.reconstruction?.depthScale ?? 1);
     const {clip, extent, pan, parallax} = frameCamera(sceneAspect,width/height,{fill,...camera,strength});
     gl.uniform2f(controls.extent,...extent);
@@ -149,35 +155,39 @@
 
   function setViewMode(loading = false) {
     const flat = original || !ready;
-    canvas.hidden = flat;
-    photo.hidden = !flat;
+    canvas.hidden = flat || !depthReady;
+    photo.hidden = !canvas.hidden;
+    photo.classList.toggle('pan-photo', !flat && !depthReady);
+    if (flat || depthReady) photo.style.transform = '';
+    if (flat) photo.src = activeScene.image;
+    else if (!depthReady) photo.src = colorized ? activeScene.reconstruction.image : activeScene.image;
     document.querySelector('#view-mode').textContent = flat
       ? loading ? 'Preparing the interactive view…' : 'Archival photograph'
-      : colorized ? 'Estimated colors · Interactive view' : 'Interactive depth view';
-    const nextHint = nextButton.disabled ? '' : 'Enter: next · Shift+Enter: previous';
+      : colorized ? 'Estimated colors · Interactive view' : 'Interactive view';
+    const nextHint = 'Enter: ' + nextButton.textContent + (previousButton.disabled ? '' : ' · Shift+Enter: previous');
     document.querySelector('#view-hint').textContent = flat
       ? nextHint || 'Original image'
       : ['Arrows or drag: look', '+/−: zoom', 'Home: reset', nextHint].filter(Boolean).join(' · ');
-    originalButton.textContent = original ? (colorized ? 'Show colorized view' : 'Show depth view') : 'Show original';
+    originalButton.textContent = original ? (colorized ? 'Show colorized view' : 'Show interactive view') : 'Show original';
     originalButton.disabled = !ready;
-    framingButton.disabled = zoomIn.disabled = zoomOut.disabled = depthInput.disabled = resetButton.disabled = flat;
-    framingButton.textContent = fillsView() ? 'Fit scene' : 'Fill view';
-    if (flat) depthOptions.open = false;
+    framingButton.disabled = zoomIn.disabled = zoomOut.disabled = resetButton.disabled = flat;
+    depthInput.disabled = flat || !depthReady;
+    framingButton.textContent = fill ? 'Fit scene' : 'Fill view';
+    lookLeft.hidden = lookRight.hidden = flat;
+    originalButton.hidden = !ready && !loading;
     viewer.classList.toggle('flat-view',flat);
   }
 
   async function select(scene) {
     const request = ++sequence;
     activeScene = scene;
-    ready = original = colorized = false;
+    ready = original = colorized = depthReady = false;
     drag = null;
     reset();
-    photo.src = scene.image;
     // The full scene description is associated with the focusable viewer.
     photo.alt = `Archival photograph: ${scene.title}`;
     const canRender = Boolean(gl && program && scene.depth);
-    setViewMode(canRender);
-    if (!canRender) return false;
+    setViewMode(true);
     try {
       const reconstruction = scene.reconstruction;
       const viewedImage = reconstruction
@@ -186,10 +196,22 @@
           return loadImage(scene.image).then(image => ({image}));
         })
         : loadImage(scene.image).then(image => ({image}));
-      const [{image,crop},depth] = await Promise.all([viewedImage,loadImage(scene.depth)]);
+      const depthImage = canRender ? loadImage(scene.depth).catch(error => {
+        console.warn(error);
+        return null;
+      }) : null;
+      const [{image, crop}, depth] = await Promise.all([viewedImage, depthImage]);
       if (request !== sequence) return false;
-      mesh(depth,crop);
-      gl.bindTexture(gl.TEXTURE_2D,texture); gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,image);
+      if (depth) {
+        try {
+          mesh(depth, crop);
+          gl.bindTexture(gl.TEXTURE_2D, texture);
+          gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, image);
+          depthReady = true;
+        } catch (error) {
+          console.warn(error);
+        }
+      }
       sceneAspect = image.naturalWidth / image.naturalHeight;
       colorized = Boolean(crop);
       ready=true; setViewMode(); draw(); return true;
@@ -198,7 +220,16 @@
 
   function move(x,y) {
     if (!ready || original) return;
-    target.x=clamp(x,-1,1);target.y=clamp(y,-1,1); updatePose();
+    target.x = clamp(x, -1, 1);
+    target.y = clamp(y, -1, 1);
+    updatePanControls();
+    updatePose();
+  }
+  function updatePanControls() {
+    if (target.x <= -1 && document.activeElement === lookLeft) focus();
+    lookLeft.disabled = target.x <= -1;
+    if (target.x >= 1 && document.activeElement === lookRight) focus();
+    lookRight.disabled = target.x >= 1;
   }
   function zoom(delta) {
     if (!ready || original) return;
@@ -206,6 +237,7 @@
   }
   function reset() {
     Object.assign(target,{x:0,y:activeScene?.reconstruction?.startY ?? 0,zoom:1});
+    updatePanControls();
     updatePose(true);
   }
   function toggleOriginal() {
@@ -213,59 +245,68 @@
     original=!original;setViewMode();draw();
   }
   function toggleFraming() {
-    if (fullscreenActive) immersiveFill = !immersiveFill;
-    else inlineFill = !inlineFill;
-    framingButton.textContent = fillsView() ? 'Fit scene' : 'Fill view';
+    fill = !fill;
+    framingButton.textContent = fill ? 'Fit scene' : 'Fill view';
     draw();
   }
-  function focus() { viewer.focus(); }
+
+  function focus() {
+    viewer.focus({preventScroll: true});
+  }
+
+  function setDetails(open) {
+    details.hidden = !open;
+    infoButton.setAttribute('aria-expanded', String(open));
+    if (open) document.querySelector('#close-details').focus();
+    else if (details.contains(document.activeElement)) infoButton.focus();
+  }
 
   function isFullscreen() {
-    return document.fullscreenElement === stage || fullscreenDialog.open;
+    return document.fullscreenElement === stage;
   }
+
   function syncFullscreen() {
-    if (stageHome && !fullscreenDialog.open) {
-      stageHome.replaceWith(stage);
-      stageHome = null;
-    }
-    const active = isFullscreen();
-    fullscreenButton.textContent = active ? 'Exit fullscreen' : 'Fullscreen';
-    if (active !== fullscreenActive) {
-      fullscreenActive = active;
-      framingButton.textContent = fillsView() ? 'Fit scene' : 'Fill view';
-      if (active) focus();
-      else fullscreenButton.focus();
-    }
+    fullscreenButton.textContent = isFullscreen() ? 'Exit fullscreen' : 'Fullscreen';
     draw();
   }
+
   async function toggleFullscreen() {
     if (fullscreenTransition) return;
     fullscreenTransition = true;
     try {
-      if (fullscreenDialog.open) {
-        fullscreenDialog.close();
-      } else if (document.fullscreenElement === stage) {
-        await document.exitFullscreen();
-      } else {
-        if (document.fullscreenEnabled && stage.requestFullscreen) {
-          try {
-            await stage.requestFullscreen();
-            return;
-          } catch {
-            // Embedded browsers may block native fullscreen.
-          }
-        }
-        // A modal fallback fills the window and keeps keyboard focus inside.
-        stageHome = document.createComment('gallery stage');
-        stage.before(stageHome);
-        fullscreenDialog.append(stage);
-        fullscreenDialog.showModal();
-      }
+      if (isFullscreen()) await document.exitFullscreen();
+      else if (document.fullscreenEnabled) await stage.requestFullscreen();
+      // The stage already fills the window if native fullscreen is unavailable.
+      if (stage.hidden && isFullscreen()) await document.exitFullscreen();
+    } catch (error) {
+      console.warn('Fullscreen transition unavailable', error);
     } finally {
       fullscreenTransition = false;
       syncFullscreen();
     }
   }
+
+  function enter() {
+    focus();
+    draw();
+    if (!isFullscreen()) toggleFullscreen();
+  }
+
+  function leave() {
+    setDetails(false);
+    if (isFullscreen()) return toggleFullscreen();
+  }
+
+  infoButton.addEventListener('click', () => setDetails(details.hidden));
+  document.querySelector('#close-details').addEventListener('click', () => setDetails(false));
+  stage.addEventListener('pointerdown', event => {
+    if (!details.hidden && !details.contains(event.target) && !infoButton.contains(event.target)) setDetails(false);
+  });
+  stage.addEventListener('focusin', event => {
+    if (!details.hidden && !details.contains(event.target) && event.target !== infoButton) setDetails(false);
+  });
+  lookLeft.addEventListener('click', () => move(target.x - .33, target.y));
+  lookRight.addEventListener('click', () => move(target.x + .33, target.y));
   viewer.addEventListener('pointerdown', event => {
     if (!ready || original || event.button !== 0 || !event.isPrimary) return;
     viewer.setPointerCapture(event.pointerId);drag={id:event.pointerId,x:event.clientX,y:event.clientY,ox:target.x,oy:target.y};
@@ -281,10 +322,21 @@
       zoom(event.deltaY < 0 ? .045 : -.045);
     }
   },{passive:false});
-  viewer.addEventListener('keydown',event=>{
-    const changes={ArrowLeft:[-.14,0],ArrowRight:[.14,0],ArrowUp:[0,.14],ArrowDown:[0,-.14]};
+  stage.addEventListener('keydown',event=>{
+    if (event.key === 'Escape') {
+      if (!details.hidden) {
+        event.preventDefault();
+        setDetails(false);
+      } else if (isFullscreen()) {
+        event.preventDefault();
+        if (!event.repeat) toggleFullscreen();
+      }
+      return;
+    }
+    if (details.contains(event.target)) return;
+    const changes = {ArrowLeft:[-.25,0], ArrowRight:[.25,0], ArrowUp:[0,.14], ArrowDown:[0,-.14]};
     if (event.ctrlKey || event.metaKey || event.altKey) return;
-    if(event.key==='Enter' && !nextButton.disabled){
+    if(event.key==='Enter' && event.target === viewer && !nextButton.disabled){
       event.preventDefault();
       if(!event.repeat) (event.shiftKey ? previousButton : nextButton).click();
       return;
@@ -302,34 +354,19 @@
   zoomOut.addEventListener('click',()=>zoom(-.12));
   resetButton.addEventListener('click',reset);
   depthInput.addEventListener('input',draw);
-  depthOptions.addEventListener('keydown',event => {
-    if (event.key !== 'Escape' || !depthOptions.open) return;
-    event.preventDefault();
-    event.stopPropagation();
-    depthOptions.open = false;
-    depthOptions.querySelector('summary').focus();
-  });
+  fullscreenButton.hidden = !document.fullscreenEnabled;
   fullscreenButton.addEventListener('click',toggleFullscreen);
-  stage.addEventListener('keydown',event => {
-    if (event.key !== 'Escape' || !isFullscreen()) return;
-    event.preventDefault();
-    if (!event.repeat) toggleFullscreen();
-  });
   document.addEventListener('fullscreenchange',syncFullscreen);
-  fullscreenDialog.addEventListener('close',syncFullscreen);
   canvas.addEventListener('webglcontextlost',event=>{
     event.preventDefault();
     ++sequence;
-    ready = false;
+    depthReady = false;
     program = null;
-    setViewMode();
+    if (activeScene) select(activeScene);
   });
   canvas.addEventListener('webglcontextrestored',()=>{
     try { init(); } catch (error) { console.warn(error); program = null; }
     if (activeScene) select(activeScene);
   });
-  async function leaveFullscreen() {
-    if (isFullscreen()) await toggleFullscreen();
-  }
-  window.HomeGallery={select,draw,reset,focus,isFullscreen,leaveFullscreen};
+  window.HomeGallery = {select, focus, isFullscreen, enter, leave};
 })();

@@ -10,7 +10,7 @@ FRONTEND = ROOT / 'frontend'
 
 def data_url(path):
     media = FRONTEND / path
-    mime = {'.jpg': 'image/jpeg', '.png': 'image/png', '.wav': 'audio/wav', '.ttf': 'font/ttf'}[media.suffix]
+    mime = {'.jpg': 'image/jpeg', '.webp': 'image/webp', '.png': 'image/png', '.wav': 'audio/wav', '.ttf': 'font/ttf'}[media.suffix]
     return f'data:{mime};base64,' + b64encode(media.read_bytes()).decode('ascii')
 
 
@@ -35,7 +35,7 @@ for filename in ('css/styles.css', 'css/experience.css'):
     )
     html = html.replace(f'<link rel="stylesheet" href="{filename}">', '<style>\n' + stylesheet + '\n</style>')
 html = html.replace('<script src="assets/catalog.js"></script>', '<script>window.HOME_CATALOG = ' + json.dumps(catalog, ensure_ascii=False) + ';</script>')
-for filename in ('js/audio/arrangement.js', 'js/audio/mixer.js', 'js/gallery/camera.js', 'js/gallery/gallery.js', 'js/app.js'):
+for filename in ('js/audio/arrangement.js', 'js/audio/mixer.js', 'js/gallery/library.js', 'js/gallery/camera.js', 'js/gallery/gallery.js', 'js/app.js'):
     html = html.replace(f'<script src="{filename}"></script>', '<script>\n' + (FRONTEND / filename).read_text(encoding='utf-8') + '\n</script>')
 
 font_licenses = '\n\n'.join(

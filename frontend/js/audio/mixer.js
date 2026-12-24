@@ -48,7 +48,7 @@
     const buffer = audioBuffer([recording.data], recording.sampleRate);
     const source = context.createBufferSource(), gain = context.createGain();
     source.buffer = buffer;
-    const targetGain = Math.min(1, .11 / Math.max(.02, sound.rms));
+    const targetGain = (sound.level ?? 1) * Math.min(1, .11 / Math.max(.02, sound.rms));
     source.connect(gain).connect(master);
     const duration = Math.min(buffer.duration, 8);
     const now = context.currentTime;

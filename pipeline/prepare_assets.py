@@ -12,7 +12,7 @@ import mediapipe as mp
 from mediapipe.tasks.python.components.containers.audio_data import AudioData
 import numpy as np
 import soundfile as sf
-from scipy.signal import resample_poly
+from scipy.signal import butter, resample_poly, sosfilt
 
 if __package__:
     from .prepare_gallery import load_depth_model, prepare_scene
@@ -93,10 +93,16 @@ def prepare_sounds():
         for sound in MANIFEST['sounds']:
             sound_id = sound['id']
             signal, source_rate = decode_recording(RAW_AUDIO / sound['filename'])
-            signal = signal.mean(axis=1)[:12 * source_rate]
+            start = int(sound.get('start', 0) * source_rate)
+            length = int(sound.get('seconds', 12) * source_rate)
+            signal = signal[start:start + length].mean(axis=1)
             divisor = gcd(source_rate, target_rate)
             signal = resample_poly(signal, target_rate // divisor, source_rate // divisor).astype(np.float32)
             signal -= np.mean(signal)
+            if sound.get('soften'):
+                # Keep the low cooing audible without emphasizing piercing chirps.
+                low = sosfilt(butter(2, 2600, fs=target_rate, output='sos'), signal)
+                signal = (.36 * signal + .64 * low).astype(np.float32)
             signal *= min(5, .84 / max(1e-6, np.max(np.abs(signal))))
             fade = min(320, len(signal) // 3)
             signal[:fade] *= np.linspace(0, 1, fade)
@@ -104,7 +110,7 @@ def prepare_sounds():
             labels, frames = classify(classifier, signal, target_rate)
             filename = f'{sound_id}.wav'
             sf.write(ASSETS / 'sounds' / filename, signal, target_rate, subtype='PCM_16')
-            entry = {key: value for key, value in sound.items() if key != 'filename'}
+            entry = {key: value for key, value in sound.items() if key not in {'filename', 'download', 'start', 'seconds', 'soften'}}
             entries.append({**entry, 'url': f'assets/sounds/{filename}', 'duration': round(len(signal) / target_rate, 2), 'labels': labels, 'frames': frames, **sound_profile(signal, target_rate)})
             print(f'{sound["name"]}: {labels[:2]}', flush=True)
     return entries

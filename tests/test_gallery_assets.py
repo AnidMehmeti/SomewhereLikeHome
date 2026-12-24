@@ -45,6 +45,16 @@ class GalleryAssetTests(unittest.TestCase):
         self.assertEqual([item["id"] for item in self.scenes], [item["id"] for item in scenes])
         for expected, scene in zip(self.scenes, scenes):
             with self.subTest(scene=scene["id"]):
+                self.assertEqual(scene["source"], expected["source"])
+                self.assertTrue(scene["credit"])
+                if "reconstruction" not in expected:
+                    self.assertNotIn("reconstruction", scene)
+                    with Image.open(FRONTEND / scene["image"]) as original, Image.open(FRONTEND / scene["depth"]) as depth:
+                        self.assertEqual(original.size, depth.size)
+                        self.assertEqual(original.size, (scene["width"], scene["height"]))
+                        lo, hi = depth.convert("L").getextrema()
+                        self.assertGreater(hi - lo, 90)
+                    continue
                 recipe = expected["reconstruction"]
                 self.assertEqual(recipe, scene["reconstruction"])
                 self.assertEqual(expected["description"], scene["description"])
