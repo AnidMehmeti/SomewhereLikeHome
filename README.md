@@ -8,8 +8,8 @@ Open `demo.html` in Chrome, Edge, or Firefox. This portable build embeds the pro
 
 1. Select **Begin** on the welcome screen.
 2. Click a sound tile to preview it, then click **Select**. Three selections automatically create a 30-second postcard. **Rearrange** creates a fresh take with the same recordings. Optional mix details provide a visual timeline, the Quiet, Layered and Changing styles, and WAV export.
-3. Select **Continue** and choose a city. **All eras** visits that city in chronological order. Use the decade arrows to narrow the tour to a period with photographs. A date range that overlaps two decades can appear in either. Each image appears once in the full tour.
-4. Select **Continue** for fullscreen. If the browser restricts fullscreen, the photograph fills the window. Open **Details** to jump to another image or switch cities. Choosing another city opens its full tour.
+3. Select **Continue** and choose a city and decade. **All eras** considers photos from every decade in that city. **Preview** shows up to five photos matched to the three sounds. Choose **Try other sounds**, replace one or more sounds and press **Continue** to compare the two sets of photos side by side for the same city and period. The comparison lasts until you return home.
+4. Select **Start tour** in the preview or **Continue** on the city screen for fullscreen. If the browser restricts fullscreen, the photograph fills the window. **Details** explains which sounds match the scene and lets you switch to all photos in the chosen period in chronological order. Choosing another city in **Details** searches across its eras.
 5. Look around with the side arrows, keyboard arrows or dragging. **Pause** controls the postcard, **Show original** displays the archival scan, and **Next** advances the tour. When the photo has focus, use `Enter` to advance and `Shift+Enter` to go back. **Details** includes the description, credits, scene list, zoom, framing and depth controls.
 6. Select **Finish** on the last scene to pause the postcard and optionally write a reflection. **Gallery** returns to the last scene. **Save & finish** stores the note in this browser. Both saving and skipping reset the visit and return to Home.
 
@@ -32,7 +32,7 @@ somewhere-like-home/
 │   │   │   ├── arrangement.js     # Sound selection, scheduling, DSP, WAV encoding
 │   │   │   └── mixer.js           # Web Audio playback, preview, pause, volume
 │   │   └── gallery/
-│   │       ├── library.js         # City and decade filtering
+│   │       ├── library.js         # City and decade filtering, sound matching
 │   │       ├── camera.js          # Testable framing, pan limits and depth offsets
 │   │       └── gallery.js         # WebGL rendering, viewer controls and fullscreen
 │   └── assets/
@@ -92,7 +92,7 @@ Open `http://127.0.0.1:8765/`. The source files can be edited and the page refre
 | Command | Purpose |
 | --- | --- |
 | `npm run dev` | Start the local frontend server |
-| `npm test` | Verify audio arrangement, audio rendering and gallery camera geometry |
+| `npm test` | Verify audio arrangement and rendering, gallery camera geometry and scene matching |
 | `npm run examples` | Generate the three comparison WAVs |
 | `npm run build` | Rebuild `demo.html` from the source application |
 
@@ -116,6 +116,12 @@ Downloaded originals and model weights live in `data/`. Git excludes the raw sou
 ### Audio pipeline
 
 Python runs YAMNet on each recording and extracts its label confidence over time, RMS envelope and spectral energy. `arrangement.js` uses those AI-derived features to choose excerpts and evaluate many seeded schedules. Each schedule has variable durations, timing, overlapping events, fading ambience passages and changing pan. The renderer mixes all samples into a 30-second, stereo buffer. `mixer.js` plays and exports that buffer through the visitor interface. The example generation script uses the exact same planner and renderer as the app.
+
+### Matching photos to sounds
+
+For each photo in `data/manifest.json`, list the sound IDs that best describe the setting in `soundTags` and plausible background sounds in `ambientTags`. Use each ID once per photo. For example, a café entrance might have `cafe` as a direct match and `steps` as a background sound.
+
+In the selected city and period, each direct match earns three points and each background match earns one. When the visitor selects Waves on shore or Running water and photos with those tags exist, the tour stays with those water scenes. The preview keeps up to five photos scoring at least half the best score. If no tags match, the full tour is available. Rearranging the same three recordings leaves the picks unchanged.
 
 ### Gallery pipeline
 

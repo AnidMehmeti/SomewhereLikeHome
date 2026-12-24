@@ -231,7 +231,15 @@
           0.905
         ],
         "startY": 0.16
-      }
+      },
+      "soundTags": [
+        "hooves",
+        "tram"
+      ],
+      "ambientTags": [
+        "steps",
+        "train"
+      ]
     },
     {
       "id": "rochester-river",
@@ -251,7 +259,16 @@
           0.902
         ],
         "featured": true
-      }
+      },
+      "soundTags": [
+        "stream"
+      ],
+      "ambientTags": [
+        "waves",
+        "wind",
+        "birds",
+        "fountain"
+      ]
     },
     {
       "id": "prishtina-bazaar",
@@ -271,7 +288,15 @@
           0.991
         ],
         "depthScale": 0.55
-      }
+      },
+      "soundTags": [
+        "market"
+      ],
+      "ambientTags": [
+        "hooves",
+        "steps",
+        "birds"
+      ]
     },
     {
       "id": "prishtina-street",
@@ -292,7 +317,15 @@
         ],
         "depthScale": 0.75,
         "startY": 0.3
-      }
+      },
+      "soundTags": [
+        "steps"
+      ],
+      "ambientTags": [
+        "market",
+        "hooves",
+        "birds"
+      ]
     },
     {
       "id": "rochester-main-street-at-the-tracks",
@@ -303,7 +336,14 @@
       "credit": "Detroit Publishing Co. via Wikimedia Commons · Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:Main_Street,_Rochester,_N.Y._det.4a12151.jpg",
       "filename": "rochester-main-street-at-the-tracks.jpg",
-      "download": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Main_Street%2C_Rochester%2C_N.Y._det.4a12151.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      "download": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Main_Street%2C_Rochester%2C_N.Y._det.4a12151.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "soundTags": [
+        "tram"
+      ],
+      "ambientTags": [
+        "hooves",
+        "steps"
+      ]
     },
     {
       "id": "rochester-erie-depot",
@@ -314,7 +354,14 @@
       "credit": "Souvenir Post Card Co. 1908 via Wikimedia Commons · Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:Rochester_Erie_Depot.jpg",
       "filename": "rochester-erie-depot.jpg",
-      "download": "https://upload.wikimedia.org/wikipedia/commons/7/70/Rochester_Erie_Depot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      "download": "https://upload.wikimedia.org/wikipedia/commons/7/70/Rochester_Erie_Depot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "soundTags": [
+        "train"
+      ],
+      "ambientTags": [
+        "steps",
+        "hooves"
+      ]
     },
     {
       "id": "rochester-morning-on-main-street",
@@ -325,7 +372,15 @@
       "credit": "Detroit Publishing Co. via Wikimedia Commons · Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:Main_Street,_Rochester,_N.Y._det.4a18812a.jpg",
       "filename": "rochester-morning-on-main-street.jpg",
-      "download": "https://upload.wikimedia.org/wikipedia/commons/8/84/Main_Street%2C_Rochester%2C_N.Y._det.4a18812a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      "download": "https://upload.wikimedia.org/wikipedia/commons/8/84/Main_Street%2C_Rochester%2C_N.Y._det.4a18812a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "soundTags": [
+        "hooves",
+        "market"
+      ],
+      "ambientTags": [
+        "tram",
+        "steps"
+      ]
     },
     {
       "id": "rochester-red-wing-stadium",
@@ -337,7 +392,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:Red_Wing_Stadium_1963.webp",
       "filename": "rochester-red-wing-stadium.webp",
       "download": "https://upload.wikimedia.org/wikipedia/commons/6/65/Red_Wing_Stadium_1963.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "soundTags": [
+        "kids"
+      ],
+      "ambientTags": [
+        "wind",
+        "market"
+      ]
     },
     {
       "id": "rochester-looking-east-on-main-street",
@@ -348,7 +410,14 @@
       "credit": "Apete2 at en.wikipedia via Wikimedia Commons · Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:Rochester_-_Main_Street_looking_east.jpg",
       "filename": "rochester-looking-east-on-main-street.jpg",
-      "download": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Rochester_-_Main_Street_looking_east.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      "download": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Rochester_-_Main_Street_looking_east.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "soundTags": [
+        "crossing",
+        "car"
+      ],
+      "ambientTags": [
+        "wind"
+      ]
     },
     {
       "id": "rochester-park-avenue-shops",
@@ -360,7 +429,16 @@
       "source": "https://commons.wikimedia.org/wiki/File:Park_Avenue_Shops_2.jpg",
       "filename": "rochester-park-avenue-shops.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/a/af/Park_Avenue_Shops_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "soundTags": [
+        "cafe",
+        "steps"
+      ],
+      "ambientTags": [
+        "market",
+        "birds",
+        "bike"
+      ]
     },
     {
       "id": "rochester-oxford-street-porches",
@@ -372,7 +450,16 @@
       "source": "https://commons.wikimedia.org/wiki/File:Oxford_Street_Homes_1.jpg",
       "filename": "rochester-oxford-street-porches.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Oxford_Street_Homes_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "soundTags": [
+        "birds",
+        "dog"
+      ],
+      "ambientTags": [
+        "bike",
+        "wind",
+        "cicadas"
+      ]
     },
     {
       "id": "rochester-saint-paul-quarter",
@@ -384,7 +471,15 @@
       "source": "https://commons.wikimedia.org/wiki/File:SaintPaulQuarter4.jpg",
       "filename": "rochester-saint-paul-quarter.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/2/2f/SaintPaulQuarter4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "soundTags": [
+        "crossing"
+      ],
+      "ambientTags": [
+        "bike",
+        "car",
+        "steps"
+      ]
     },
     {
       "id": "rochester-food-truck-rodeo",
@@ -396,7 +491,15 @@
       "source": "https://commons.wikimedia.org/wiki/File:RochesterPublicMarketFoodTruckRodeo2018JuanAndMarias.jpg",
       "filename": "rochester-food-truck-rodeo.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/0/04/RochesterPublicMarketFoodTruckRodeo2018JuanAndMarias.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "soundTags": [
+        "market",
+        "cafe"
+      ],
+      "ambientTags": [
+        "kids",
+        "steps"
+      ]
     },
     {
       "id": "rochester-atkinson-street-corn-hill",
@@ -408,7 +511,16 @@
       "source": "https://commons.wikimedia.org/wiki/File:Corn_Hill,_Rochester_-_20190914_-_09.jpg",
       "filename": "rochester-atkinson-street-corn-hill.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Corn_Hill%2C_Rochester_-_20190914_-_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "soundTags": [
+        "wind",
+        "birds"
+      ],
+      "ambientTags": [
+        "cicadas",
+        "dog",
+        "steps"
+      ]
     },
     {
       "id": "rochester-south-wedge-in-the-rain",
@@ -420,7 +532,15 @@
       "source": "https://commons.wikimedia.org/wiki/File:%22North_on_South_Avenue%22,_South_Wedge,_Rochester,_New_York_-_20200111.jpg",
       "filename": "rochester-south-wedge-in-the-rain.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/5/5c/%22North_on_South_Avenue%22%2C_South_Wedge%2C_Rochester%2C_New_York_-_20200111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "soundTags": [
+        "rain",
+        "car"
+      ],
+      "ambientTags": [
+        "thunder",
+        "crossing"
+      ]
     },
     {
       "id": "rochester-east-avenue",
@@ -432,7 +552,15 @@
       "source": "https://commons.wikimedia.org/wiki/File:East_Avenue_Marriott_2024_jeh.jpg",
       "filename": "rochester-east-avenue.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/d/de/East_Avenue_Marriott_2024_jeh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "soundTags": [
+        "crossing",
+        "car"
+      ],
+      "ambientTags": [
+        "bike",
+        "steps"
+      ]
     },
     {
       "id": "prishtina-along-the-old-walls",
@@ -443,7 +571,14 @@
       "credit": "K.u.k. Kriegspressequartier, Lichtbildstelle - Wien / Austrian National Library via Wikimedia Commons · Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:Stra%C3%9Fe_in_Pristina._(BildID_15587216).jpg",
       "filename": "prishtina-along-the-old-walls.jpg",
-      "download": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Stra%C3%9Fe_in_Pristina._%28BildID_15587216%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      "download": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Stra%C3%9Fe_in_Pristina._%28BildID_15587216%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "soundTags": [
+        "steps"
+      ],
+      "ambientTags": [
+        "rain",
+        "hooves"
+      ]
     },
     {
       "id": "prishtina-back-at-the-clock-tower",
@@ -455,7 +590,15 @@
       "source": "https://commons.wikimedia.org/wiki/File:Prishtina2.jpg",
       "filename": "prishtina-back-at-the-clock-tower.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/1/16/Prishtina2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "soundTags": [
+        "steps"
+      ],
+      "ambientTags": [
+        "birds",
+        "car",
+        "bells"
+      ]
     },
     {
       "id": "prishtina-flags-on-the-boulevard",
@@ -467,7 +610,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:Independence_Day_Celebrations_02.jpg",
       "filename": "prishtina-flags-on-the-boulevard.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Independence_Day_Celebrations_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "soundTags": [
+        "car",
+        "crossing"
+      ],
+      "ambientTags": [
+        "market"
+      ]
     },
     {
       "id": "prishtina-rush-hour-at-sunset",
@@ -479,7 +629,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:Prishtina_n%C3%AB_per%C3%ABndim_t%C3%AB_diellit.jpg",
       "filename": "prishtina-rush-hour-at-sunset.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Prishtina_n%C3%AB_per%C3%ABndim_t%C3%AB_diellit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "soundTags": [
+        "crossing",
+        "car"
+      ],
+      "ambientTags": [
+        "wind"
+      ]
     },
     {
       "id": "prishtina-under-the-plane-trees",
@@ -491,7 +648,16 @@
       "source": "https://commons.wikimedia.org/wiki/File:Prishtina_street.jpg",
       "filename": "prishtina-under-the-plane-trees.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/7/72/Prishtina_street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "soundTags": [
+        "steps",
+        "wind"
+      ],
+      "ambientTags": [
+        "market",
+        "birds",
+        "cafe"
+      ]
     },
     {
       "id": "prishtina-rruga-b",
@@ -503,7 +669,15 @@
       "source": "https://commons.wikimedia.org/wiki/File:PRISHTINE_KOSOVE_(14).jpg",
       "filename": "prishtina-rruga-b.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/6/6f/PRISHTINE_KOSOVE_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "soundTags": [
+        "car"
+      ],
+      "ambientTags": [
+        "crossing",
+        "wind",
+        "bike"
+      ]
     },
     {
       "id": "prishtina-at-the-crosswalk",
@@ -515,7 +689,15 @@
       "source": "https://commons.wikimedia.org/wiki/File:Crosswalk,_Pristina,_Kosovo_June_2023.jpg",
       "filename": "prishtina-at-the-crosswalk.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Crosswalk%2C_Pristina%2C_Kosovo_June_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "soundTags": [
+        "crossing",
+        "steps"
+      ],
+      "ambientTags": [
+        "bike",
+        "car"
+      ]
     },
     {
       "id": "mitrovica-beneath-the-shop-awnings",
@@ -526,7 +708,14 @@
       "credit": "K.u.k. Kriegspressequartier, Lichtbildstelle - Wien / Austrian National Library via Wikimedia Commons · Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:Strassenscenen_in_Mitrovica._Aufgenommen_im_J%C3%A4nner_1916._(BildID_15454531).jpg",
       "filename": "mitrovica-beneath-the-shop-awnings.jpg",
-      "download": "https://upload.wikimedia.org/wikipedia/commons/d/de/Strassenscenen_in_Mitrovica._Aufgenommen_im_J%C3%A4nner_1916._%28BildID_15454531%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      "download": "https://upload.wikimedia.org/wikipedia/commons/d/de/Strassenscenen_in_Mitrovica._Aufgenommen_im_J%C3%A4nner_1916._%28BildID_15454531%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "soundTags": [
+        "hooves",
+        "market"
+      ],
+      "ambientTags": [
+        "steps"
+      ]
     },
     {
       "id": "mitrovica-market-road",
@@ -537,7 +726,15 @@
       "credit": "K.u.k. Kriegspressequartier, Lichtbildstelle - Wien / Austrian National Library via Wikimedia Commons · Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:Strassenscenen_in_Mitrovica._Aufgenommen_im_J%C3%A4nner_1916._(BildID_15454552).jpg",
       "filename": "mitrovica-market-road.jpg",
-      "download": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Strassenscenen_in_Mitrovica._Aufgenommen_im_J%C3%A4nner_1916._%28BildID_15454552%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      "download": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Strassenscenen_in_Mitrovica._Aufgenommen_im_J%C3%A4nner_1916._%28BildID_15454552%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "soundTags": [
+        "market",
+        "steps"
+      ],
+      "ambientTags": [
+        "hooves",
+        "wind"
+      ]
     },
     {
       "id": "mitrovica-a-gathering-in-january",
@@ -548,7 +745,14 @@
       "credit": "K.u.k. Kriegspressequartier, Lichtbildstelle - Wien / Austrian National Library via Wikimedia Commons · Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:Strassenscenen_in_Mitrovica._Aufgenommen_im_J%C3%A4nner_1916._(BildID_15454524).jpg",
       "filename": "mitrovica-a-gathering-in-january.jpg",
-      "download": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Strassenscenen_in_Mitrovica._Aufgenommen_im_J%C3%A4nner_1916._%28BildID_15454524%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      "download": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Strassenscenen_in_Mitrovica._Aufgenommen_im_J%C3%A4nner_1916._%28BildID_15454524%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "soundTags": [
+        "market"
+      ],
+      "ambientTags": [
+        "steps",
+        "wind"
+      ]
     },
     {
       "id": "mitrovica-a-cart-by-the-curb",
@@ -560,7 +764,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:Kosovska_Mitrovica_001.jpg",
       "filename": "mitrovica-a-cart-by-the-curb.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/d/db/Kosovska_Mitrovica_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "soundTags": [
+        "hooves"
+      ],
+      "ambientTags": [
+        "market",
+        "steps"
+      ]
     },
     {
       "id": "mitrovica-fog-in-the-city-centre",
@@ -572,7 +783,15 @@
       "source": "https://commons.wikimedia.org/wiki/File:Qendra_e_qytetit_Mitrovic%C3%AB.JPG",
       "filename": "mitrovica-fog-in-the-city-centre.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/2/24/Qendra_e_qytetit_Mitrovic%C3%AB.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "soundTags": [
+        "rain",
+        "crossing"
+      ],
+      "ambientTags": [
+        "car",
+        "thunder"
+      ]
     },
     {
       "id": "mitrovica-by-the-bus-station",
@@ -584,7 +803,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:Mitrovic%C3%AB,_te_stacioni_i_autobus%C3%ABve.JPG",
       "filename": "mitrovica-by-the-bus-station.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Mitrovic%C3%AB%2C_te_stacioni_i_autobus%C3%ABve.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "soundTags": [
+        "crossing",
+        "car"
+      ],
+      "ambientTags": [
+        "steps"
+      ]
     },
     {
       "id": "mitrovica-fruit-market-at-dusk",
@@ -596,7 +822,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:Mitrovica,_tregu_i_pem%C3%ABve.jpg",
       "filename": "mitrovica-fruit-market-at-dusk.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/6/68/Mitrovica%2C_tregu_i_pem%C3%ABve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "soundTags": [
+        "market",
+        "steps"
+      ],
+      "ambientTags": [
+        "cafe"
+      ]
     },
     {
       "id": "mitrovica-winter-wood-market",
@@ -608,7 +841,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:Af%C3%ABr_dimrit.jpg",
       "filename": "mitrovica-winter-wood-market.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Af%C3%ABr_dimrit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "soundTags": [
+        "market"
+      ],
+      "ambientTags": [
+        "steps",
+        "wind"
+      ]
     },
     {
       "id": "mitrovica-a-sudden-downpour",
@@ -620,7 +860,15 @@
       "source": "https://commons.wikimedia.org/wiki/File:Dit%C3%AB_shiu.jpg",
       "filename": "mitrovica-a-sudden-downpour.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/6/63/Dit%C3%AB_shiu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "soundTags": [
+        "rain",
+        "thunder",
+        "car"
+      ],
+      "ambientTags": [
+        "crossing"
+      ]
     },
     {
       "id": "mitrovica-the-main-bridge",
@@ -632,7 +880,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:Main_bridge.JPG",
       "filename": "mitrovica-the-main-bridge.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Main_bridge.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "soundTags": [
+        "stream"
+      ],
+      "ambientTags": [
+        "wind",
+        "steps"
+      ]
     },
     {
       "id": "mitrovica-mbretresha-teute",
@@ -644,7 +899,16 @@
       "source": "https://commons.wikimedia.org/wiki/File:Mitrovica_pedestrian_street.JPG",
       "filename": "mitrovica-mbretresha-teute.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Mitrovica_pedestrian_street.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "soundTags": [
+        "steps"
+      ],
+      "ambientTags": [
+        "bike",
+        "cafe",
+        "kids",
+        "dog"
+      ]
     },
     {
       "id": "mitrovica-mother-teresa-square",
@@ -656,7 +920,18 @@
       "source": "https://commons.wikimedia.org/wiki/File:Sheshi_N%C3%ABn%C3%AB_Tereza,_Mitrovic%C3%AB.jpg",
       "filename": "mitrovica-mother-teresa-square.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Sheshi_N%C3%ABn%C3%AB_Tereza%2C_Mitrovic%C3%AB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "soundTags": [
+        "birds",
+        "wind"
+      ],
+      "ambientTags": [
+        "kids",
+        "steps",
+        "cicadas",
+        "dog",
+        "fountain"
+      ]
     },
     {
       "id": "gjakova-the-market-corner",
@@ -668,7 +943,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:Streets_in_%C4%90akovica_005.jpg",
       "filename": "gjakova-the-market-corner.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Streets_in_%C4%90akovica_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "soundTags": [
+        "market"
+      ],
+      "ambientTags": [
+        "steps",
+        "car"
+      ]
     },
     {
       "id": "gjakova-beneath-the-eaves",
@@ -680,7 +962,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:Streets_in_%C4%90akovica_003.jpg",
       "filename": "gjakova-beneath-the-eaves.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Streets_in_%C4%90akovica_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "soundTags": [
+        "steps"
+      ],
+      "ambientTags": [
+        "market",
+        "car"
+      ]
     },
     {
       "id": "gjakova-a-quiet-bazaar-lane",
@@ -692,7 +981,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:Streets_in_%C4%90akovica_001.jpg",
       "filename": "gjakova-a-quiet-bazaar-lane.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/1/10/Streets_in_%C4%90akovica_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "soundTags": [
+        "steps"
+      ],
+      "ambientTags": [
+        "birds",
+        "wind"
+      ]
     },
     {
       "id": "gjakova-carshia-e-madhe",
@@ -704,7 +1000,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:Big_Bazaar_-_Gjakov%C3%AB_(_%C3%87arshia_e_Madhe_).JPG",
       "filename": "gjakova-carshia-e-madhe.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/7/77/Big_Bazaar_-_Gjakov%C3%AB_%28_%C3%87arshia_e_Madhe_%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "soundTags": [
+        "steps"
+      ],
+      "ambientTags": [
+        "market",
+        "bike"
+      ]
     },
     {
       "id": "gjakova-the-craft-shops",
@@ -716,7 +1019,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:Case_box_workers_street_-_Gjakov%C3%AB.JPG",
       "filename": "gjakova-the-craft-shops.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/0/02/Case_box_workers_street_-_Gjakov%C3%AB.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "soundTags": [
+        "market",
+        "steps"
+      ],
+      "ambientTags": [
+        "wind"
+      ]
     },
     {
       "id": "gjakova-the-corner-by-the-cart",
@@ -728,7 +1038,15 @@
       "source": "https://commons.wikimedia.org/wiki/File:Pamje_e_%C3%A7arshis%C3%AB.jpg",
       "filename": "gjakova-the-corner-by-the-cart.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Pamje_e_%C3%A7arshis%C3%AB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "soundTags": [
+        "hooves",
+        "market"
+      ],
+      "ambientTags": [
+        "steps",
+        "car"
+      ]
     },
     {
       "id": "gjakova-mother-teresa-street",
@@ -740,7 +1058,16 @@
       "source": "https://commons.wikimedia.org/wiki/File:Gjakova_street_view_Mother_Teresa.jpg",
       "filename": "gjakova-mother-teresa-street.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Gjakova_street_view_Mother_Teresa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "soundTags": [
+        "crossing",
+        "car"
+      ],
+      "ambientTags": [
+        "bike",
+        "wind",
+        "birds"
+      ]
     },
     {
       "id": "gjakova-a-cafe-in-the-old-town",
@@ -752,7 +1079,15 @@
       "source": "https://commons.wikimedia.org/wiki/File:Nj%C3%AB_lokal_n%C3%AB_Qarshin%C3%AB_e_vjet%C3%ABr_t%C3%AB_Gjakov%C3%ABs.jpg",
       "filename": "gjakova-a-cafe-in-the-old-town.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/d/db/Nj%C3%AB_lokal_n%C3%AB_Qarshin%C3%AB_e_vjet%C3%ABr_t%C3%AB_Gjakov%C3%ABs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "soundTags": [
+        "cafe"
+      ],
+      "ambientTags": [
+        "market",
+        "steps",
+        "birds"
+      ]
     },
     {
       "id": "gjakova-summer-in-the-old-bazaar",
@@ -764,7 +1099,16 @@
       "source": "https://commons.wikimedia.org/wiki/File:Street_in_the_Old_Bazaar_of_Gjakova,_2025.jpg",
       "filename": "gjakova-summer-in-the-old-bazaar.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Street_in_the_Old_Bazaar_of_Gjakova%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "soundTags": [
+        "cafe",
+        "steps"
+      ],
+      "ambientTags": [
+        "kids",
+        "market",
+        "cicadas"
+      ]
     },
     {
       "id": "gjakova-the-pottery-stalls",
@@ -776,7 +1120,15 @@
       "source": "https://commons.wikimedia.org/wiki/File:Shops_in_the_Old_Bazaar_of_Gjakova,_2025.jpg",
       "filename": "gjakova-the-pottery-stalls.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/8/88/Shops_in_the_Old_Bazaar_of_Gjakova%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "soundTags": [
+        "market"
+      ],
+      "ambientTags": [
+        "birds",
+        "wind",
+        "steps"
+      ]
     },
     {
       "id": "new-york-city-mulberry-street",
@@ -787,7 +1139,15 @@
       "credit": "Detroit Publishing Co. via Wikimedia Commons · Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:Mulberry_Street_NYC_c1900_LOC_3g04637u_edit.jpg",
       "filename": "new-york-city-mulberry-street.jpg",
-      "download": "https://upload.wikimedia.org/wikipedia/commons/6/67/Mulberry_Street_NYC_c1900_LOC_3g04637u_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      "download": "https://upload.wikimedia.org/wikipedia/commons/6/67/Mulberry_Street_NYC_c1900_LOC_3g04637u_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "soundTags": [
+        "market",
+        "hooves"
+      ],
+      "ambientTags": [
+        "kids",
+        "steps"
+      ]
     },
     {
       "id": "new-york-city-mulberry-and-prince",
@@ -798,7 +1158,14 @@
       "credit": "Berenice Abbott via Wikimedia Commons · Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:Mulberry_and_Prince_Streets,_Manhattan_(NYPL_b13668355-482588).jpg",
       "filename": "new-york-city-mulberry-and-prince.jpg",
-      "download": "https://upload.wikimedia.org/wikipedia/commons/d/df/Mulberry_and_Prince_Streets%2C_Manhattan_%28NYPL_b13668355-482588%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      "download": "https://upload.wikimedia.org/wikipedia/commons/d/df/Mulberry_and_Prince_Streets%2C_Manhattan_%28NYPL_b13668355-482588%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "soundTags": [
+        "steps"
+      ],
+      "ambientTags": [
+        "car",
+        "crossing"
+      ]
     },
     {
       "id": "new-york-city-times-square-by-bus",
@@ -809,7 +1176,14 @@
       "credit": "John Vachon via Wikimedia Commons · Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:Camel_cigarette_advertisement_at_Times_Square.jpg",
       "filename": "new-york-city-times-square-by-bus.jpg",
-      "download": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Camel_cigarette_advertisement_at_Times_Square.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      "download": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Camel_cigarette_advertisement_at_Times_Square.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "soundTags": [
+        "crossing"
+      ],
+      "ambientTags": [
+        "steps",
+        "car"
+      ]
     },
     {
       "id": "new-york-city-crossing-times-square",
@@ -821,7 +1195,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:Times_Square_New_York_City_-_1977.jpg",
       "filename": "new-york-city-crossing-times-square.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Times_Square_New_York_City_-_1977.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "soundTags": [
+        "crossing",
+        "car"
+      ],
+      "ambientTags": [
+        "steps"
+      ]
     },
     {
       "id": "new-york-city-broadway-lights-by-day",
@@ -833,7 +1214,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:New_York-Manhattan-50-Times_Square-1982-gje.jpg",
       "filename": "new-york-city-broadway-lights-by-day.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/a/ab/New_York-Manhattan-50-Times_Square-1982-gje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "soundTags": [
+        "car",
+        "steps"
+      ],
+      "ambientTags": [
+        "crossing"
+      ]
     },
     {
       "id": "new-york-city-feast-of-san-gennaro",
@@ -844,7 +1232,14 @@
       "credit": "Nightscream via Wikimedia Commons · Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:06SanGennaroFestival.jpg",
       "filename": "new-york-city-feast-of-san-gennaro.jpg",
-      "download": "https://upload.wikimedia.org/wikipedia/commons/5/57/06SanGennaroFestival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      "download": "https://upload.wikimedia.org/wikipedia/commons/5/57/06SanGennaroFestival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "soundTags": [
+        "market"
+      ],
+      "ambientTags": [
+        "kids",
+        "cafe"
+      ]
     },
     {
       "id": "new-york-city-little-italy",
@@ -856,7 +1251,15 @@
       "source": "https://commons.wikimedia.org/wiki/File:Little_Italy,_Mulberry_Street,_Manhattan,_New_York_(7237373364).jpg",
       "filename": "new-york-city-little-italy.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Little_Italy%2C_Mulberry_Street%2C_Manhattan%2C_New_York_%287237373364%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "soundTags": [
+        "cafe",
+        "market"
+      ],
+      "ambientTags": [
+        "steps",
+        "crossing"
+      ]
     },
     {
       "id": "toronto-palmerston-avenue",
@@ -867,7 +1270,16 @@
       "credit": "City of Toronto Archives via Wikimedia Commons · Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:Palmerston_Avenue,_looking_south_from_Harbourd_Street_-_fonds_1244,_item_7209.jpg",
       "filename": "toronto-palmerston-avenue.jpg",
-      "download": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Palmerston_Avenue%2C_looking_south_from_Harbourd_Street_-_fonds_1244%2C_item_7209.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      "download": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Palmerston_Avenue%2C_looking_south_from_Harbourd_Street_-_fonds_1244%2C_item_7209.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "soundTags": [
+        "birds",
+        "wind"
+      ],
+      "ambientTags": [
+        "bike",
+        "dog",
+        "steps"
+      ]
     },
     {
       "id": "toronto-a-queen-street-corner",
@@ -878,7 +1290,15 @@
       "credit": "City of Toronto Archives, William James family fonds, item 1548 via Wikimedia Commons · Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:Southeast_corner_of_Queen_Street_East_and_Yonge_Street,_Toronto_in_1922.jpg",
       "filename": "toronto-a-queen-street-corner.jpg",
-      "download": "https://upload.wikimedia.org/wikipedia/commons/7/76/Southeast_corner_of_Queen_Street_East_and_Yonge_Street%2C_Toronto_in_1922.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      "download": "https://upload.wikimedia.org/wikipedia/commons/7/76/Southeast_corner_of_Queen_Street_East_and_Yonge_Street%2C_Toronto_in_1922.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "soundTags": [
+        "bike"
+      ],
+      "ambientTags": [
+        "steps",
+        "market",
+        "tram"
+      ]
     },
     {
       "id": "toronto-kennedy-road",
@@ -890,7 +1310,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:Kennedy_Rd.,_south_west_corner_St._Clair_Ave._E.,_Toronto,_Ont.jpg",
       "filename": "toronto-kennedy-road.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Kennedy_Rd.%2C_south_west_corner_St._Clair_Ave._E.%2C_Toronto%2C_Ont.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "soundTags": [
+        "wind"
+      ],
+      "ambientTags": [
+        "birds",
+        "dog"
+      ]
     },
     {
       "id": "toronto-university-avenue",
@@ -902,7 +1329,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:6409_27_University_Avenue_Toronto_1964_(51189011402).jpg",
       "filename": "toronto-university-avenue.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/0/0a/6409_27_University_Avenue_Toronto_1964_%2851189011402%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "soundTags": [
+        "crossing",
+        "car"
+      ],
+      "ambientTags": [
+        "wind"
+      ]
     },
     {
       "id": "toronto-front-and-draper",
@@ -913,7 +1347,14 @@
       "credit": "Toronto Planning and Development Department, City of Toronto Archives, Fonds 200, Series 1465, File 429, Item 38 via Wikimedia Commons · Attribution",
       "source": "https://commons.wikimedia.org/wiki/File:Front_Street_at_Draper_Street,_c.1986-87_(S1465_fl0429_it0038).jpg",
       "filename": "toronto-front-and-draper.jpg",
-      "download": "https://upload.wikimedia.org/wikipedia/commons/5/51/Front_Street_at_Draper_Street%2C_c.1986-87_%28S1465_fl0429_it0038%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      "download": "https://upload.wikimedia.org/wikipedia/commons/5/51/Front_Street_at_Draper_Street%2C_c.1986-87_%28S1465_fl0429_it0038%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "soundTags": [
+        "car"
+      ],
+      "ambientTags": [
+        "crossing",
+        "wind"
+      ]
     },
     {
       "id": "toronto-kensington-market-alley",
@@ -925,7 +1366,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:Alleys_of_Kensington_Market_(4905791851).jpg",
       "filename": "toronto-kensington-market-alley.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/6/63/Alleys_of_Kensington_Market_%284905791851%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "soundTags": [
+        "steps"
+      ],
+      "ambientTags": [
+        "market",
+        "bike"
+      ]
     },
     {
       "id": "toronto-richmond-and-yonge",
@@ -937,7 +1385,16 @@
       "source": "https://commons.wikimedia.org/wiki/File:Richmond_Street_and_Yonge,_Toronto,_Ontario_(30002865375).jpg",
       "filename": "toronto-richmond-and-yonge.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Richmond_Street_and_Yonge%2C_Toronto%2C_Ontario_%2830002865375%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "soundTags": [
+        "crossing",
+        "bells"
+      ],
+      "ambientTags": [
+        "car",
+        "steps",
+        "tram"
+      ]
     },
     {
       "id": "toronto-market-day-on-wheels",
@@ -949,7 +1406,15 @@
       "source": "https://commons.wikimedia.org/wiki/File:Bikes_at_Kensington_Market.jpg",
       "filename": "toronto-market-day-on-wheels.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/5/54/Bikes_at_Kensington_Market.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "soundTags": [
+        "market"
+      ],
+      "ambientTags": [
+        "cafe",
+        "steps",
+        "bike"
+      ]
     },
     {
       "id": "philadelphia-franklin-on-the-steps",
@@ -960,7 +1425,14 @@
       "credit": "Detroit Publishing Company unidentified photographer via Wikimedia Commons · Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:Franklin_statue,_Philadelphia,_PA_Detroit_Pub._Co._c.1906_(cropped).jpg",
       "filename": "philadelphia-franklin-on-the-steps.jpg",
-      "download": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Franklin_statue%2C_Philadelphia%2C_PA_Detroit_Pub._Co._c.1906_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      "download": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Franklin_statue%2C_Philadelphia%2C_PA_Detroit_Pub._Co._c.1906_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "soundTags": [
+        "steps"
+      ],
+      "ambientTags": [
+        "birds",
+        "fountain"
+      ]
     },
     {
       "id": "philadelphia-dock-street-market",
@@ -971,7 +1443,14 @@
       "credit": "Unknown photographer via Wikimedia Commons · Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:1910DOCKSTPHILADELPHIA.jpg",
       "filename": "philadelphia-dock-street-market.jpg",
-      "download": "https://upload.wikimedia.org/wikipedia/commons/a/ad/1910DOCKSTPHILADELPHIA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      "download": "https://upload.wikimedia.org/wikipedia/commons/a/ad/1910DOCKSTPHILADELPHIA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "soundTags": [
+        "market",
+        "hooves"
+      ],
+      "ambientTags": [
+        "steps"
+      ]
     },
     {
       "id": "philadelphia-broad-and-cherry",
@@ -982,7 +1461,15 @@
       "credit": "Samuel Castner via Wikimedia Commons · Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:BroadStreetCherry.png",
       "filename": "philadelphia-broad-and-cherry.png",
-      "download": "https://upload.wikimedia.org/wikipedia/commons/f/f8/BroadStreetCherry.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      "download": "https://upload.wikimedia.org/wikipedia/commons/f/f8/BroadStreetCherry.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "soundTags": [
+        "hooves",
+        "steps"
+      ],
+      "ambientTags": [
+        "tram",
+        "crossing"
+      ]
     },
     {
       "id": "philadelphia-hirst-street",
@@ -993,7 +1480,16 @@
       "credit": "Unknown photographer via Wikimedia Commons · Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:Hirst_Street,_Philadelphia.jpg",
       "filename": "philadelphia-hirst-street.jpg",
-      "download": "https://upload.wikimedia.org/wikipedia/commons/7/72/Hirst_Street%2C_Philadelphia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      "download": "https://upload.wikimedia.org/wikipedia/commons/7/72/Hirst_Street%2C_Philadelphia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "soundTags": [
+        "wind"
+      ],
+      "ambientTags": [
+        "birds",
+        "dog",
+        "kids",
+        "steps"
+      ]
     },
     {
       "id": "philadelphia-back-at-dock-street",
@@ -1005,7 +1501,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:214DOCKST_1950S_LEVIN.jpg",
       "filename": "philadelphia-back-at-dock-street.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/a/af/214DOCKST_1950S_LEVIN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "soundTags": [
+        "market",
+        "car"
+      ],
+      "ambientTags": [
+        "crossing"
+      ]
     },
     {
       "id": "philadelphia-fifth-and-market",
@@ -1017,7 +1520,15 @@
       "source": "https://commons.wikimedia.org/wiki/File:SEPTA_2275_5th_and_Market_May_1976xRP_-_Flickr_-_drewj1946.jpg",
       "filename": "philadelphia-fifth-and-market.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/8/85/SEPTA_2275_5th_and_Market_May_1976xRP_-_Flickr_-_drewj1946.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "soundTags": [
+        "tram",
+        "crossing"
+      ],
+      "ambientTags": [
+        "steps",
+        "car"
+      ]
     },
     {
       "id": "philadelphia-south-front-street",
@@ -1028,7 +1539,14 @@
       "credit": "Davidt8 via Wikimedia Commons · Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:Phila_FrontStreet030.jpg",
       "filename": "philadelphia-south-front-street.jpg",
-      "download": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Phila_FrontStreet030.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      "download": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Phila_FrontStreet030.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "soundTags": [
+        "steps"
+      ],
+      "ambientTags": [
+        "car",
+        "crossing"
+      ]
     },
     {
       "id": "philadelphia-the-lit-brothers-corner",
@@ -1040,7 +1558,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:Lit_Brothers_Store_east_end_7th_Street.jpg",
       "filename": "philadelphia-the-lit-brothers-corner.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Lit_Brothers_Store_east_end_7th_Street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "soundTags": [
+        "crossing"
+      ],
+      "ambientTags": [
+        "car",
+        "steps"
+      ]
     },
     {
       "id": "philadelphia-south-and-13th",
@@ -1052,7 +1577,15 @@
       "source": "https://commons.wikimedia.org/wiki/File:Corner_of_South_and_13th_Streets,_Philadelphia.JPG",
       "filename": "philadelphia-south-and-13th.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/6/69/Corner_of_South_and_13th_Streets%2C_Philadelphia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "soundTags": [
+        "cafe"
+      ],
+      "ambientTags": [
+        "bike",
+        "car",
+        "steps"
+      ]
     },
     {
       "id": "buffalo-north-on-main-street",
@@ -1063,7 +1596,15 @@
       "credit": "Detroit Publishing Co. via Wikimedia Commons · Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:Main_Street_-_Buffalo,_New_York.jpg",
       "filename": "buffalo-north-on-main-street.jpg",
-      "download": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Main_Street_-_Buffalo%2C_New_York.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      "download": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Main_Street_-_Buffalo%2C_New_York.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "soundTags": [
+        "tram",
+        "hooves"
+      ],
+      "ambientTags": [
+        "steps",
+        "crossing"
+      ]
     },
     {
       "id": "buffalo-broadway-market",
@@ -1074,7 +1615,14 @@
       "credit": "Unknown photographer via Wikimedia Commons · Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:Broadway_Market_-_1889_building.jpg",
       "filename": "buffalo-broadway-market.jpg",
-      "download": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Broadway_Market_-_1889_building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      "download": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Broadway_Market_-_1889_building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "soundTags": [
+        "market",
+        "hooves"
+      ],
+      "ambientTags": [
+        "steps"
+      ]
     },
     {
       "id": "buffalo-the-500-block",
@@ -1086,7 +1634,15 @@
       "source": "https://commons.wikimedia.org/wiki/File:500_Block_of_Main_Street_Historic_District,_Buffalo,_New_York_-_20190825.jpg",
       "filename": "buffalo-the-500-block.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/7/72/500_Block_of_Main_Street_Historic_District%2C_Buffalo%2C_New_York_-_20190825.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "soundTags": [
+        "tram",
+        "steps"
+      ],
+      "ambientTags": [
+        "train",
+        "cafe"
+      ]
     },
     {
       "id": "buffalo-after-the-rain",
@@ -1098,7 +1654,15 @@
       "source": "https://commons.wikimedia.org/wiki/File:Quietude_on_Main_Street,_Buffalo,_New_York_-_Thanksgiving_2019.jpg",
       "filename": "buffalo-after-the-rain.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/0/01/Quietude_on_Main_Street%2C_Buffalo%2C_New_York_-_Thanksgiving_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "soundTags": [
+        "rain"
+      ],
+      "ambientTags": [
+        "wind",
+        "thunder",
+        "car"
+      ]
     },
     {
       "id": "buffalo-main-street-at-sunset",
@@ -1110,7 +1674,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:Main_Street_at_sunset,_Buffalo,_New_York_-_20201112.jpg",
       "filename": "buffalo-main-street-at-sunset.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Main_Street_at_sunset%2C_Buffalo%2C_New_York_-_20201112.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "soundTags": [
+        "bells"
+      ],
+      "ambientTags": [
+        "car",
+        "crossing"
+      ]
     },
     {
       "id": "buffalo-snow-at-north-street",
@@ -1122,7 +1693,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:Snowy_Main_Street,_Buffalo,_New_York_-_20210206.jpg",
       "filename": "buffalo-snow-at-north-street.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Snowy_Main_Street%2C_Buffalo%2C_New_York_-_20210206.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "soundTags": [
+        "car",
+        "wind"
+      ],
+      "ambientTags": [
+        "crossing"
+      ]
     },
     {
       "id": "buffalo-lafayette-square-station",
@@ -1134,7 +1712,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:November_2022_Winter_Storm_-_Main_Street,_Downtown_Buffalo,_New_York_-_20221118_-_01.jpg",
       "filename": "buffalo-lafayette-square-station.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/9/95/November_2022_Winter_Storm_-_Main_Street%2C_Downtown_Buffalo%2C_New_York_-_20221118_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "soundTags": [
+        "train",
+        "tram"
+      ],
+      "ambientTags": [
+        "wind"
+      ]
     },
     {
       "id": "buffalo-a-train-at-the-curb",
@@ -1146,7 +1731,15 @@
       "source": "https://commons.wikimedia.org/wiki/File:Buffalo_light_rail_train_111_Buffalo_NY_2025-09-09_09-38-18_1.jpg",
       "filename": "buffalo-a-train-at-the-curb.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Buffalo_light_rail_train_111_Buffalo_NY_2025-09-09_09-38-18_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "soundTags": [
+        "tram",
+        "train"
+      ],
+      "ambientTags": [
+        "steps",
+        "birds"
+      ]
     },
     {
       "id": "chicago-holiday-lights-on-state",
@@ -1158,7 +1751,16 @@
       "source": "https://commons.wikimedia.org/wiki/File:1949-CM02002_(3552977398).jpg",
       "filename": "chicago-holiday-lights-on-state.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/b/bf/1949-CM02002_%283552977398%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "soundTags": [
+        "tram",
+        "crossing"
+      ],
+      "ambientTags": [
+        "train",
+        "steps",
+        "car"
+      ]
     },
     {
       "id": "chicago-state-lake-theatre",
@@ -1169,7 +1771,14 @@
       "credit": "Unknown photographer via Wikimedia Commons · Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:Lady_and_the_Tramp_State_Lake_Theater.jpg",
       "filename": "chicago-state-lake-theatre.jpg",
-      "download": "https://upload.wikimedia.org/wikipedia/commons/1/14/Lady_and_the_Tramp_State_Lake_Theater.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      "download": "https://upload.wikimedia.org/wikipedia/commons/1/14/Lady_and_the_Tramp_State_Lake_Theater.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "soundTags": [
+        "steps",
+        "train"
+      ],
+      "ambientTags": [
+        "crossing"
+      ]
     },
     {
       "id": "chicago-state-and-division",
@@ -1181,7 +1790,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:19690200_04_State_St._@_Division_St._(6965685325).jpg",
       "filename": "chicago-state-and-division.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/6/66/19690200_04_State_St._%40_Division_St._%286965685325%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "soundTags": [
+        "car"
+      ],
+      "ambientTags": [
+        "crossing",
+        "steps"
+      ]
     },
     {
       "id": "chicago-a-skater-at-elm-street",
@@ -1193,7 +1809,15 @@
       "source": "https://commons.wikimedia.org/wiki/File:19970706_07a_State_St._@_Elm_St._(5869679360).jpg",
       "filename": "chicago-a-skater-at-elm-street.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/d/d0/19970706_07a_State_St._%40_Elm_St._%285869679360%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "soundTags": [
+        "crossing"
+      ],
+      "ambientTags": [
+        "bike",
+        "kids",
+        "car"
+      ]
     },
     {
       "id": "chicago-snow-near-madison",
@@ -1205,7 +1829,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:20051208_35_State_St._near_Madison_St._(13050025503).jpg",
       "filename": "chicago-snow-near-madison.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/c/c3/20051208_35_State_St._near_Madison_St._%2813050025503%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "soundTags": [
+        "steps",
+        "wind"
+      ],
+      "ambientTags": [
+        "crossing"
+      ]
     },
     {
       "id": "chicago-kinzie-and-state",
@@ -1217,7 +1848,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:20110219_232_Kinzie_%26_State_Sts._(5626845129).jpg",
       "filename": "chicago-kinzie-and-state.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/4/4d/20110219_232_Kinzie_%26_State_Sts._%285626845129%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "soundTags": [
+        "steps",
+        "crossing"
+      ],
+      "ambientTags": [
+        "wind"
+      ]
     },
     {
       "id": "chicago-state-and-wacker",
@@ -1229,7 +1867,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:20171128_03_State_St._@_Wacker_Drive_(49606696243).jpg",
       "filename": "chicago-state-and-wacker.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/9/9b/20171128_03_State_St._%40_Wacker_Drive_%2849606696243%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "soundTags": [
+        "car",
+        "crossing"
+      ],
+      "ambientTags": [
+        "steps"
+      ]
     },
     {
       "id": "chicago-the-bloomingdale-trail",
@@ -1241,7 +1886,15 @@
       "source": "https://commons.wikimedia.org/wiki/File:Bloomingdale_Trail_at_its_eastern_terminus_at_Marshfield_Ave_-_Chicago,_IL_-_April_2023.jpg",
       "filename": "chicago-the-bloomingdale-trail.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/2/24/Bloomingdale_Trail_at_its_eastern_terminus_at_Marshfield_Ave_-_Chicago%2C_IL_-_April_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "soundTags": [
+        "bike"
+      ],
+      "ambientTags": [
+        "birds",
+        "steps",
+        "dog"
+      ]
     },
     {
       "id": "new-york-city-harlem-125th-street",
@@ -1253,7 +1906,15 @@
       "source": "https://commons.wikimedia.org/wiki/File:125th_Street_-_Harlem_(2114353135).jpg",
       "filename": "new-york-city-harlem-125th-street.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/4/4f/125th_Street_-_Harlem_%282114353135%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "soundTags": [
+        "car",
+        "crossing"
+      ],
+      "ambientTags": [
+        "market",
+        "steps"
+      ]
     },
     {
       "id": "new-york-city-beneath-broadway",
@@ -1265,7 +1926,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:Broadway_and_W_125th_St_intersection,_Manhattan.jpg",
       "filename": "new-york-city-beneath-broadway.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/8/83/Broadway_and_W_125th_St_intersection%2C_Manhattan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "soundTags": [
+        "train",
+        "crossing"
+      ],
+      "ambientTags": [
+        "car"
+      ]
     },
     {
       "id": "new-york-city-joralemon-street",
@@ -1277,7 +1945,16 @@
       "source": "https://commons.wikimedia.org/wiki/File:55_-_75_Joralemon_Street.jpg",
       "filename": "new-york-city-joralemon-street.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/f/ff/55_-_75_Joralemon_Street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "soundTags": [
+        "steps",
+        "birds"
+      ],
+      "ambientTags": [
+        "dog",
+        "wind",
+        "bike"
+      ]
     },
     {
       "id": "gjakova-at-hadum-mosque",
@@ -1289,7 +1966,16 @@
       "source": "https://commons.wikimedia.org/wiki/File:Hadum_Mosque_in_Gjakove.jpg",
       "filename": "gjakova-at-hadum-mosque.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Hadum_Mosque_in_Gjakove.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "soundTags": [
+        "birds"
+      ],
+      "ambientTags": [
+        "wind",
+        "steps",
+        "cicadas",
+        "fountain"
+      ]
     },
     {
       "id": "rochester-a-day-at-ontario-beach",
@@ -1300,7 +1986,15 @@
       "credit": "Unknown photographer via Wikimedia Commons · Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:Virginia_Reel,_Charlotte,_NY.jpg",
       "filename": "rochester-a-day-at-ontario-beach.jpg",
-      "download": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Virginia_Reel%2C_Charlotte%2C_NY.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      "download": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Virginia_Reel%2C_Charlotte%2C_NY.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "soundTags": [
+        "kids"
+      ],
+      "ambientTags": [
+        "waves",
+        "market",
+        "wind"
+      ]
     },
     {
       "id": "rochester-the-pier-at-charlotte",
@@ -1312,7 +2006,15 @@
       "source": "https://commons.wikimedia.org/wiki/File:Lake_Ontario_from_Rochester,_New_York.jpg",
       "filename": "rochester-the-pier-at-charlotte.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Lake_Ontario_from_Rochester%2C_New_York.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "soundTags": [
+        "waves",
+        "wind"
+      ],
+      "ambientTags": [
+        "birds",
+        "stream"
+      ]
     },
     {
       "id": "rochester-before-the-swimmers-arrive",
@@ -1324,7 +2026,15 @@
       "source": "https://commons.wikimedia.org/wiki/File:OntarioBeachParkLifeguardChairs.jpg",
       "filename": "rochester-before-the-swimmers-arrive.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/0/0a/OntarioBeachParkLifeguardChairs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "soundTags": [
+        "waves"
+      ],
+      "ambientTags": [
+        "wind",
+        "stream",
+        "birds"
+      ]
     },
     {
       "id": "rochester-at-the-waters-edge",
@@ -1336,7 +2046,16 @@
       "source": "https://commons.wikimedia.org/wiki/File:Ontario_Beach_Park,_Rochester,_New_York_-_20201018_-_03.jpg",
       "filename": "rochester-at-the-waters-edge.jpg",
       "download": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Ontario_Beach_Park%2C_Rochester%2C_New_York_-_20201018_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "soundTags": [
+        "waves",
+        "wind"
+      ],
+      "ambientTags": [
+        "stream",
+        "rain",
+        "thunder"
+      ]
     }
   ]
 }

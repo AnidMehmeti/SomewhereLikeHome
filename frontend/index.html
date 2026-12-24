@@ -39,11 +39,14 @@
     <section id="places" class="experience-screen city-screen" aria-label="Choose a city and era" hidden>
       <div class="experience-stage city-stage">
         <h1 class="sr-only" id="places-title" tabindex="-1">Choose a city and era</h1>
-        <button id="places-back" class="flow-back" type="button">Back</button>
+        <button id="places-back" class="flow-back" type="button">Change sounds</button>
         <button id="places-play" class="flow-back flow-audio" type="button">Pause postcard</button>
         <div class="city-choice"><button id="previous-city" type="button" class="circle-button city-arrow" aria-label="Previous city"><span class="chevron left"></span></button><div id="chosen-city" class="script-title city-name" aria-live="polite">Rochester</div><button id="next-city" type="button" class="circle-button city-arrow" aria-label="Next city"><span class="chevron right"></span></button></div>
         <div class="era-choice"><button id="previous-era" type="button" class="circle-button era-arrow" aria-label="Previous era"><span class="chevron left"></span></button><div id="chosen-era" class="era-name" aria-live="polite">All eras</div><button id="next-era" type="button" class="circle-button era-arrow" aria-label="Next era"><span class="chevron right"></span></button></div>
-        <p id="era-availability" class="era-availability" aria-live="polite"></p>
+        <div class="tour-choice">
+          <span id="era-availability" aria-live="polite"></span>
+          <button id="preview-tour" type="button" aria-haspopup="dialog">Preview</button>
+        </div>
         <button id="continue-gallery" class="pill-button teal city-continue" type="button">Continue</button>
       </div>
     </section>
@@ -79,6 +82,11 @@
           <button id="close-details" class="outline-button" type="button">Close</button>
         </div>
         <p id="scene-description"></p>
+        <p id="scene-match"></p>
+        <div class="view-tools">
+          <button id="back-sounds" class="outline-button" type="button">Change sounds</button>
+          <button id="toggle-tour" class="outline-button" type="button">All scenes</button>
+        </div>
         <p id="view-mode" role="status"></p>
         <p id="scene-credit"></p>
         <div class="view-tools">
@@ -96,7 +104,6 @@
         <h3>Sound postcard</h3>
         <div id="gallery-sounds" class="gallery-sounds"></div>
         <div class="view-tools">
-          <button id="back-sounds" class="text-button" type="button">Change sounds</button>
           <button id="gallery-audio-settings" class="text-button" type="button">Audio settings</button>
           <button id="credits-button" class="text-button" type="button">Sources &amp; method</button>
         </div>
@@ -121,6 +128,18 @@
   <dialog id="audio-dialog" class="dark-dialog"><div class="dialog-title"><h2>Audio settings</h2><button id="close-audio" class="outline-button" type="button">Close</button></div><div class="audio-options"><label for="volume">Volume</label><input id="volume" type="range" min="0" max="100" value="55"><button id="mute" class="outline-button" aria-pressed="false">Mute</button><button id="sound-credits" class="text-button">Sources & method</button></div></dialog>
   <dialog id="extra-sounds-dialog" class="dark-dialog"><div class="dialog-title"><h2>More sounds</h2><button id="close-extra-sounds" class="outline-button" type="button">Close</button></div><div id="extra-sound-grid" class="extra-sound-grid"></div><button id="extra-select" class="pill-button amber" type="button" disabled>Select</button></dialog>
   <dialog id="credits-dialog"><div class="dialog-title"><h2>Sources & method</h2><button id="close-credits" class="outline-button" aria-label="Close sources">Close</button></div><div id="credits-content"></div></dialog>
+  <dialog id="tour-preview" class="dark-dialog" aria-labelledby="preview-title">
+    <div class="dialog-title">
+      <h2 id="preview-title"></h2>
+      <button class="outline-button" id="close-preview" type="button">Close</button>
+    </div>
+    <div id="preview-columns"></div>
+    <div class="preview-actions">
+      <button id="compare-sounds" class="outline-button" type="button">Try other sounds</button>
+      <button id="preview-all" class="outline-button" type="button">All scenes</button>
+      <button id="preview-start" class="gallery-button" type="button">Start tour</button>
+    </div>
+  </dialog>
   <noscript>This demonstration requires JavaScript for audio playback and interactive photography.</noscript>
   <script src="assets/catalog.js"></script>
   <script src="js/audio/arrangement.js"></script>

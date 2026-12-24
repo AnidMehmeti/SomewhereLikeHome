@@ -15,6 +15,11 @@
   const cities = [...library.keys()];
   const eras = () => [...library.get(cities[cityIndex]).keys()];
   const selectedTour = () => library.get(cities[cityIndex]).get(eras()[eraIndex]);
+  const soundNames = new Map(catalog.sounds.map(sound => [sound.id, sound.name]));
+  const comparisons = new Map();
+  let compareOnReturn = false;
+  let matches = [];
+  let fullTour = false;
   let tour = [];
   let tourIndex = 0;
   const playbackControls = ['#play-mix', '#gallery-stage-play', '#sound-play', '#places-play'];
@@ -227,6 +232,11 @@
       mixer.play().then(refreshPlayback).catch(console.warn);
     }
     if (value === 'gallery') gallery.enter();
+    if (value === 'places') renderPlace();
+    if (value === 'home') {
+      comparisons.clear();
+      compareOnReturn = false;
+    }
     renderSelection();
     window.scrollTo(0, 0);
     if (value !== 'gallery') $(headings[value]).focus({preventScroll: true});
@@ -245,10 +255,61 @@
     $('#chosen-city').classList.toggle('compact', name.length > 9);
     $('#chosen-era').textContent = eras()[eraIndex];
     const photos = selectedTour();
-    const count = photos.length;
-    const label = count === 1 ? photos[0].title : count + ' scenes';
-    const range = eraIndex === 0 ? ' · ' + (eras().length - 1) + ' decades' : '';
-    $('#era-availability').textContent = label + range;
+    matches = window.matchScenes(photos, selected);
+    const count = photos.length + (photos.length === 1 ? ' scene' : ' scenes');
+    $('#era-availability').textContent = matches.length
+      ? matches.length + ' of ' + count + ' selected'
+      : 'No close match · Showing ' + count;
+  }
+
+  function rememberPicks() {
+    // Each city and era has a stable array in the library. Keep comparisons local to this visit.
+    const photos = selectedTour();
+    const key = selected.map(sound => sound.id).sort().join('|');
+    const last = comparisons.get(photos);
+    if (last?.current.key === key) return last;
+    const current = {key, sounds: selected.map(sound => sound.name), matches};
+    const comparison = {current, previous: last?.current};
+    comparisons.set(photos, comparison);
+    return comparison;
+  }
+
+  function matchLabel(entry) {
+    return entry.reasons.map(id => soundNames.get(id)).join(' · ');
+  }
+
+  function previewColumn(title, picks) {
+    const column = element('section', 'preview-column');
+    column.append(element('h3', '', title), element('p', '', picks.sounds.join(' · ')));
+    if (!picks.matches.length) {
+      column.append(element('p', '', 'No close match. The full tour is available for this period.'));
+    }
+    const list = element('ol', 'preview-list');
+    for (const entry of picks.matches) {
+      const row = element('li');
+      const img = element('img');
+      img.alt = '';
+      img.src = entry.photo.reconstruction?.image || entry.photo.image;
+      const label = element('div');
+      label.append(element('strong', '', entry.photo.title), element('small', '', entry.photo.date),
+        element('span', '', matchLabel(entry)));
+      row.append(img, label);
+      list.append(row);
+    }
+    column.append(list);
+    return column;
+  }
+
+  function previewTour() {
+    const {current, previous} = rememberPicks();
+    $('#preview-title').textContent = cities[cityIndex] + ' · ' + eras()[eraIndex];
+    const columns = $('#preview-columns');
+    columns.replaceChildren(previewColumn('Your postcard', current));
+    if (previous) columns.append(previewColumn('Previous postcard', previous));
+    $('#preview-all').hidden = !matches.length;
+    $('#preview-start').textContent = matches.length ? 'Start tour' : 'See all scenes';
+    $('#tour-preview').showModal();
+    $('#tour-preview').scrollTop = 0;
   }
 
   function changeCity(step) {
@@ -264,18 +325,28 @@
     renderPlace();
   }
 
-  function continueGallery() {
-    tour = selectedTour();
+  function setTour(showAll) {
+    fullTour = showAll || !matches.length;
+    tour = fullTour ? selectedTour() : matches.map(entry => entry.photo);
+    $('#toggle-tour').hidden = !matches.length;
+    $('#toggle-tour').textContent = fullTour ? 'Postcard picks' : 'All scenes in this era';
+  }
+
+  function continueGallery(showAll = false) {
+    rememberPicks();
+    setTour(showAll);
     showPage('gallery');
     selectScene(0);
   }
 
-  function browseCity(name, photo) {
+  function browseCity(name) {
+    if (name === cities[cityIndex]) return;
     cityIndex = cities.indexOf(name);
     eraIndex = 0;
-    tour = selectedTour();
     renderPlace();
-    selectScene(photo ? tour.indexOf(photo) : 0);
+    rememberPicks();
+    setTour(false);
+    selectScene(0);
   }
 
   function selectScene(index) {
@@ -287,6 +358,10 @@
     $('#scene-title').textContent = scene.title;
     $('#scene-date').textContent = scene.date;
     $('#scene-description').textContent = scene.description;
+    const pick = matches.find(entry => entry.photo === scene);
+    $('#scene-match').textContent = pick
+      ? 'Pairs with ' + matchLabel(pick)
+      : matches.length ? 'Full tour' : 'No close sound match. Showing the full tour.';
     $('#tour-progress').textContent = (index + 1) + ' / ' + tour.length;
     $('#previous-scene').disabled = index === 0;
     $('#next-scene').textContent = index === tour.length - 1 ? 'Finish' : 'Next';
@@ -318,8 +393,8 @@
       control.setAttribute('aria-pressed', String(name === city));
       cityList.append(control);
     }
-    for (const item of library.get(city).get('All eras')) {
-      const control = button('scene-button', '', () => tour.includes(item) ? selectScene(tour.indexOf(item)) : browseCity(city, item));
+    for (const [index, item] of tour.entries()) {
+      const control = button('scene-button', '', () => selectScene(index));
       const img = element('img');
       img.loading = 'lazy';
       img.src = item.reconstruction?.image || item.image;
@@ -397,17 +472,41 @@
   $('#extra-select').addEventListener('click', toggleSound);
   $('#rearrange').addEventListener('click', () => createMix(styleId, true));
   for (const selector of playbackControls) $(selector).addEventListener('click', togglePlayback);
-  $('#continue-city').addEventListener('click', () => showPage('places'));
+  $('#continue-city').addEventListener('click', () => {
+    showPage('places');
+    if (compareOnReturn) previewTour();
+    compareOnReturn = false;
+  });
   $('#places-back').addEventListener('click', () => showPage('sounds'));
   $('#previous-city').addEventListener('click', () => changeCity(-1));
   $('#next-city').addEventListener('click', () => changeCity(1));
   $('#previous-era').addEventListener('click', () => changeEra(-1));
   $('#next-era').addEventListener('click', () => changeEra(1));
-  $('#continue-gallery').addEventListener('click', continueGallery);
+  $('#continue-gallery').addEventListener('click', () => continueGallery());
+  $('#preview-tour').addEventListener('click', previewTour);
+  $('#close-preview').addEventListener('click', () => $('#tour-preview').close());
+  $('#compare-sounds').addEventListener('click', () => {
+    $('#tour-preview').close();
+    compareOnReturn = true;
+    showPage('sounds');
+  });
+  for (const id of ['#preview-all', '#preview-start']) {
+    $(id).addEventListener('click', () => {
+      $('#tour-preview').close();
+      continueGallery(id === '#preview-all');
+    });
+  }
+  $('#toggle-tour').addEventListener('click', () => {
+    setTour(!fullTour);
+    selectScene(0);
+  });
   $('#next-scene').addEventListener('click', nextScene);
   $('#previous-scene').addEventListener('click', () => selectScene(tourIndex - 1));
   $('#back-places').addEventListener('click', () => showPage('places'));
-  $('#back-sounds').addEventListener('click', () => showPage('sounds'));
+  $('#back-sounds').addEventListener('click', () => {
+    compareOnReturn = true;
+    showPage('sounds');
+  });
   $('#return-gallery').addEventListener('click', returnToGallery);
   $('#reflection').addEventListener('input', event => {
     $('#save-reflection').disabled = !event.target.value.trim();

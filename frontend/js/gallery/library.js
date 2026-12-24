@@ -24,6 +24,31 @@
     }
     return library;
   }
-  if (typeof module !== 'undefined' && module.exports) module.exports = buildLibrary;
-  else window.buildLibrary = buildLibrary;
+  function matchScenes(photos, sounds) {
+    const ids = new Set(sounds.map(sound => sound.id));
+    const candidates = [];
+    for (const photo of photos) {
+      const strong = (photo.soundTags || []).filter(id => ids.has(id));
+      const ambient = (photo.ambientTags || []).filter(id => ids.has(id));
+      const score = strong.length * 3 + ambient.length;
+      if (score) candidates.push({photo, score, reasons: [...strong, ...ambient]});
+    }
+
+    // A visible water setting takes priority over common cues such as footsteps.
+    const water = candidates.filter(entry =>
+      entry.reasons.includes('waves') || entry.reasons.includes('stream'));
+    const ranked = water.length ? water : candidates;
+    ranked.sort((a, b) => b.score - a.score || b.reasons.length - a.reasons.length);
+    // Keep strong matches and omit weak coincidences. Equal scores retain date order.
+    const threshold = (ranked[0]?.score || 0) / 2;
+    return ranked.filter(entry => entry.score >= threshold).slice(0, 5);
+  }
+
+  if (typeof module !== 'undefined' && module.exports) {
+    module.exports = buildLibrary;
+    module.exports.matchScenes = matchScenes;
+  } else {
+    window.buildLibrary = buildLibrary;
+    window.matchScenes = matchScenes;
+  }
 })();

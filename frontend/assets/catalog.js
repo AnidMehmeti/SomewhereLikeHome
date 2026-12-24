@@ -5857,7 +5857,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/rochester-kodak.jpg",
       "depth": "assets/images/depth/rochester-kodak-depth.png",
       "width": 1024,
-      "height": 812
+      "height": 812,
+      "soundTags": [
+        "hooves",
+        "tram"
+      ],
+      "ambientTags": [
+        "steps",
+        "train"
+      ]
     },
     {
       "id": "rochester-river",
@@ -5880,7 +5888,16 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/rochester-river.jpg",
       "depth": "assets/images/depth/rochester-river-depth.png",
       "width": 1024,
-      "height": 820
+      "height": 820,
+      "soundTags": [
+        "stream"
+      ],
+      "ambientTags": [
+        "waves",
+        "wind",
+        "birds",
+        "fountain"
+      ]
     },
     {
       "id": "prishtina-bazaar",
@@ -5903,7 +5920,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/prishtina-bazaar.jpg",
       "depth": "assets/images/depth/prishtina-bazaar-depth.png",
       "width": 1024,
-      "height": 606
+      "height": 606,
+      "soundTags": [
+        "market"
+      ],
+      "ambientTags": [
+        "hooves",
+        "steps",
+        "birds"
+      ]
     },
     {
       "id": "prishtina-street",
@@ -5927,7 +5952,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/prishtina-street.jpg",
       "depth": "assets/images/depth/prishtina-street-depth.png",
       "width": 800,
-      "height": 580
+      "height": 580,
+      "soundTags": [
+        "steps"
+      ],
+      "ambientTags": [
+        "market",
+        "hooves",
+        "birds"
+      ]
     },
     {
       "id": "rochester-main-street-at-the-tracks",
@@ -5940,7 +5973,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/rochester-main-street-at-the-tracks.webp",
       "depth": "assets/images/depth/rochester-main-street-at-the-tracks-depth.webp",
       "width": 1574,
-      "height": 1260
+      "height": 1260,
+      "soundTags": [
+        "tram"
+      ],
+      "ambientTags": [
+        "hooves",
+        "steps"
+      ]
     },
     {
       "id": "rochester-erie-depot",
@@ -5953,7 +5993,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/rochester-erie-depot.webp",
       "depth": "assets/images/depth/rochester-erie-depot-depth.webp",
       "width": 815,
-      "height": 534
+      "height": 534,
+      "soundTags": [
+        "train"
+      ],
+      "ambientTags": [
+        "steps",
+        "hooves"
+      ]
     },
     {
       "id": "rochester-morning-on-main-street",
@@ -5966,7 +6013,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/rochester-morning-on-main-street.webp",
       "depth": "assets/images/depth/rochester-morning-on-main-street-depth.webp",
       "width": 1591,
-      "height": 1260
+      "height": 1260,
+      "soundTags": [
+        "hooves",
+        "market"
+      ],
+      "ambientTags": [
+        "tram",
+        "steps"
+      ]
     },
     {
       "id": "rochester-red-wing-stadium",
@@ -5980,7 +6035,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/rochester-red-wing-stadium.webp",
       "depth": "assets/images/depth/rochester-red-wing-stadium-depth.webp",
       "width": 1080,
-      "height": 720
+      "height": 720,
+      "soundTags": [
+        "kids"
+      ],
+      "ambientTags": [
+        "wind",
+        "market"
+      ]
     },
     {
       "id": "rochester-looking-east-on-main-street",
@@ -5993,7 +6055,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/rochester-looking-east-on-main-street.webp",
       "depth": "assets/images/depth/rochester-looking-east-on-main-street-depth.webp",
       "width": 1280,
-      "height": 920
+      "height": 920,
+      "soundTags": [
+        "crossing",
+        "car"
+      ],
+      "ambientTags": [
+        "wind"
+      ]
     },
     {
       "id": "rochester-park-avenue-shops",
@@ -6007,7 +6076,16 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/rochester-park-avenue-shops.webp",
       "depth": "assets/images/depth/rochester-park-avenue-shops-depth.webp",
       "width": 1680,
-      "height": 1260
+      "height": 1260,
+      "soundTags": [
+        "cafe",
+        "steps"
+      ],
+      "ambientTags": [
+        "market",
+        "birds",
+        "bike"
+      ]
     },
     {
       "id": "rochester-oxford-street-porches",
@@ -6021,7 +6099,16 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/rochester-oxford-street-porches.webp",
       "depth": "assets/images/depth/rochester-oxford-street-porches-depth.webp",
       "width": 1680,
-      "height": 980
+      "height": 980,
+      "soundTags": [
+        "birds",
+        "dog"
+      ],
+      "ambientTags": [
+        "bike",
+        "wind",
+        "cicadas"
+      ]
     },
     {
       "id": "rochester-saint-paul-quarter",
@@ -6035,7 +6122,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/rochester-saint-paul-quarter.webp",
       "depth": "assets/images/depth/rochester-saint-paul-quarter-depth.webp",
       "width": 1680,
-      "height": 838
+      "height": 838,
+      "soundTags": [
+        "crossing"
+      ],
+      "ambientTags": [
+        "bike",
+        "car",
+        "steps"
+      ]
     },
     {
       "id": "rochester-food-truck-rodeo",
@@ -6049,7 +6144,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/rochester-food-truck-rodeo.webp",
       "depth": "assets/images/depth/rochester-food-truck-rodeo-depth.webp",
       "width": 1680,
-      "height": 1260
+      "height": 1260,
+      "soundTags": [
+        "market",
+        "cafe"
+      ],
+      "ambientTags": [
+        "kids",
+        "steps"
+      ]
     },
     {
       "id": "rochester-atkinson-street-corn-hill",
@@ -6063,7 +6166,16 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/rochester-atkinson-street-corn-hill.webp",
       "depth": "assets/images/depth/rochester-atkinson-street-corn-hill-depth.webp",
       "width": 1677,
-      "height": 1260
+      "height": 1260,
+      "soundTags": [
+        "wind",
+        "birds"
+      ],
+      "ambientTags": [
+        "cicadas",
+        "dog",
+        "steps"
+      ]
     },
     {
       "id": "rochester-south-wedge-in-the-rain",
@@ -6077,7 +6189,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/rochester-south-wedge-in-the-rain.webp",
       "depth": "assets/images/depth/rochester-south-wedge-in-the-rain-depth.webp",
       "width": 1680,
-      "height": 1260
+      "height": 1260,
+      "soundTags": [
+        "rain",
+        "car"
+      ],
+      "ambientTags": [
+        "thunder",
+        "crossing"
+      ]
     },
     {
       "id": "rochester-east-avenue",
@@ -6091,7 +6211,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/rochester-east-avenue.webp",
       "depth": "assets/images/depth/rochester-east-avenue-depth.webp",
       "width": 1680,
-      "height": 945
+      "height": 945,
+      "soundTags": [
+        "crossing",
+        "car"
+      ],
+      "ambientTags": [
+        "bike",
+        "steps"
+      ]
     },
     {
       "id": "prishtina-along-the-old-walls",
@@ -6104,7 +6232,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/prishtina-along-the-old-walls.webp",
       "depth": "assets/images/depth/prishtina-along-the-old-walls-depth.webp",
       "width": 1570,
-      "height": 1260
+      "height": 1260,
+      "soundTags": [
+        "steps"
+      ],
+      "ambientTags": [
+        "rain",
+        "hooves"
+      ]
     },
     {
       "id": "prishtina-back-at-the-clock-tower",
@@ -6118,7 +6253,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/prishtina-back-at-the-clock-tower.webp",
       "depth": "assets/images/depth/prishtina-back-at-the-clock-tower-depth.webp",
       "width": 1680,
-      "height": 1117
+      "height": 1117,
+      "soundTags": [
+        "steps"
+      ],
+      "ambientTags": [
+        "birds",
+        "car",
+        "bells"
+      ]
     },
     {
       "id": "prishtina-flags-on-the-boulevard",
@@ -6132,7 +6275,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/prishtina-flags-on-the-boulevard.webp",
       "depth": "assets/images/depth/prishtina-flags-on-the-boulevard-depth.webp",
       "width": 1680,
-      "height": 1141
+      "height": 1141,
+      "soundTags": [
+        "car",
+        "crossing"
+      ],
+      "ambientTags": [
+        "market"
+      ]
     },
     {
       "id": "prishtina-rush-hour-at-sunset",
@@ -6146,7 +6296,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/prishtina-rush-hour-at-sunset.webp",
       "depth": "assets/images/depth/prishtina-rush-hour-at-sunset-depth.webp",
       "width": 1680,
-      "height": 1120
+      "height": 1120,
+      "soundTags": [
+        "crossing",
+        "car"
+      ],
+      "ambientTags": [
+        "wind"
+      ]
     },
     {
       "id": "prishtina-under-the-plane-trees",
@@ -6160,7 +6317,16 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/prishtina-under-the-plane-trees.webp",
       "depth": "assets/images/depth/prishtina-under-the-plane-trees-depth.webp",
       "width": 1680,
-      "height": 1115
+      "height": 1115,
+      "soundTags": [
+        "steps",
+        "wind"
+      ],
+      "ambientTags": [
+        "market",
+        "birds",
+        "cafe"
+      ]
     },
     {
       "id": "prishtina-rruga-b",
@@ -6174,7 +6340,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/prishtina-rruga-b.webp",
       "depth": "assets/images/depth/prishtina-rruga-b-depth.webp",
       "width": 1680,
-      "height": 1260
+      "height": 1260,
+      "soundTags": [
+        "car"
+      ],
+      "ambientTags": [
+        "crossing",
+        "wind",
+        "bike"
+      ]
     },
     {
       "id": "prishtina-at-the-crosswalk",
@@ -6188,7 +6362,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/prishtina-at-the-crosswalk.webp",
       "depth": "assets/images/depth/prishtina-at-the-crosswalk-depth.webp",
       "width": 1680,
-      "height": 1260
+      "height": 1260,
+      "soundTags": [
+        "crossing",
+        "steps"
+      ],
+      "ambientTags": [
+        "bike",
+        "car"
+      ]
     },
     {
       "id": "mitrovica-beneath-the-shop-awnings",
@@ -6201,7 +6383,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/mitrovica-beneath-the-shop-awnings.webp",
       "depth": "assets/images/depth/mitrovica-beneath-the-shop-awnings-depth.webp",
       "width": 1250,
-      "height": 900
+      "height": 900,
+      "soundTags": [
+        "hooves",
+        "market"
+      ],
+      "ambientTags": [
+        "steps"
+      ]
     },
     {
       "id": "mitrovica-market-road",
@@ -6214,7 +6403,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/mitrovica-market-road.webp",
       "depth": "assets/images/depth/mitrovica-market-road-depth.webp",
       "width": 1230,
-      "height": 930
+      "height": 930,
+      "soundTags": [
+        "market",
+        "steps"
+      ],
+      "ambientTags": [
+        "hooves",
+        "wind"
+      ]
     },
     {
       "id": "mitrovica-a-gathering-in-january",
@@ -6227,7 +6424,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/mitrovica-a-gathering-in-january.webp",
       "depth": "assets/images/depth/mitrovica-a-gathering-in-january-depth.webp",
       "width": 1225,
-      "height": 930
+      "height": 930,
+      "soundTags": [
+        "market"
+      ],
+      "ambientTags": [
+        "steps",
+        "wind"
+      ]
     },
     {
       "id": "mitrovica-a-cart-by-the-curb",
@@ -6241,7 +6445,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/mitrovica-a-cart-by-the-curb.webp",
       "depth": "assets/images/depth/mitrovica-a-cart-by-the-curb-depth.webp",
       "width": 1280,
-      "height": 960
+      "height": 960,
+      "soundTags": [
+        "hooves"
+      ],
+      "ambientTags": [
+        "market",
+        "steps"
+      ]
     },
     {
       "id": "mitrovica-fog-in-the-city-centre",
@@ -6255,7 +6466,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/mitrovica-fog-in-the-city-centre.webp",
       "depth": "assets/images/depth/mitrovica-fog-in-the-city-centre-depth.webp",
       "width": 1680,
-      "height": 1120
+      "height": 1120,
+      "soundTags": [
+        "rain",
+        "crossing"
+      ],
+      "ambientTags": [
+        "car",
+        "thunder"
+      ]
     },
     {
       "id": "mitrovica-by-the-bus-station",
@@ -6269,7 +6488,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/mitrovica-by-the-bus-station.webp",
       "depth": "assets/images/depth/mitrovica-by-the-bus-station-depth.webp",
       "width": 1680,
-      "height": 1120
+      "height": 1120,
+      "soundTags": [
+        "crossing",
+        "car"
+      ],
+      "ambientTags": [
+        "steps"
+      ]
     },
     {
       "id": "mitrovica-fruit-market-at-dusk",
@@ -6283,7 +6509,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/mitrovica-fruit-market-at-dusk.webp",
       "depth": "assets/images/depth/mitrovica-fruit-market-at-dusk-depth.webp",
       "width": 1680,
-      "height": 1120
+      "height": 1120,
+      "soundTags": [
+        "market",
+        "steps"
+      ],
+      "ambientTags": [
+        "cafe"
+      ]
     },
     {
       "id": "mitrovica-winter-wood-market",
@@ -6297,7 +6530,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/mitrovica-winter-wood-market.webp",
       "depth": "assets/images/depth/mitrovica-winter-wood-market-depth.webp",
       "width": 1680,
-      "height": 1120
+      "height": 1120,
+      "soundTags": [
+        "market"
+      ],
+      "ambientTags": [
+        "steps",
+        "wind"
+      ]
     },
     {
       "id": "mitrovica-a-sudden-downpour",
@@ -6311,7 +6551,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/mitrovica-a-sudden-downpour.webp",
       "depth": "assets/images/depth/mitrovica-a-sudden-downpour-depth.webp",
       "width": 1680,
-      "height": 1120
+      "height": 1120,
+      "soundTags": [
+        "rain",
+        "thunder",
+        "car"
+      ],
+      "ambientTags": [
+        "crossing"
+      ]
     },
     {
       "id": "mitrovica-the-main-bridge",
@@ -6325,7 +6573,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/mitrovica-the-main-bridge.webp",
       "depth": "assets/images/depth/mitrovica-the-main-bridge-depth.webp",
       "width": 1680,
-      "height": 1118
+      "height": 1118,
+      "soundTags": [
+        "stream"
+      ],
+      "ambientTags": [
+        "wind",
+        "steps"
+      ]
     },
     {
       "id": "mitrovica-mbretresha-teute",
@@ -6339,7 +6594,16 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/mitrovica-mbretresha-teute.webp",
       "depth": "assets/images/depth/mitrovica-mbretresha-teute-depth.webp",
       "width": 1680,
-      "height": 1260
+      "height": 1260,
+      "soundTags": [
+        "steps"
+      ],
+      "ambientTags": [
+        "bike",
+        "cafe",
+        "kids",
+        "dog"
+      ]
     },
     {
       "id": "mitrovica-mother-teresa-square",
@@ -6353,7 +6617,18 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/mitrovica-mother-teresa-square.webp",
       "depth": "assets/images/depth/mitrovica-mother-teresa-square-depth.webp",
       "width": 1680,
-      "height": 944
+      "height": 944,
+      "soundTags": [
+        "birds",
+        "wind"
+      ],
+      "ambientTags": [
+        "kids",
+        "steps",
+        "cicadas",
+        "dog",
+        "fountain"
+      ]
     },
     {
       "id": "gjakova-the-market-corner",
@@ -6367,7 +6642,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/gjakova-the-market-corner.webp",
       "depth": "assets/images/depth/gjakova-the-market-corner-depth.webp",
       "width": 1280,
-      "height": 960
+      "height": 960,
+      "soundTags": [
+        "market"
+      ],
+      "ambientTags": [
+        "steps",
+        "car"
+      ]
     },
     {
       "id": "gjakova-beneath-the-eaves",
@@ -6381,7 +6663,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/gjakova-beneath-the-eaves.webp",
       "depth": "assets/images/depth/gjakova-beneath-the-eaves-depth.webp",
       "width": 1280,
-      "height": 960
+      "height": 960,
+      "soundTags": [
+        "steps"
+      ],
+      "ambientTags": [
+        "market",
+        "car"
+      ]
     },
     {
       "id": "gjakova-a-quiet-bazaar-lane",
@@ -6395,7 +6684,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/gjakova-a-quiet-bazaar-lane.webp",
       "depth": "assets/images/depth/gjakova-a-quiet-bazaar-lane-depth.webp",
       "width": 1600,
-      "height": 1200
+      "height": 1200,
+      "soundTags": [
+        "steps"
+      ],
+      "ambientTags": [
+        "birds",
+        "wind"
+      ]
     },
     {
       "id": "gjakova-carshia-e-madhe",
@@ -6409,7 +6705,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/gjakova-carshia-e-madhe.webp",
       "depth": "assets/images/depth/gjakova-carshia-e-madhe-depth.webp",
       "width": 1680,
-      "height": 1260
+      "height": 1260,
+      "soundTags": [
+        "steps"
+      ],
+      "ambientTags": [
+        "market",
+        "bike"
+      ]
     },
     {
       "id": "gjakova-the-craft-shops",
@@ -6423,7 +6726,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/gjakova-the-craft-shops.webp",
       "depth": "assets/images/depth/gjakova-the-craft-shops-depth.webp",
       "width": 1680,
-      "height": 1260
+      "height": 1260,
+      "soundTags": [
+        "market",
+        "steps"
+      ],
+      "ambientTags": [
+        "wind"
+      ]
     },
     {
       "id": "gjakova-the-corner-by-the-cart",
@@ -6437,7 +6747,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/gjakova-the-corner-by-the-cart.webp",
       "depth": "assets/images/depth/gjakova-the-corner-by-the-cart-depth.webp",
       "width": 1680,
-      "height": 1260
+      "height": 1260,
+      "soundTags": [
+        "hooves",
+        "market"
+      ],
+      "ambientTags": [
+        "steps",
+        "car"
+      ]
     },
     {
       "id": "gjakova-mother-teresa-street",
@@ -6451,7 +6769,16 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/gjakova-mother-teresa-street.webp",
       "depth": "assets/images/depth/gjakova-mother-teresa-street-depth.webp",
       "width": 1680,
-      "height": 1121
+      "height": 1121,
+      "soundTags": [
+        "crossing",
+        "car"
+      ],
+      "ambientTags": [
+        "bike",
+        "wind",
+        "birds"
+      ]
     },
     {
       "id": "gjakova-a-cafe-in-the-old-town",
@@ -6465,7 +6792,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/gjakova-a-cafe-in-the-old-town.webp",
       "depth": "assets/images/depth/gjakova-a-cafe-in-the-old-town-depth.webp",
       "width": 1680,
-      "height": 1260
+      "height": 1260,
+      "soundTags": [
+        "cafe"
+      ],
+      "ambientTags": [
+        "market",
+        "steps",
+        "birds"
+      ]
     },
     {
       "id": "gjakova-summer-in-the-old-bazaar",
@@ -6479,7 +6814,16 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/gjakova-summer-in-the-old-bazaar.webp",
       "depth": "assets/images/depth/gjakova-summer-in-the-old-bazaar-depth.webp",
       "width": 1680,
-      "height": 1260
+      "height": 1260,
+      "soundTags": [
+        "cafe",
+        "steps"
+      ],
+      "ambientTags": [
+        "kids",
+        "market",
+        "cicadas"
+      ]
     },
     {
       "id": "gjakova-the-pottery-stalls",
@@ -6493,7 +6837,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/gjakova-the-pottery-stalls.webp",
       "depth": "assets/images/depth/gjakova-the-pottery-stalls-depth.webp",
       "width": 1680,
-      "height": 1260
+      "height": 1260,
+      "soundTags": [
+        "market"
+      ],
+      "ambientTags": [
+        "birds",
+        "wind",
+        "steps"
+      ]
     },
     {
       "id": "new-york-city-mulberry-street",
@@ -6506,7 +6858,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/new-york-city-mulberry-street.webp",
       "depth": "assets/images/depth/new-york-city-mulberry-street-depth.webp",
       "width": 1680,
-      "height": 1240
+      "height": 1240,
+      "soundTags": [
+        "market",
+        "hooves"
+      ],
+      "ambientTags": [
+        "kids",
+        "steps"
+      ]
     },
     {
       "id": "new-york-city-mulberry-and-prince",
@@ -6519,7 +6879,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/new-york-city-mulberry-and-prince.webp",
       "depth": "assets/images/depth/new-york-city-mulberry-and-prince-depth.webp",
       "width": 1553,
-      "height": 1260
+      "height": 1260,
+      "soundTags": [
+        "steps"
+      ],
+      "ambientTags": [
+        "car",
+        "crossing"
+      ]
     },
     {
       "id": "new-york-city-times-square-by-bus",
@@ -6532,7 +6899,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/new-york-city-times-square-by-bus.webp",
       "depth": "assets/images/depth/new-york-city-times-square-by-bus-depth.webp",
       "width": 894,
-      "height": 659
+      "height": 659,
+      "soundTags": [
+        "crossing"
+      ],
+      "ambientTags": [
+        "steps",
+        "car"
+      ]
     },
     {
       "id": "new-york-city-crossing-times-square",
@@ -6546,7 +6920,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/new-york-city-crossing-times-square.webp",
       "depth": "assets/images/depth/new-york-city-crossing-times-square-depth.webp",
       "width": 1680,
-      "height": 1112
+      "height": 1112,
+      "soundTags": [
+        "crossing",
+        "car"
+      ],
+      "ambientTags": [
+        "steps"
+      ]
     },
     {
       "id": "new-york-city-broadway-lights-by-day",
@@ -6560,7 +6941,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/new-york-city-broadway-lights-by-day.webp",
       "depth": "assets/images/depth/new-york-city-broadway-lights-by-day-depth.webp",
       "width": 1680,
-      "height": 1008
+      "height": 1008,
+      "soundTags": [
+        "car",
+        "steps"
+      ],
+      "ambientTags": [
+        "crossing"
+      ]
     },
     {
       "id": "new-york-city-feast-of-san-gennaro",
@@ -6573,7 +6961,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/new-york-city-feast-of-san-gennaro.webp",
       "depth": "assets/images/depth/new-york-city-feast-of-san-gennaro-depth.webp",
       "width": 640,
-      "height": 480
+      "height": 480,
+      "soundTags": [
+        "market"
+      ],
+      "ambientTags": [
+        "kids",
+        "cafe"
+      ]
     },
     {
       "id": "new-york-city-little-italy",
@@ -6587,7 +6982,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/new-york-city-little-italy.webp",
       "depth": "assets/images/depth/new-york-city-little-italy-depth.webp",
       "width": 1680,
-      "height": 1260
+      "height": 1260,
+      "soundTags": [
+        "cafe",
+        "market"
+      ],
+      "ambientTags": [
+        "steps",
+        "crossing"
+      ]
     },
     {
       "id": "toronto-palmerston-avenue",
@@ -6600,7 +7003,16 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/toronto-palmerston-avenue.webp",
       "depth": "assets/images/depth/toronto-palmerston-avenue-depth.webp",
       "width": 1012,
-      "height": 656
+      "height": 656,
+      "soundTags": [
+        "birds",
+        "wind"
+      ],
+      "ambientTags": [
+        "bike",
+        "dog",
+        "steps"
+      ]
     },
     {
       "id": "toronto-a-queen-street-corner",
@@ -6613,7 +7025,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/toronto-a-queen-street-corner.webp",
       "depth": "assets/images/depth/toronto-a-queen-street-corner-depth.webp",
       "width": 1000,
-      "height": 700
+      "height": 700,
+      "soundTags": [
+        "bike"
+      ],
+      "ambientTags": [
+        "steps",
+        "market",
+        "tram"
+      ]
     },
     {
       "id": "toronto-kennedy-road",
@@ -6627,7 +7047,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/toronto-kennedy-road.webp",
       "depth": "assets/images/depth/toronto-kennedy-road-depth.webp",
       "width": 700,
-      "height": 448
+      "height": 448,
+      "soundTags": [
+        "wind"
+      ],
+      "ambientTags": [
+        "birds",
+        "dog"
+      ]
     },
     {
       "id": "toronto-university-avenue",
@@ -6641,7 +7068,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/toronto-university-avenue.webp",
       "depth": "assets/images/depth/toronto-university-avenue-depth.webp",
       "width": 1680,
-      "height": 1087
+      "height": 1087,
+      "soundTags": [
+        "crossing",
+        "car"
+      ],
+      "ambientTags": [
+        "wind"
+      ]
     },
     {
       "id": "toronto-front-and-draper",
@@ -6654,7 +7088,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/toronto-front-and-draper.webp",
       "depth": "assets/images/depth/toronto-front-and-draper-depth.webp",
       "width": 1050,
-      "height": 727
+      "height": 727,
+      "soundTags": [
+        "car"
+      ],
+      "ambientTags": [
+        "crossing",
+        "wind"
+      ]
     },
     {
       "id": "toronto-kensington-market-alley",
@@ -6668,7 +7109,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/toronto-kensington-market-alley.webp",
       "depth": "assets/images/depth/toronto-kensington-market-alley-depth.webp",
       "width": 1680,
-      "height": 1260
+      "height": 1260,
+      "soundTags": [
+        "steps"
+      ],
+      "ambientTags": [
+        "market",
+        "bike"
+      ]
     },
     {
       "id": "toronto-richmond-and-yonge",
@@ -6682,7 +7130,16 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/toronto-richmond-and-yonge.webp",
       "depth": "assets/images/depth/toronto-richmond-and-yonge-depth.webp",
       "width": 1680,
-      "height": 1125
+      "height": 1125,
+      "soundTags": [
+        "crossing",
+        "bells"
+      ],
+      "ambientTags": [
+        "car",
+        "steps",
+        "tram"
+      ]
     },
     {
       "id": "toronto-market-day-on-wheels",
@@ -6696,7 +7153,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/toronto-market-day-on-wheels.webp",
       "depth": "assets/images/depth/toronto-market-day-on-wheels-depth.webp",
       "width": 1680,
-      "height": 1100
+      "height": 1100,
+      "soundTags": [
+        "market"
+      ],
+      "ambientTags": [
+        "cafe",
+        "steps",
+        "bike"
+      ]
     },
     {
       "id": "philadelphia-franklin-on-the-steps",
@@ -6709,7 +7174,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/philadelphia-franklin-on-the-steps.webp",
       "depth": "assets/images/depth/philadelphia-franklin-on-the-steps-depth.webp",
       "width": 865,
-      "height": 675
+      "height": 675,
+      "soundTags": [
+        "steps"
+      ],
+      "ambientTags": [
+        "birds",
+        "fountain"
+      ]
     },
     {
       "id": "philadelphia-dock-street-market",
@@ -6722,7 +7194,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/philadelphia-dock-street-market.webp",
       "depth": "assets/images/depth/philadelphia-dock-street-market-depth.webp",
       "width": 1583,
-      "height": 1260
+      "height": 1260,
+      "soundTags": [
+        "market",
+        "hooves"
+      ],
+      "ambientTags": [
+        "steps"
+      ]
     },
     {
       "id": "philadelphia-broad-and-cherry",
@@ -6735,7 +7214,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/philadelphia-broad-and-cherry.webp",
       "depth": "assets/images/depth/philadelphia-broad-and-cherry-depth.webp",
       "width": 1313,
-      "height": 792
+      "height": 792,
+      "soundTags": [
+        "hooves",
+        "steps"
+      ],
+      "ambientTags": [
+        "tram",
+        "crossing"
+      ]
     },
     {
       "id": "philadelphia-hirst-street",
@@ -6748,7 +7235,16 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/philadelphia-hirst-street.webp",
       "depth": "assets/images/depth/philadelphia-hirst-street-depth.webp",
       "width": 1128,
-      "height": 728
+      "height": 728,
+      "soundTags": [
+        "wind"
+      ],
+      "ambientTags": [
+        "birds",
+        "dog",
+        "kids",
+        "steps"
+      ]
     },
     {
       "id": "philadelphia-back-at-dock-street",
@@ -6762,7 +7258,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/philadelphia-back-at-dock-street.webp",
       "depth": "assets/images/depth/philadelphia-back-at-dock-street-depth.webp",
       "width": 1680,
-      "height": 1158
+      "height": 1158,
+      "soundTags": [
+        "market",
+        "car"
+      ],
+      "ambientTags": [
+        "crossing"
+      ]
     },
     {
       "id": "philadelphia-fifth-and-market",
@@ -6776,7 +7279,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/philadelphia-fifth-and-market.webp",
       "depth": "assets/images/depth/philadelphia-fifth-and-market-depth.webp",
       "width": 1008,
-      "height": 685
+      "height": 685,
+      "soundTags": [
+        "tram",
+        "crossing"
+      ],
+      "ambientTags": [
+        "steps",
+        "car"
+      ]
     },
     {
       "id": "philadelphia-south-front-street",
@@ -6789,7 +7300,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/philadelphia-south-front-street.webp",
       "depth": "assets/images/depth/philadelphia-south-front-street-depth.webp",
       "width": 1674,
-      "height": 1260
+      "height": 1260,
+      "soundTags": [
+        "steps"
+      ],
+      "ambientTags": [
+        "car",
+        "crossing"
+      ]
     },
     {
       "id": "philadelphia-the-lit-brothers-corner",
@@ -6803,7 +7321,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/philadelphia-the-lit-brothers-corner.webp",
       "depth": "assets/images/depth/philadelphia-the-lit-brothers-corner-depth.webp",
       "width": 1680,
-      "height": 1225
+      "height": 1225,
+      "soundTags": [
+        "crossing"
+      ],
+      "ambientTags": [
+        "car",
+        "steps"
+      ]
     },
     {
       "id": "philadelphia-south-and-13th",
@@ -6817,7 +7342,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/philadelphia-south-and-13th.webp",
       "depth": "assets/images/depth/philadelphia-south-and-13th-depth.webp",
       "width": 1680,
-      "height": 1260
+      "height": 1260,
+      "soundTags": [
+        "cafe"
+      ],
+      "ambientTags": [
+        "bike",
+        "car",
+        "steps"
+      ]
     },
     {
       "id": "buffalo-north-on-main-street",
@@ -6830,7 +7363,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/buffalo-north-on-main-street.webp",
       "depth": "assets/images/depth/buffalo-north-on-main-street-depth.webp",
       "width": 1680,
-      "height": 1118
+      "height": 1118,
+      "soundTags": [
+        "tram",
+        "hooves"
+      ],
+      "ambientTags": [
+        "steps",
+        "crossing"
+      ]
     },
     {
       "id": "buffalo-broadway-market",
@@ -6843,7 +7384,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/buffalo-broadway-market.webp",
       "depth": "assets/images/depth/buffalo-broadway-market-depth.webp",
       "width": 800,
-      "height": 500
+      "height": 500,
+      "soundTags": [
+        "market",
+        "hooves"
+      ],
+      "ambientTags": [
+        "steps"
+      ]
     },
     {
       "id": "buffalo-the-500-block",
@@ -6857,7 +7405,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/buffalo-the-500-block.webp",
       "depth": "assets/images/depth/buffalo-the-500-block-depth.webp",
       "width": 1680,
-      "height": 1260
+      "height": 1260,
+      "soundTags": [
+        "tram",
+        "steps"
+      ],
+      "ambientTags": [
+        "train",
+        "cafe"
+      ]
     },
     {
       "id": "buffalo-after-the-rain",
@@ -6871,7 +7427,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/buffalo-after-the-rain.webp",
       "depth": "assets/images/depth/buffalo-after-the-rain-depth.webp",
       "width": 1680,
-      "height": 1260
+      "height": 1260,
+      "soundTags": [
+        "rain"
+      ],
+      "ambientTags": [
+        "wind",
+        "thunder",
+        "car"
+      ]
     },
     {
       "id": "buffalo-main-street-at-sunset",
@@ -6885,7 +7449,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/buffalo-main-street-at-sunset.webp",
       "depth": "assets/images/depth/buffalo-main-street-at-sunset-depth.webp",
       "width": 1680,
-      "height": 1260
+      "height": 1260,
+      "soundTags": [
+        "bells"
+      ],
+      "ambientTags": [
+        "car",
+        "crossing"
+      ]
     },
     {
       "id": "buffalo-snow-at-north-street",
@@ -6899,7 +7470,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/buffalo-snow-at-north-street.webp",
       "depth": "assets/images/depth/buffalo-snow-at-north-street-depth.webp",
       "width": 1680,
-      "height": 1260
+      "height": 1260,
+      "soundTags": [
+        "car",
+        "wind"
+      ],
+      "ambientTags": [
+        "crossing"
+      ]
     },
     {
       "id": "buffalo-lafayette-square-station",
@@ -6913,7 +7491,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/buffalo-lafayette-square-station.webp",
       "depth": "assets/images/depth/buffalo-lafayette-square-station-depth.webp",
       "width": 1680,
-      "height": 945
+      "height": 945,
+      "soundTags": [
+        "train",
+        "tram"
+      ],
+      "ambientTags": [
+        "wind"
+      ]
     },
     {
       "id": "buffalo-a-train-at-the-curb",
@@ -6927,7 +7512,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/buffalo-a-train-at-the-curb.webp",
       "depth": "assets/images/depth/buffalo-a-train-at-the-curb-depth.webp",
       "width": 1680,
-      "height": 1120
+      "height": 1120,
+      "soundTags": [
+        "tram",
+        "train"
+      ],
+      "ambientTags": [
+        "steps",
+        "birds"
+      ]
     },
     {
       "id": "chicago-holiday-lights-on-state",
@@ -6941,7 +7534,16 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/chicago-holiday-lights-on-state.webp",
       "depth": "assets/images/depth/chicago-holiday-lights-on-state-depth.webp",
       "width": 1568,
-      "height": 1024
+      "height": 1024,
+      "soundTags": [
+        "tram",
+        "crossing"
+      ],
+      "ambientTags": [
+        "train",
+        "steps",
+        "car"
+      ]
     },
     {
       "id": "chicago-state-lake-theatre",
@@ -6954,7 +7556,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/chicago-state-lake-theatre.webp",
       "depth": "assets/images/depth/chicago-state-lake-theatre-depth.webp",
       "width": 1440,
-      "height": 1080
+      "height": 1080,
+      "soundTags": [
+        "steps",
+        "train"
+      ],
+      "ambientTags": [
+        "crossing"
+      ]
     },
     {
       "id": "chicago-state-and-division",
@@ -6968,7 +7577,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/chicago-state-and-division.webp",
       "depth": "assets/images/depth/chicago-state-and-division-depth.webp",
       "width": 1680,
-      "height": 1046
+      "height": 1046,
+      "soundTags": [
+        "car"
+      ],
+      "ambientTags": [
+        "crossing",
+        "steps"
+      ]
     },
     {
       "id": "chicago-a-skater-at-elm-street",
@@ -6982,7 +7598,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/chicago-a-skater-at-elm-street.webp",
       "depth": "assets/images/depth/chicago-a-skater-at-elm-street-depth.webp",
       "width": 1196,
-      "height": 808
+      "height": 808,
+      "soundTags": [
+        "crossing"
+      ],
+      "ambientTags": [
+        "bike",
+        "kids",
+        "car"
+      ]
     },
     {
       "id": "chicago-snow-near-madison",
@@ -6996,7 +7620,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/chicago-snow-near-madison.webp",
       "depth": "assets/images/depth/chicago-snow-near-madison-depth.webp",
       "width": 1680,
-      "height": 1260
+      "height": 1260,
+      "soundTags": [
+        "steps",
+        "wind"
+      ],
+      "ambientTags": [
+        "crossing"
+      ]
     },
     {
       "id": "chicago-kinzie-and-state",
@@ -7010,7 +7641,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/chicago-kinzie-and-state.webp",
       "depth": "assets/images/depth/chicago-kinzie-and-state-depth.webp",
       "width": 1600,
-      "height": 1200
+      "height": 1200,
+      "soundTags": [
+        "steps",
+        "crossing"
+      ],
+      "ambientTags": [
+        "wind"
+      ]
     },
     {
       "id": "chicago-state-and-wacker",
@@ -7024,7 +7662,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/chicago-state-and-wacker.webp",
       "depth": "assets/images/depth/chicago-state-and-wacker-depth.webp",
       "width": 1680,
-      "height": 1260
+      "height": 1260,
+      "soundTags": [
+        "car",
+        "crossing"
+      ],
+      "ambientTags": [
+        "steps"
+      ]
     },
     {
       "id": "chicago-the-bloomingdale-trail",
@@ -7038,7 +7683,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/chicago-the-bloomingdale-trail.webp",
       "depth": "assets/images/depth/chicago-the-bloomingdale-trail-depth.webp",
       "width": 1680,
-      "height": 1120
+      "height": 1120,
+      "soundTags": [
+        "bike"
+      ],
+      "ambientTags": [
+        "birds",
+        "steps",
+        "dog"
+      ]
     },
     {
       "id": "new-york-city-harlem-125th-street",
@@ -7052,7 +7705,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/new-york-city-harlem-125th-street.webp",
       "depth": "assets/images/depth/new-york-city-harlem-125th-street-depth.webp",
       "width": 1680,
-      "height": 1260
+      "height": 1260,
+      "soundTags": [
+        "car",
+        "crossing"
+      ],
+      "ambientTags": [
+        "market",
+        "steps"
+      ]
     },
     {
       "id": "new-york-city-beneath-broadway",
@@ -7066,7 +7727,14 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/new-york-city-beneath-broadway.webp",
       "depth": "assets/images/depth/new-york-city-beneath-broadway-depth.webp",
       "width": 1680,
-      "height": 1120
+      "height": 1120,
+      "soundTags": [
+        "train",
+        "crossing"
+      ],
+      "ambientTags": [
+        "car"
+      ]
     },
     {
       "id": "new-york-city-joralemon-street",
@@ -7080,7 +7748,16 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/new-york-city-joralemon-street.webp",
       "depth": "assets/images/depth/new-york-city-joralemon-street-depth.webp",
       "width": 1680,
-      "height": 1260
+      "height": 1260,
+      "soundTags": [
+        "steps",
+        "birds"
+      ],
+      "ambientTags": [
+        "dog",
+        "wind",
+        "bike"
+      ]
     },
     {
       "id": "gjakova-at-hadum-mosque",
@@ -7094,7 +7771,16 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/gjakova-at-hadum-mosque.webp",
       "depth": "assets/images/depth/gjakova-at-hadum-mosque-depth.webp",
       "width": 1680,
-      "height": 1120
+      "height": 1120,
+      "soundTags": [
+        "birds"
+      ],
+      "ambientTags": [
+        "wind",
+        "steps",
+        "cicadas",
+        "fountain"
+      ]
     },
     {
       "id": "rochester-a-day-at-ontario-beach",
@@ -7107,7 +7793,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/rochester-a-day-at-ontario-beach.webp",
       "depth": "assets/images/depth/rochester-a-day-at-ontario-beach-depth.webp",
       "width": 885,
-      "height": 560
+      "height": 560,
+      "soundTags": [
+        "kids"
+      ],
+      "ambientTags": [
+        "waves",
+        "market",
+        "wind"
+      ]
     },
     {
       "id": "rochester-the-pier-at-charlotte",
@@ -7121,7 +7815,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/rochester-the-pier-at-charlotte.webp",
       "depth": "assets/images/depth/rochester-the-pier-at-charlotte-depth.webp",
       "width": 1680,
-      "height": 1120
+      "height": 1120,
+      "soundTags": [
+        "waves",
+        "wind"
+      ],
+      "ambientTags": [
+        "birds",
+        "stream"
+      ]
     },
     {
       "id": "rochester-before-the-swimmers-arrive",
@@ -7135,7 +7837,15 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/rochester-before-the-swimmers-arrive.webp",
       "depth": "assets/images/depth/rochester-before-the-swimmers-arrive-depth.webp",
       "width": 1680,
-      "height": 1260
+      "height": 1260,
+      "soundTags": [
+        "waves"
+      ],
+      "ambientTags": [
+        "wind",
+        "stream",
+        "birds"
+      ]
     },
     {
       "id": "rochester-at-the-waters-edge",
@@ -7149,7 +7859,16 @@ window.HOME_CATALOG = {
       "image": "assets/images/archival/rochester-at-the-waters-edge.webp",
       "depth": "assets/images/depth/rochester-at-the-waters-edge-depth.webp",
       "width": 1680,
-      "height": 1008
+      "height": 1008,
+      "soundTags": [
+        "waves",
+        "wind"
+      ],
+      "ambientTags": [
+        "stream",
+        "rain",
+        "thunder"
+      ]
     }
   ],
   "audioModel": "YAMNet",
