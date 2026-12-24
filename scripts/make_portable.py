@@ -10,7 +10,7 @@ FRONTEND = ROOT / 'frontend'
 
 def data_url(path):
     media = FRONTEND / path
-    mime = {'.jpg': 'image/jpeg', '.webp': 'image/webp', '.png': 'image/png', '.wav': 'audio/wav', '.ttf': 'font/ttf'}[media.suffix]
+    mime = {'.jpg': 'image/jpeg', '.webp': 'image/webp', '.png': 'image/png', '.wav': 'audio/wav', '.ttf': 'font/ttf', '.mp4': 'video/mp4'}[media.suffix]
     return f'data:{mime};base64,' + b64encode(media.read_bytes()).decode('ascii')
 
 
@@ -23,6 +23,8 @@ for scene in catalog['scenes']:
         scene[key] = data_url(scene[key])
     if scene.get('reconstruction'):
         scene['reconstruction']['image'] = data_url(scene['reconstruction']['image'])
+    if scene.get('motion'):
+        scene['motion']['url'] = data_url(scene['motion']['url'])
 
 html = (FRONTEND / 'index.html').read_text(encoding='utf-8')
 for filename in ('css/styles.css', 'css/experience.css'):

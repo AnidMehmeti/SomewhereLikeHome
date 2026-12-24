@@ -33,6 +33,7 @@
 
   function refreshPlayback() {
     const playing = mixer.isPlaying();
+    gallery.setPlaying(playing && page === 'gallery');
     for (const selector of playbackControls) {
       const control = $(selector);
       if (selector === '#gallery-stage-play') {
@@ -291,7 +292,8 @@
       img.alt = '';
       img.src = entry.photo.reconstruction?.image || entry.photo.image;
       const label = element('div');
-      label.append(element('strong', '', entry.photo.title), element('small', '', entry.photo.date),
+      const date = entry.photo.date + (entry.photo.motion ? ' · Motion' : '');
+      label.append(element('strong', '', entry.photo.title), element('small', '', date),
         element('span', '', matchLabel(entry)));
       row.append(img, label);
       list.append(row);
@@ -371,6 +373,7 @@
     source.rel = 'noopener noreferrer';
     const note = scene.reconstruction ? ' Interpretive colors.' : ' Original tones.';
     $('#scene-credit').replaceChildren(source, document.createTextNode(' · Resized for display. Depth estimated with ' + catalog.depthModel + '.' + note));
+    if (scene.motion) $('#scene-credit').append(' Animated with Vidu Q4 Preview.' + (scene.licenseUrl ? ' Adaptation under CC BY-SA 4.0.' : ''));
     if (scene.licenseUrl) {
       const license = element('a', '', 'License');
       license.href = scene.licenseUrl;
@@ -453,7 +456,7 @@
   function creditItem(label, url){const item=element('li'),link=element('a','',label);link.href=url;link.target='_blank';link.rel='noopener noreferrer';item.append(link);return item;}
   function fillCredits(){
     const content=$('#credits-content');
-    content.append(element('p','','The gallery uses archive photographs with model-estimated relative depth. Photographs are resized for display. Four scenes also have interpretive color studies. Adaptations retain the license shown on each source. Looking around reveals areas of the same photograph, not newly generated scenery. Each original is available in the viewer. Your sound postcard follows you as you move between scenes. No personal information or recordings are sent to a service.'));
+    content.append(element('p','','The gallery uses archive photographs with model-estimated relative depth. Photographs are resized for display. Four scenes also have interpretive color studies. Adaptations retain the license shown on each source. Looking around reveals areas of the same photograph, not newly generated scenery. Motion scenes use Vidu-generated video. Your sound postcard follows you as you move between scenes. No personal information or recordings are sent to a service.'));
     const models=element('ul');models.append(creditItem('YAMNet — audio event classification','https://www.tensorflow.org/hub/tutorials/yamnet'),creditItem('Depth Anything V2 Small — monocular depth','https://github.com/DepthAnything/Depth-Anything-V2'));
     content.append(element('h3','','Models'),models,element('h3','','Field recordings'));
     content.append(element('p','','Clips are excerpted and level adjusted. Soft birdsong also has a gentle treble reduction.'));

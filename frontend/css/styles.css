@@ -68,6 +68,7 @@ dialog{width:min(680px,90vw);max-height:83vh;overflow:auto;border:1px solid #d3c
 }
 .viewer,
 .viewer img,
+.viewer video,
 .viewer canvas,
 .gallery-page::before {
   position: absolute;
@@ -81,6 +82,7 @@ dialog{width:min(680px,90vw);max-height:83vh;overflow:auto;border:1px solid #d3c
 .viewer:focus-visible { outline: 2px solid #f4ebddae; outline-offset: -3px; }
 .viewer img { object-fit: contain; }
 .viewer img.pan-photo { object-fit: fill; }
+.viewer video { object-fit: fill; pointer-events: none; }
 .gallery-page::before {
   content: "";
   pointer-events: none;
@@ -159,6 +161,7 @@ dialog{width:min(680px,90vw);max-height:83vh;overflow:auto;border:1px solid #d3c
 .scene-heading p { margin: 0 0 .6em; text-transform: uppercase; letter-spacing: .17em; font-size: clamp(13px, 1.1vw, 20px); font-weight: 650; }
 .scene-heading h1 { font-size: clamp(38px, 4.1vw, 86px); line-height: 1.12; text-wrap: balance; }
 .tour-tools, .reflection-actions { display: flex; align-items: center; gap: clamp(8px, 1vw, 20px); }
+.tour-tools { flex-wrap: wrap; justify-content: center; }
 #gallery-stage-play::before {
   content: "";
   border-block: .38em solid transparent;
@@ -256,10 +259,9 @@ dialog{width:min(680px,90vw);max-height:83vh;overflow:auto;border:1px solid #d3c
 @media (max-width: 540px) {
   .gallery-page, .reflection-page { --edge: 14px; }
   .gallery-caption { bottom: max(env(safe-area-inset-bottom), 24px); }
-  .tour-tools { width: 100%; justify-content: center; gap: 6px; }
+  .tour-tools { width: 100%; justify-content: center; flex-wrap: wrap; gap: 6px; }
   .tour-tools button, #next-scene { padding-inline: 12px; font-size: 14px; gap: 6px; }
   .scene-heading h1 { font-size: clamp(32px, 9vw, 44px); }
-  #toggle-original { white-space: normal; }
 }
 @media (max-height: 520px) and (orientation: landscape) {
   .gallery-caption { align-items: end; flex-direction: row; text-align: left; gap: 8px; }

@@ -302,6 +302,10 @@
       "id": "prishtina-street",
       "city": "Prishtina",
       "title": "Street near the clock tower",
+      "motion": {
+        "url": "assets/motion/prishtina-street-vidu.mp4",
+        "description": "Pedestrians walk along the street beneath the clock tower and minaret."
+      },
       "date": "1933",
       "description": "People stand and walk along a broad street. The Imperial Mosque and its tall minaret rise to the left, while the clock tower appears above low roofs ahead.",
       "credit": "Karl König, Austrian National Library via Wikimedia Commons · public domain attribution",
@@ -526,6 +530,12 @@
       "id": "rochester-south-wedge-in-the-rain",
       "city": "Rochester",
       "title": "South Wedge in the rain",
+      "motion": {
+        "carPassAt": 8.5,
+        "url": "assets/motion/rochester-south-wedge-vidu.mp4",
+        "description": "Two pedestrians share the sidewalk under umbrellas as cars pass in the rain.",
+        "startY": -0.60
+      },
       "date": "2020",
       "description": "Red lights reflect in wet pavement as South Avenue bends away between low shops.",
       "credit": "Andre Carrotflower via Wikimedia Commons · CC BY-SA 4.0",
