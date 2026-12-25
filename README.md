@@ -15,9 +15,11 @@ Open `demo.html` in Chrome, Edge, or Firefox. This portable build embeds the pro
 
 South Wedge uses the Vidu clip. When Car passing is selected, its loudest moment lands at 8.5 seconds on each loop. The other sounds continue on the postcard timeline.
 
+Try **Soft birdsong + Dog barking + Cicadas** for Rochester porches in the 2010s or **Waves on shore + Footsteps on gravel + Wind in trees** for the Charlotte boardwalk in the 2020s. In Dubai, try **Café terrace + Footsteps on gravel + Wind in trees** in the 2020s for a walk along the marina.
+
 The campus-city tours include Dubai Creek and the souk, Zagreb’s trams and market, Dubrovnik’s Old Town and harbor, and Rochester-area visits to RIT’s Henrietta campus, High Falls, and The Strong National Museum of Play. The international photographs show the cities around the campuses.
 
-The first three screens follow the supplied Canva layouts. Their background images were recreated from the design exports and the bundled typefaces are Dancing Script and DM Sans. The 20 tiles contain outdoor sounds. Personal choices travel with the visitor and are not historical audio from the scene. See [the photo index](data/GALLERY.md) for locations, dates and source links.
+The menus use backgrounds reconstructed from the pixel-art Canva designs. The gallery keeps the original photo and video content, and the reflection returns to the opening room. Press Start 2P and Nunito are bundled for offline use. The 20 tiles contain outdoor sounds. Personal choices travel with the visitor and are not historical audio from the scene. See [the photo index](data/GALLERY.md) for locations, dates and source links.
 
 Three ready-made listening examples using rain, birdsong, and bells are included in `examples/`.
 
@@ -125,7 +127,7 @@ Python runs YAMNet on each recording and extracts its label confidence over time
 
 For each photo in `data/manifest.json`, list the sound IDs that best describe the setting in `soundTags` and plausible background sounds in `ambientTags`. Use each ID once per photo. For example, a café entrance might have `cafe` as a direct match and `steps` as a background sound.
 
-In the selected city and period, each direct match earns three points and each background match earns one. When the visitor selects Waves on shore or Running water and photos with those tags exist, the tour stays with those water scenes. The preview keeps up to five photos scoring at least half the best score. If no tags match, the full tour is available. Rearranging the same three recordings leaves the picks unchanged.
+In the selected city and period, each direct match earns three points and each background match earns one. When the visitor selects Waves on shore or Running water and photos with those tags exist, the tour stays with those water scenes. When this pool contains street-level matches, photos marked with `"viewpoint": "overhead"` stay in **All scenes**. The preview keeps up to five photos scoring at least half the best score. If no tags match, the full tour is available. Rearranging the same three recordings leaves the picks unchanged.
 
 ### Gallery pipeline
 

@@ -5901,6 +5901,7 @@ window.HOME_CATALOG = {
     },
     {
       "id": "prishtina-bazaar",
+      "viewpoint": "overhead",
       "city": "Prishtina",
       "title": "The old bazaar",
       "date": "c. 1924",
@@ -5917,10 +5918,6 @@ window.HOME_CATALOG = {
         ],
         "depthScale": 0.55
       },
-      "image": "assets/images/archival/prishtina-bazaar.jpg",
-      "depth": "assets/images/depth/prishtina-bazaar-depth.png",
-      "width": 1024,
-      "height": 606,
       "soundTags": [
         "market"
       ],
@@ -5928,7 +5925,11 @@ window.HOME_CATALOG = {
         "hooves",
         "steps",
         "birds"
-      ]
+      ],
+      "image": "assets/images/archival/prishtina-bazaar.jpg",
+      "depth": "assets/images/depth/prishtina-bazaar-depth.png",
+      "width": 1024,
+      "height": 606
     },
     {
       "id": "prishtina-street",
@@ -7945,6 +7946,7 @@ window.HOME_CATALOG = {
     },
     {
       "id": "dubai-marina",
+      "viewpoint": "overhead",
       "city": "Dubai",
       "title": "Above Dubai Marina",
       "date": "2016",
@@ -8115,6 +8117,7 @@ window.HOME_CATALOG = {
     },
     {
       "id": "dubrovnik-old-town-at-dawn",
+      "viewpoint": "overhead",
       "city": "Dubrovnik",
       "title": "Old Town at dawn",
       "date": "2014",
@@ -8197,6 +8200,1026 @@ window.HOME_CATALOG = {
       "depth": "assets/images/depth/rochester-strong-museum-of-play-depth.webp",
       "width": 1280,
       "height": 966
+    },
+    {
+      "id": "rochester-monroe-dawn",
+      "city": "Rochester",
+      "title": "Dawn on Monroe Avenue",
+      "date": "2013",
+      "description": "The rising sun paints the sky pink behind the headlights and traffic signals on Monroe Avenue.",
+      "credit": "EastOfWest via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:MonroeAvenueDawn.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "soundTags": [
+        "car",
+        "crossing"
+      ],
+      "ambientTags": [
+        "steps",
+        "bike"
+      ],
+      "image": "assets/images/archival/rochester-monroe-dawn.webp",
+      "depth": "assets/images/depth/rochester-monroe-dawn-depth.webp",
+      "width": 1023,
+      "height": 1260
+    },
+    {
+      "id": "rochester-oxford-magnolias",
+      "city": "Rochester",
+      "title": "Magnolias on Oxford Street",
+      "date": "c. 1920",
+      "description": "A long straight avenue recedes between rows of trees, with magnolias in bloom along the median.",
+      "credit": "Oregon State University Special Collections & Archives, Arthur Peck Collection via Wikimedia Commons · No known copyright restrictions",
+      "source": "https://commons.wikimedia.org/wiki/File:Magnolia_Ave.,_Oxford_St.,_Rochester,_NY_(5168252170).jpg",
+      "soundTags": [
+        "birds",
+        "wind"
+      ],
+      "ambientTags": [
+        "steps",
+        "bike"
+      ],
+      "image": "assets/images/archival/rochester-oxford-magnolias.webp",
+      "depth": "assets/images/depth/rochester-oxford-magnolias-depth.webp",
+      "width": 1280,
+      "height": 978
+    },
+    {
+      "id": "rochester-anthony-house",
+      "city": "Rochester",
+      "title": "Susan B. Anthony House",
+      "date": "2018",
+      "description": "A brick path leads to the sheltered front steps of Susan B. Anthony’s red brick home on Madison Street.",
+      "credit": "DanielPenfield via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:SusanBAnthonyHouseRochesterNewYork.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "soundTags": [
+        "steps"
+      ],
+      "ambientTags": [
+        "birds",
+        "wind",
+        "dog"
+      ],
+      "image": "assets/images/archival/rochester-anthony-house.webp",
+      "depth": "assets/images/depth/rochester-anthony-house-depth.webp",
+      "width": 945,
+      "height": 1260
+    },
+    {
+      "id": "rochester-browncroft",
+      "city": "Rochester",
+      "title": "Spring in Browncroft",
+      "date": "2012",
+      "description": "Deep front lawns and a canopy of fresh leaves line the curve of Ramsey Park.",
+      "credit": "DanielPenfield via Wikimedia Commons · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:10-22-30RamseyParkRochesterNewYork.JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "soundTags": [
+        "birds",
+        "dog"
+      ],
+      "ambientTags": [
+        "wind",
+        "bike",
+        "kids"
+      ],
+      "image": "assets/images/archival/rochester-browncroft.webp",
+      "depth": "assets/images/depth/rochester-browncroft-depth.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "rochester-swillburg",
+      "city": "Rochester",
+      "title": "A shady block in Swillburg",
+      "date": "2012",
+      "description": "Parked cars sit in the shade of broad trees along a row of front porches.",
+      "credit": "EastOfWest via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:SwillburgStreetRochester.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "soundTags": [
+        "dog",
+        "cicadas"
+      ],
+      "ambientTags": [
+        "birds",
+        "car"
+      ],
+      "image": "assets/images/archival/rochester-swillburg.webp",
+      "depth": "assets/images/depth/rochester-swillburg-depth.webp",
+      "width": 1280,
+      "height": 630
+    },
+    {
+      "id": "rochester-park-oxford",
+      "city": "Rochester",
+      "title": "Crossing Park at Oxford",
+      "date": "2012",
+      "description": "A low flower bed divides the tree-lined street just beyond the traffic lights.",
+      "credit": "EastOfWest via Wikimedia Commons · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Park_and_Oxford_Intersection.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "soundTags": [
+        "bike",
+        "crossing"
+      ],
+      "ambientTags": [
+        "car",
+        "steps"
+      ],
+      "image": "assets/images/archival/rochester-park-oxford.webp",
+      "depth": "assets/images/depth/rochester-park-oxford-depth.webp",
+      "width": 1280,
+      "height": 687
+    },
+    {
+      "id": "rochester-park-avenue-snow",
+      "city": "Rochester",
+      "title": "Snow between porches",
+      "date": "2013",
+      "description": "A narrow path in the snow runs between a yellow house and a green one on Park Avenue.",
+      "credit": "Jordan Hughes via Wikimedia Commons · CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Rochouse_wintercolours_(8458281227).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "soundTags": [
+        "steps",
+        "wind"
+      ],
+      "ambientTags": [
+        "dog"
+      ],
+      "image": "assets/images/archival/rochester-park-avenue-snow.webp",
+      "depth": "assets/images/depth/rochester-park-avenue-snow-depth.webp",
+      "width": 1280,
+      "height": 696
+    },
+    {
+      "id": "rochester-glasgow",
+      "city": "Rochester",
+      "title": "Following Glasgow Street",
+      "date": "2019",
+      "description": "A pavement runs past stoops and railings toward a yellow roundabout sign in Corn Hill.",
+      "credit": "Andre Carrotflower via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Corn_Hill,_Rochester_-_20190914_-_05.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "soundTags": [
+        "steps",
+        "bike"
+      ],
+      "ambientTags": [
+        "birds",
+        "dog",
+        "car"
+      ],
+      "image": "assets/images/archival/rochester-glasgow.webp",
+      "depth": "assets/images/depth/rochester-glasgow-depth.webp",
+      "width": 1280,
+      "height": 725
+    },
+    {
+      "id": "rochester-atkinson-houses",
+      "city": "Rochester",
+      "title": "Neighbors on Atkinson Street",
+      "date": "2019",
+      "description": "Leafy branches shade a pair of neighboring houses with deep porches in Corn Hill.",
+      "credit": "Andre Carrotflower via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Corn_Hill,_Rochester_-_20190914_-_11.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "soundTags": [
+        "birds",
+        "cicadas"
+      ],
+      "ambientTags": [
+        "dog",
+        "wind"
+      ],
+      "image": "assets/images/archival/rochester-atkinson-houses.webp",
+      "depth": "assets/images/depth/rochester-atkinson-houses-depth.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "rochester-river-street",
+      "city": "Rochester",
+      "title": "The shops on River Street",
+      "date": "2018",
+      "description": "Brick shopfronts in Charlotte stand just beyond a low wooden fence.",
+      "credit": "DanielPenfield via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:NorthRiverStreetCharlotte.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "soundTags": [
+        "car"
+      ],
+      "ambientTags": [
+        "steps",
+        "bike"
+      ],
+      "image": "assets/images/archival/rochester-river-street.webp",
+      "depth": "assets/images/depth/rochester-river-street-depth.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "rochester-charlotte-boardwalk",
+      "city": "Rochester",
+      "title": "The boardwalk at Charlotte",
+      "date": "2020",
+      "description": "A wooden boardwalk leads past a lakeside gazebo, with the sandy shore on the right.",
+      "credit": "Andre Carrotflower via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ontario_Beach_Park,_Rochester,_New_York_-_20201018_-_04.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "soundTags": [
+        "waves",
+        "steps"
+      ],
+      "ambientTags": [
+        "wind",
+        "birds"
+      ],
+      "image": "assets/images/archival/rochester-charlotte-boardwalk.webp",
+      "depth": "assets/images/depth/rochester-charlotte-boardwalk-depth.webp",
+      "width": 1280,
+      "height": 768
+    },
+    {
+      "id": "rochester-gazebo",
+      "city": "Rochester",
+      "title": "Autumn beside the lake",
+      "date": "2020",
+      "description": "A picnic grill and lakeside gazebo sit under a canopy of yellow leaves at Ontario Beach Park.",
+      "credit": "Andre Carrotflower via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ontario_Beach_Park,_Rochester,_New_York_-_20201018_-_05.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "soundTags": [
+        "wind",
+        "birds"
+      ],
+      "ambientTags": [
+        "waves",
+        "kids"
+      ],
+      "image": "assets/images/archival/rochester-gazebo.webp",
+      "depth": "assets/images/depth/rochester-gazebo-depth.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "dubai-karama-homes",
+      "city": "Dubai",
+      "title": "The bend on 35th Street",
+      "date": "2009",
+      "description": "A curved curb leads into a long street of low-rise buildings and balconies in Al Karama.",
+      "credit": "shanhitex via Wikimedia Commons · CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:35th_street_-_panoramio.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "soundTags": [
+        "car",
+        "steps"
+      ],
+      "ambientTags": [
+        "bike",
+        "wind"
+      ],
+      "image": "assets/images/archival/dubai-karama-homes.webp",
+      "depth": "assets/images/depth/dubai-karama-homes-depth.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "dubai-al-kifaf",
+      "city": "Dubai",
+      "title": "Tables on the sidewalk",
+      "date": "2021",
+      "description": "Red chairs and tables sit beneath a striped awning as a bus passes on the street in Al Karama.",
+      "credit": "Dennis Sylvester Hurd via Wikimedia Commons · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Al_Kifaf_Bldg_Street_Today.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "soundTags": [
+        "cafe",
+        "crossing"
+      ],
+      "ambientTags": [
+        "car",
+        "steps"
+      ],
+      "image": "assets/images/archival/dubai-al-kifaf.webp",
+      "depth": "assets/images/depth/dubai-al-kifaf-depth.webp",
+      "width": 1280,
+      "height": 719
+    },
+    {
+      "id": "dubai-karama-park",
+      "city": "Dubai",
+      "title": "A bench in Karama Park",
+      "date": "2021",
+      "description": "Low hedges and the branches of a spreading tree shade a park bench beside the path.",
+      "credit": "Dennis Sylvester Hurd via Wikimedia Commons · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:I_Think_Karama_Park_was_a_Parking_Lot.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "soundTags": [
+        "birds",
+        "kids"
+      ],
+      "ambientTags": [
+        "wind",
+        "steps",
+        "bike"
+      ],
+      "image": "assets/images/archival/dubai-karama-park.webp",
+      "depth": "assets/images/depth/dubai-karama-park-depth.webp",
+      "width": 1280,
+      "height": 719
+    },
+    {
+      "id": "dubai-park-tables",
+      "city": "Dubai",
+      "title": "Tables by the park",
+      "date": "2015",
+      "description": "Empty tables face a strip of lawn along the footpath at Jumeirah Lake Towers Park.",
+      "credit": "1000heads via Wikimedia Commons · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jumeirah_Lake_Towers_Park.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "soundTags": [
+        "cafe"
+      ],
+      "ambientTags": [
+        "steps",
+        "kids",
+        "birds"
+      ],
+      "image": "assets/images/archival/dubai-park-tables.webp",
+      "depth": "assets/images/depth/dubai-park-tables-depth.webp",
+      "width": 1260,
+      "height": 1260
+    },
+    {
+      "id": "dubai-fifty-b",
+      "city": "Dubai",
+      "title": "Shop signs on 50 B Street",
+      "date": "2010",
+      "description": "Colorful signs project over the shops on a narrow road lined with parked cars.",
+      "credit": "Jorge Láscar via Wikimedia Commons · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:50_B_Street,_Dubai_in_2010_(4607672409).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "soundTags": [
+        "crossing",
+        "market"
+      ],
+      "ambientTags": [
+        "car",
+        "steps"
+      ],
+      "image": "assets/images/archival/dubai-fifty-b.webp",
+      "depth": "assets/images/depth/dubai-fifty-b-depth.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "dubai-karama",
+      "city": "Dubai",
+      "title": "A corner in Al Karama",
+      "date": "2021",
+      "description": "Palm trees line a broad intersection in front of apartment blocks near the central post office.",
+      "credit": "Vicharam via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Al_Karama_dubai_street.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "soundTags": [
+        "car",
+        "crossing"
+      ],
+      "ambientTags": [
+        "bike",
+        "wind"
+      ],
+      "image": "assets/images/archival/dubai-karama.webp",
+      "depth": "assets/images/depth/dubai-karama-depth.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "dubai-deira-morning",
+      "city": "Dubai",
+      "title": "Morning in Deira",
+      "date": "2016",
+      "description": "A cyclist crosses a quiet intersection between rounded apartment buildings in the morning light.",
+      "credit": "StanislavHills via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Deira_area.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "soundTags": [
+        "bike"
+      ],
+      "ambientTags": [
+        "car",
+        "steps"
+      ],
+      "image": "assets/images/archival/dubai-deira-morning.webp",
+      "depth": "assets/images/depth/dubai-deira-morning-depth.webp",
+      "width": 1260,
+      "height": 1260
+    },
+    {
+      "id": "dubai-souk-evening",
+      "city": "Dubai",
+      "title": "Evening in the souk",
+      "date": "2018",
+      "description": "Late light spills between the shop roofs onto a paved lane where people walk past empty carts.",
+      "credit": "Vpin Babu via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Evening_at_Creek_Dubai.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "soundTags": [
+        "steps",
+        "market"
+      ],
+      "ambientTags": [
+        "cafe"
+      ],
+      "image": "assets/images/archival/dubai-souk-evening.webp",
+      "depth": "assets/images/depth/dubai-souk-evening-depth.webp",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "id": "dubai-sabka",
+      "city": "Dubai",
+      "title": "Shop lights on Sabka Street",
+      "date": "2015",
+      "description": "Red and gold reflections stretch across the dark road outside a line of brightly lit shops.",
+      "credit": "Ijas muhammod via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sabka_street.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "soundTags": [
+        "rain",
+        "car"
+      ],
+      "ambientTags": [
+        "crossing",
+        "thunder"
+      ],
+      "image": "assets/images/archival/dubai-sabka.webp",
+      "depth": "assets/images/depth/dubai-sabka-depth.webp",
+      "width": 1280,
+      "height": 972
+    },
+    {
+      "id": "dubai-wind-towers",
+      "city": "Dubai",
+      "title": "Under the wind towers",
+      "date": "2012",
+      "description": "Pedestrians walk between shaded shopfronts toward the wind towers of Bur Dubai.",
+      "credit": "Vladimir Yaitskiy via Wikimedia Commons · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bur_Dubai_streets_-_panoramio_(1).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "soundTags": [
+        "steps"
+      ],
+      "ambientTags": [
+        "market",
+        "wind"
+      ],
+      "image": "assets/images/archival/dubai-wind-towers.webp",
+      "depth": "assets/images/depth/dubai-wind-towers-depth.webp",
+      "width": 1280,
+      "height": 850
+    },
+    {
+      "id": "dubai-textile-lane",
+      "city": "Dubai",
+      "title": "The textile stalls at dusk",
+      "date": "2018",
+      "description": "Lit shop doors and bright patterned fabrics flank a narrow lane beneath a blue evening sky.",
+      "credit": "Iwona Rege via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Deira_Old_Souq.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "soundTags": [
+        "market",
+        "steps"
+      ],
+      "ambientTags": [
+        "cafe"
+      ],
+      "image": "assets/images/archival/dubai-textile-lane.webp",
+      "depth": "assets/images/depth/dubai-textile-lane-depth.webp",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "id": "dubai-creek-house",
+      "city": "Dubai",
+      "title": "A doorstep on Dubai Creek",
+      "date": "2018",
+      "description": "Branches hang over the water beside an old house as lights glimmer across the creek.",
+      "credit": "Iwona Rege via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Old_Houses_on_the_Creek.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "soundTags": [
+        "waves"
+      ],
+      "ambientTags": [
+        "wind",
+        "steps"
+      ],
+      "image": "assets/images/archival/dubai-creek-house.webp",
+      "depth": "assets/images/depth/dubai-creek-house-depth.webp",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "id": "dubai-tea-house",
+      "city": "Dubai",
+      "title": "Outside the Arabian Tea House",
+      "date": "2023",
+      "description": "White chairs and blue benches sit under strings of lights beside a wind tower in Al Fahidi.",
+      "credit": "Saaremees via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Arabian_Tea_House-Dubai_UAE-Andres_Larin.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "soundTags": [
+        "cafe"
+      ],
+      "ambientTags": [
+        "steps",
+        "birds"
+      ],
+      "image": "assets/images/archival/dubai-tea-house.webp",
+      "depth": "assets/images/depth/dubai-tea-house-depth.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "dubai-gulls",
+      "city": "Dubai",
+      "title": "Gulls at sunset",
+      "date": "2021",
+      "description": "Gulls wheel over people gathered at the water’s edge as the low sun lights the beach.",
+      "credit": "Maitham Al Anbari via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Birds,_humans_and_sunset.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "soundTags": [
+        "birds",
+        "waves"
+      ],
+      "ambientTags": [
+        "wind",
+        "kids"
+      ],
+      "image": "assets/images/archival/dubai-gulls.webp",
+      "depth": "assets/images/depth/dubai-gulls-depth.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "dubai-jumeirah-path",
+      "city": "Dubai",
+      "title": "The path along Jumeirah Beach",
+      "date": "2022",
+      "description": "A straight path separates pale sand and the water from a line of palms and beachfront buildings.",
+      "credit": "Renek78 via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jumeirah_Beach_in_March_2022_02.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "soundTags": [
+        "bike",
+        "steps"
+      ],
+      "ambientTags": [
+        "waves",
+        "wind"
+      ],
+      "image": "assets/images/archival/dubai-jumeirah-path.webp",
+      "depth": "assets/images/depth/dubai-jumeirah-path-depth.webp",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "dubai-fish-village",
+      "city": "Dubai",
+      "title": "Boats at Jumeirah Fishing Village",
+      "date": "2016",
+      "description": "Small boats rest along a dock below a wind tower as the sky turns peach.",
+      "credit": "Phil6007 via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sunset_of_Jumeirah_Fish_Village.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "soundTags": [
+        "waves"
+      ],
+      "ambientTags": [
+        "birds",
+        "wind"
+      ],
+      "image": "assets/images/archival/dubai-fish-village.webp",
+      "depth": "assets/images/depth/dubai-fish-village-depth.webp",
+      "width": 1280,
+      "height": 915
+    },
+    {
+      "id": "dubai-promenade",
+      "city": "Dubai",
+      "title": "Marina Promenade at night",
+      "date": "2020",
+      "description": "A railing follows the curve of the walkway beside the illuminated towers of Dubai Marina.",
+      "credit": "Sergio Boscaino via Wikimedia Commons · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Marina_Promenade_-_Dubai_Marina_(49488384291).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "soundTags": [
+        "steps",
+        "cafe"
+      ],
+      "ambientTags": [
+        "wind",
+        "waves"
+      ],
+      "image": "assets/images/archival/dubai-promenade.webp",
+      "depth": "assets/images/depth/dubai-promenade-depth.webp",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "id": "dubai-pier-seven",
+      "city": "Dubai",
+      "title": "On the path by Pier 7",
+      "date": "2018",
+      "description": "A white railing separates the sunlit walkway from a row of boats moored in Dubai Marina.",
+      "credit": "Ankur Panchbudhe via Wikimedia Commons · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pier_7_at_Dubai_Marina_-_45004887275.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "soundTags": [
+        "steps"
+      ],
+      "ambientTags": [
+        "waves",
+        "wind"
+      ],
+      "image": "assets/images/archival/dubai-pier-seven.webp",
+      "depth": "assets/images/depth/dubai-pier-seven-depth.webp",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "id": "dubai-hammock",
+      "city": "Dubai",
+      "title": "A hammock at JBR Beach",
+      "date": "2023",
+      "description": "A hammock hangs between two rough posts on the sand with swimmers and a distant observation wheel beyond.",
+      "credit": "Saaremees via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:JBR_Beach_2-Dubai_UAE-Andres_Larin.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "soundTags": [
+        "waves",
+        "kids"
+      ],
+      "ambientTags": [
+        "wind"
+      ],
+      "image": "assets/images/archival/dubai-hammock.webp",
+      "depth": "assets/images/depth/dubai-hammock-depth.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "zagreb-early-morning",
+      "city": "Zagreb",
+      "title": "Before the cafés open",
+      "date": "2010",
+      "description": "Outdoor tables stand empty along Tkalčićeva Street in the early morning light.",
+      "credit": "stelios84 via Wikimedia Commons · CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Early_morning_in_the_Tkal%C4%8Di%C4%87eva_Street.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "soundTags": [
+        "cafe",
+        "birds"
+      ],
+      "ambientTags": [
+        "steps"
+      ],
+      "image": "assets/images/archival/zagreb-early-morning.webp",
+      "depth": "assets/images/depth/zagreb-early-morning-depth.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "zagreb-terraces",
+      "city": "Zagreb",
+      "title": "Under yellow awnings",
+      "date": "2022",
+      "description": "Bright awnings shade rows of outdoor tables along a sunny pedestrian street.",
+      "credit": "Sharon Hahn Darlin via Wikimedia Commons · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Zagreb,_Croatia_July_2022_-_Outside_seating.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "soundTags": [
+        "cafe",
+        "steps"
+      ],
+      "ambientTags": [
+        "kids"
+      ],
+      "image": "assets/images/archival/zagreb-terraces.webp",
+      "depth": "assets/images/depth/zagreb-terraces-depth.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "zagreb-vlaska",
+      "city": "Zagreb",
+      "title": "A bend in Stara Vlaška",
+      "date": "2011",
+      "description": "A narrow road curves between old shopfronts and a row of apartment buildings.",
+      "credit": "Robert Majetic via Wikimedia Commons · CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Stara_Vla%C5%A1ka_Street.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "soundTags": [
+        "car"
+      ],
+      "ambientTags": [
+        "steps",
+        "bike",
+        "rain"
+      ],
+      "image": "assets/images/archival/zagreb-vlaska.webp",
+      "depth": "assets/images/depth/zagreb-vlaska-depth.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "dubrovnik-laundry",
+      "city": "Dubrovnik",
+      "title": "Laundry above the lane",
+      "date": "2009",
+      "description": "Plants line a narrow stone passage beneath laundry hanging between the houses.",
+      "credit": "radioedit via Wikimedia Commons · CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Laundry_dries_in_a_small_alley_in_Dubrovnik.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "soundTags": [
+        "steps",
+        "wind"
+      ],
+      "ambientTags": [
+        "birds"
+      ],
+      "image": "assets/images/archival/dubrovnik-laundry.webp",
+      "depth": "assets/images/depth/dubrovnik-laundry-depth.webp",
+      "width": 945,
+      "height": 1260
+    },
+    {
+      "id": "dubrovnik-stone-lane",
+      "city": "Dubrovnik",
+      "title": "A stone lane in 1970",
+      "date": "1970",
+      "description": "A black-and-white photograph looks along a stone lane past doorways and pedestrians in the old town.",
+      "credit": "Janina Glanc (1920-2004) via Wikimedia Commons · CC BY 3.0 PL",
+      "source": "https://commons.wikimedia.org/wiki/File:Street_in_Dubrovnik_1970.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/",
+      "soundTags": [
+        "steps"
+      ],
+      "ambientTags": [
+        "bells"
+      ],
+      "image": "assets/images/archival/dubrovnik-stone-lane.webp",
+      "depth": "assets/images/depth/dubrovnik-stone-lane-depth.webp",
+      "width": 872,
+      "height": 1260
+    },
+    {
+      "id": "dubrovnik-awning",
+      "city": "Dubrovnik",
+      "title": "Off the Stradun",
+      "date": "2016",
+      "description": "A white awning shades a doorway where a narrow side street meets the stone paving of the Stradun.",
+      "credit": "Richard Mortel via Wikimedia Commons · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Along_Stradun_in_Dubrovnik_(9)_(29417249354).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "soundTags": [
+        "steps",
+        "cafe"
+      ],
+      "ambientTags": [
+        "bells"
+      ],
+      "image": "assets/images/archival/dubrovnik-awning.webp",
+      "depth": "assets/images/depth/dubrovnik-awning-depth.webp",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "id": "toronto-kew-beach",
+      "city": "Toronto",
+      "title": "Kew Beach from the sidewalk",
+      "date": "1918",
+      "description": "In this black-and-white view, people gather on the boardwalk and sit under parasols beside Lake Ontario.",
+      "credit": "John Boyd, City of Toronto Archives, Series 393, Item 15098 via Wikimedia Commons · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kew_Beach_from_sidewalk_in_1918.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "soundTags": [
+        "waves",
+        "steps"
+      ],
+      "ambientTags": [
+        "kids",
+        "wind"
+      ],
+      "image": "assets/images/archival/toronto-kew-beach.webp",
+      "depth": "assets/images/depth/toronto-kew-beach-depth.webp",
+      "width": 1280,
+      "height": 917
+    },
+    {
+      "id": "toronto-beaches-bike-path",
+      "city": "Toronto",
+      "title": "The path beside the porches",
+      "date": "2008",
+      "description": "A bike path and boardwalk pass a row of homes with shaded porches behind a white fence.",
+      "credit": "Linda N. via Wikimedia Commons · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Beaches_boardwalk_and_bike_path_(2481690050).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "soundTags": [
+        "bike",
+        "steps"
+      ],
+      "ambientTags": [
+        "dog",
+        "birds",
+        "wind"
+      ],
+      "image": "assets/images/archival/toronto-beaches-bike-path.webp",
+      "depth": "assets/images/depth/toronto-beaches-bike-path-depth.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "toronto-harbourfront",
+      "city": "Toronto",
+      "title": "Along the Harbourfront",
+      "date": "2011",
+      "description": "The boards of the waterfront walkway lead toward distant buildings, with Lake Ontario on the right.",
+      "credit": "Dmitry Rozhkov via Wikimedia Commons · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Toronto_Harbourfront_Boardwalk_-_panoramio.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "soundTags": [
+        "steps"
+      ],
+      "ambientTags": [
+        "waves",
+        "wind",
+        "cafe"
+      ],
+      "image": "assets/images/archival/toronto-harbourfront.webp",
+      "depth": "assets/images/depth/toronto-harbourfront-depth.webp",
+      "width": 1280,
+      "height": 854
+    },
+    {
+      "id": "toronto-woodbine",
+      "city": "Toronto",
+      "title": "Woodbine Beach after rain",
+      "date": "2009",
+      "description": "A bright orange band of sunset fades to blue above the rocks at the edge of Lake Ontario.",
+      "credit": "Benson Kua via Wikimedia Commons · CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Blue-pink-orange_sky_at_sunset,_Woodbine_Beach,_Toronto,_Canada.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "soundTags": [
+        "waves",
+        "wind"
+      ],
+      "ambientTags": [
+        "thunder",
+        "birds"
+      ],
+      "image": "assets/images/archival/toronto-woodbine.webp",
+      "depth": "assets/images/depth/toronto-woodbine-depth.webp",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "id": "toronto-beaches-garden",
+      "city": "Toronto",
+      "title": "Steps to a flower garden",
+      "date": "2002",
+      "description": "Front steps rise through dense flowers to a shaded porch in the Beaches neighborhood.",
+      "credit": "David Wilson via Wikimedia Commons · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20020615_14_the_Beaches,_Toronto,_ON_(8409031567).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "soundTags": [
+        "birds",
+        "cicadas"
+      ],
+      "ambientTags": [
+        "steps",
+        "dog"
+      ],
+      "image": "assets/images/archival/toronto-beaches-garden.webp",
+      "depth": "assets/images/depth/toronto-beaches-garden-depth.webp",
+      "width": 1280,
+      "height": 851
+    },
+    {
+      "id": "toronto-beaches-porches",
+      "city": "Toronto",
+      "title": "Porches in the Beaches",
+      "date": "2010",
+      "description": "A Canadian flag hangs beside a row of porches under a sunlit canopy of leaves.",
+      "credit": "Josh Evnin via Wikimedia Commons · CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Beaches_Houses_Toronto_2010_(1).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "soundTags": [
+        "wind",
+        "birds"
+      ],
+      "ambientTags": [
+        "dog",
+        "steps"
+      ],
+      "image": "assets/images/archival/toronto-beaches-porches.webp",
+      "depth": "assets/images/depth/toronto-beaches-porches-depth.webp",
+      "width": 1280,
+      "height": 850
+    },
+    {
+      "id": "toronto-berkeley",
+      "city": "Toronto",
+      "title": "A walk down Berkeley Street",
+      "date": "2013",
+      "description": "Two people walk down a shady sidewalk beside parked cars and a row of historic homes.",
+      "credit": "OldYorkGuy via Wikimedia Commons · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Block_of_historic_row_houses_on_Berkeley,_between_King_and_Adelaide,_2013_08_17_(3).JPG_-_panoramio.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "soundTags": [
+        "steps",
+        "dog"
+      ],
+      "ambientTags": [
+        "car",
+        "birds"
+      ],
+      "image": "assets/images/archival/toronto-berkeley.webp",
+      "depth": "assets/images/depth/toronto-berkeley-depth.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "buffalo-columbus",
+      "city": "Buffalo",
+      "title": "Columbus Parkway",
+      "date": "2020",
+      "description": "Front steps and small lawns line a wide residential street with bare trees on both sides.",
+      "credit": "Andre Carrotflower via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Columbus_Parkway,_Prospect_Hill_Historic_District,_Buffalo,_New_York_-_20200407.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "soundTags": [
+        "dog",
+        "bike"
+      ],
+      "ambientTags": [
+        "steps",
+        "car"
+      ],
+      "image": "assets/images/archival/buffalo-columbus.webp",
+      "depth": "assets/images/depth/buffalo-columbus-depth.webp",
+      "width": 1280,
+      "height": 626
+    },
+    {
+      "id": "buffalo-maryland-night",
+      "city": "Buffalo",
+      "title": "Snow under the streetlights",
+      "date": "2020",
+      "description": "A streetlamp lights the fresh snow and tire tracks on Maryland Street after dark.",
+      "credit": "Andre Carrotflower via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Snowy_night_on_Maryland_Street,_Buffalo,_New_York_-_20200201.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "soundTags": [
+        "car",
+        "wind"
+      ],
+      "ambientTags": [
+        "steps"
+      ],
+      "image": "assets/images/archival/buffalo-maryland-night.webp",
+      "depth": "assets/images/depth/buffalo-maryland-night-depth.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "buffalo-bidwell",
+      "city": "Buffalo",
+      "title": "A spring day on Bidwell Parkway",
+      "date": "2020",
+      "description": "A path cuts through a grassy strip between houses and tall trees on a sunny afternoon.",
+      "credit": "Andre Carrotflower via Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bidwell_Parkway,_Buffalo,_New_York_-_20200516.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "soundTags": [
+        "birds",
+        "bike"
+      ],
+      "ambientTags": [
+        "dog",
+        "kids",
+        "wind"
+      ],
+      "image": "assets/images/archival/buffalo-bidwell.webp",
+      "depth": "assets/images/depth/buffalo-bidwell-depth.webp",
+      "width": 1280,
+      "height": 960
     }
   ],
   "audioModel": "YAMNet",

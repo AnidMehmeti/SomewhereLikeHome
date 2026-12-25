@@ -12,45 +12,44 @@
   <main>
     <section id="home" class="experience-screen home-screen" aria-labelledby="home-title">
       <div class="experience-stage home-stage">
-        <h1 id="home-title" class="script-title home-title" tabindex="-1">Somewhere<br>Like Home</h1>
+        <h1 id="home-title" class="pixel-title home-title" tabindex="-1">Somewhere<br>Like Home</h1>
         <p id="home-status" role="status"></p>
-        <button id="begin" class="pill-button teal home-begin" type="button">Begin</button>
+        <button id="begin" class="menu-button teal home-begin" type="button">Begin</button>
       </div>
     </section>
 
     <section id="sounds" class="experience-screen sound-screen" aria-labelledby="sounds-title" hidden>
       <div class="experience-stage sounds-stage">
-        <h1 id="sounds-title" class="script-title sounds-title" tabindex="-1">Three sounds of home</h1>
-        <button id="sounds-back" class="flow-back" type="button">Back</button>
+        <h1 id="sounds-title" class="pixel-title sounds-title" tabindex="-1">Three sounds of home</h1>
+        <button id="sounds-back" class="menu-button" type="button"><span class="back-icon" aria-hidden="true"></span>Back</button>
         <div id="sound-grid" class="canva-sound-grid" aria-label="Sound library" aria-describedby="sound-instructions"></div>
-        <button id="rearrange" class="pill-button amber rearrange-button" type="button" disabled>Rearrange</button>
-        <button id="select-sound" class="pill-button amber select-sound-button" type="button" disabled>Select</button>
+        <button id="rearrange" class="menu-button amber rearrange-button" type="button" disabled>Rearrange</button>
+        <button id="select-sound" class="menu-button amber select-sound-button" type="button" disabled>Select</button>
         <div class="sound-readout">
           <p id="selection-count" class="selection-count" aria-live="polite">0 of 3</p>
-          <p id="sound-instructions" class="sound-instructions">Listen to a sound, then select it.</p>
-          <p id="mix-status" class="sound-status" role="status"></p>
-          <div class="sound-extra-controls"><button id="sound-play" type="button" hidden>Pause</button><button id="mix-details" type="button" hidden>Mix details</button><button id="audio-settings" type="button">Audio settings</button></div>
-          <button id="more-sounds" type="button" class="sound-extra-button" hidden>More sounds</button>
+          <div class="sound-notes">
+            <p id="sound-instructions" class="sound-instructions">Listen to a sound, then select it.</p>
+            <p id="mix-status" class="sound-status" role="status"></p>
+            <div class="sound-extra-controls"><button id="sound-play" type="button" hidden>Pause</button><button id="mix-details" type="button" hidden>Mix details</button><button id="audio-settings" type="button">Audio settings</button></div>
+            <button id="more-sounds" type="button" class="sound-extra-button" hidden>More sounds</button>
+          </div>
         </div>
-        <button id="continue-city" class="pill-button teal sound-continue" type="button" disabled>Continue</button>
+        <button id="continue-city" class="menu-button teal sound-continue" type="button" disabled>Continue</button>
       </div>
     </section>
 
     <section id="places" class="experience-screen city-screen" aria-label="Choose a city and era" hidden>
       <div class="experience-stage city-stage">
         <h1 class="sr-only" id="places-title" tabindex="-1">Choose a city and era</h1>
-        <button id="places-back" class="flow-back" type="button">Change sounds</button>
-        <button id="places-play" class="flow-back flow-audio" type="button">Pause postcard</button>
-        <button id="browse-campus-cities" class="campus-entry" type="button" aria-haspopup="dialog">
+        <button id="places-back" class="menu-button" type="button">Change sounds</button>
+        <button id="places-play" class="menu-button" type="button">Pause postcard</button>
+        <button id="browse-campus-cities" class="menu-button" type="button" aria-haspopup="dialog">
           <span class="campus-entry-icon" aria-hidden="true"></span>RIT campus cities
         </button>
-        <div class="city-choice"><button id="previous-city" type="button" class="circle-button city-arrow" aria-label="Previous city"><span class="chevron left"></span></button><div id="chosen-city" class="script-title city-name" aria-live="polite">Rochester</div><button id="next-city" type="button" class="circle-button city-arrow" aria-label="Next city"><span class="chevron right"></span></button></div>
+        <div class="city-choice"><button id="previous-city" type="button" class="circle-button city-arrow" aria-label="Previous city"><span class="chevron left"></span></button><div id="chosen-city" class="pixel-title city-name" aria-live="polite">Rochester</div><button id="next-city" type="button" class="circle-button city-arrow" aria-label="Next city"><span class="chevron right"></span></button></div>
         <div class="era-choice"><button id="previous-era" type="button" class="circle-button era-arrow" aria-label="Previous era"><span class="chevron left"></span></button><div id="chosen-era" class="era-name" aria-live="polite">All eras</div><button id="next-era" type="button" class="circle-button era-arrow" aria-label="Next era"><span class="chevron right"></span></button></div>
-        <div class="tour-choice">
-          <span id="era-availability" aria-live="polite"></span>
-          <button id="preview-tour" type="button" aria-haspopup="dialog">Preview</button>
-        </div>
-        <button id="continue-gallery" class="pill-button teal city-continue" type="button">Continue</button>
+        <button id="preview-tour" class="menu-button" type="button" aria-haspopup="dialog">Preview</button>
+        <button id="continue-gallery" class="menu-button teal city-continue" type="button">Continue</button>
       </div>
     </section>
 
@@ -71,12 +70,12 @@
       <div class="gallery-caption">
         <div class="scene-heading" aria-live="polite" aria-atomic="true">
           <p><span id="scene-city"></span> &middot; <span id="scene-date"></span></p>
-          <h1 class="script-title" id="scene-title"></h1>
+          <h1 class="pixel-title" id="scene-title"></h1>
         </div>
         <div class="tour-tools">
           <button id="toggle-motion" class="gallery-button" type="button" hidden>Show motion</button>
           <button id="gallery-stage-play" class="gallery-button" type="button">Pause</button>
-          <button id="next-scene" class="gallery-button" type="button">Next</button>
+          <button id="next-scene" class="gallery-button teal" type="button">Next</button>
         </div>
       </div>
       <aside class="scene-info dark-dialog" id="scene-info" aria-label="Scene details and controls" hidden>
@@ -116,12 +115,12 @@
     <section id="reflection-page" class="reflection-page" aria-labelledby="reflection-title" hidden>
       <button id="return-gallery" class="gallery-button" type="button"><span class="back-icon" aria-hidden="true"></span>Gallery</button>
       <form id="reflection-form">
-        <h1 id="reflection-title" class="script-title" tabindex="-1">What felt like home?</h1>
+        <h1 id="reflection-title" class="pixel-title" tabindex="-1">What felt<br>like home?</h1>
         <label for="reflection">Leave a reflection if you like. It saves only on this device.</label>
         <textarea id="reflection" rows="4" placeholder="A sound, a detail, a memory…" autocomplete="off"></textarea>
         <p id="reflection-status" role="status"></p>
         <div class="reflection-actions">
-          <button id="save-reflection" type="submit" class="gallery-button" disabled>Save &amp; finish</button>
+          <button id="save-reflection" type="submit" class="gallery-button teal" disabled>Save &amp; finish</button>
           <button id="skip-reflection" type="button" class="gallery-button">Skip</button>
         </div>
       </form>
@@ -129,8 +128,8 @@
   </main>
   <dialog id="mix-dialog" class="dark-dialog"><div class="dialog-title"><h2>Your sound postcard</h2><button id="close-mix" class="outline-button" type="button">Close</button></div><div id="mix-result" class="mix-result"><div class="mix-heading"><h3>30-second soundscape</h3><span class="mix-mode" id="mix-mode"></span></div><div id="mix-variants" class="mix-variants" aria-label="Sound postcard arrangements"></div><p id="variant-description" class="variant-description"></p><div id="timeline" class="timeline" aria-label="Arrangement of selected sounds"></div><div class="time-labels" aria-hidden="true"><span>0:00</span><span>0:15</span><span>0:30</span></div><div class="mix-controls"><button id="play-mix" class="outline-button" type="button">Play postcard</button><button id="download-mix" class="text-button" type="button">Save WAV</button></div></div></dialog>
   <dialog id="audio-dialog" class="dark-dialog"><div class="dialog-title"><h2>Audio settings</h2><button id="close-audio" class="outline-button" type="button">Close</button></div><div class="audio-options"><label for="volume">Volume</label><input id="volume" type="range" min="0" max="100" value="55"><button id="mute" class="outline-button" aria-pressed="false">Mute</button><button id="sound-credits" class="text-button">Sources & method</button></div></dialog>
-  <dialog id="extra-sounds-dialog" class="dark-dialog"><div class="dialog-title"><h2>More sounds</h2><button id="close-extra-sounds" class="outline-button" type="button">Close</button></div><div id="extra-sound-grid" class="extra-sound-grid"></div><button id="extra-select" class="pill-button amber" type="button" disabled>Select</button></dialog>
-  <dialog id="credits-dialog"><div class="dialog-title"><h2>Sources & method</h2><button id="close-credits" class="outline-button" aria-label="Close sources">Close</button></div><div id="credits-content"></div></dialog>
+  <dialog id="extra-sounds-dialog" class="dark-dialog"><div class="dialog-title"><h2>More sounds</h2><button id="close-extra-sounds" class="outline-button" type="button">Close</button></div><div id="extra-sound-grid" class="extra-sound-grid"></div><button id="extra-select" class="menu-button amber" type="button" disabled>Select</button></dialog>
+  <dialog id="credits-dialog" class="dark-dialog"><div class="dialog-title"><h2>Sources & method</h2><button id="close-credits" class="outline-button" aria-label="Close sources">Close</button></div><div id="credits-content"></div></dialog>
   <dialog id="campus-cities-dialog" class="dark-dialog campus-dialog" aria-labelledby="campus-cities-title" aria-describedby="campus-cities-intro">
     <div class="dialog-title">
       <div>
@@ -147,11 +146,12 @@
       <h2 id="preview-title"></h2>
       <button class="outline-button" id="close-preview" type="button">Close</button>
     </div>
+    <p id="era-availability"></p>
     <div id="preview-columns"></div>
     <div class="preview-actions">
       <button id="compare-sounds" class="outline-button" type="button">Try other sounds</button>
       <button id="preview-all" class="outline-button" type="button">All scenes</button>
-      <button id="preview-start" class="gallery-button" type="button">Start tour</button>
+      <button id="preview-start" class="gallery-button teal" type="button">Start tour</button>
     </div>
   </dialog>
   <noscript>This demonstration requires JavaScript for audio playback and interactive photography.</noscript>

@@ -16,9 +16,9 @@
   const campusCities = [
     ['Rochester', 'New York, USA', 'rochester-rit-eastman-quad'],
     ['Prishtina', 'Kosovo', 'prishtina-back-at-the-clock-tower'],
-    ['Dubai', 'United Arab Emirates', 'dubai-marina'],
+    ['Dubai', 'United Arab Emirates', 'dubai-promenade'],
     ['Zagreb', 'Croatia', 'zagreb-tram-at-jelacic-square'],
-    ['Dubrovnik', 'Croatia', 'dubrovnik-old-town-at-dawn'],
+    ['Dubrovnik', 'Croatia', 'dubrovnik-awning'],
   ];
   const eras = () => [...library.get(cities[cityIndex]).keys()];
   const selectedTour = () => library.get(cities[cityIndex]).get(eras()[eraIndex]);
@@ -262,6 +262,7 @@
     $('#chosen-city').textContent = name;
     $('#chosen-city').classList.toggle('compact', name.length > 9);
     $('#chosen-era').textContent = eras()[eraIndex];
+    $('#chosen-era').classList.toggle('all-eras', eraIndex === 0);
     const photos = selectedTour();
     matches = window.matchScenes(photos, selected);
     const count = photos.length + (photos.length === 1 ? ' scene' : ' scenes');

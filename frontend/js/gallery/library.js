@@ -37,7 +37,11 @@
     // A visible water setting takes priority over common cues such as footsteps.
     const water = candidates.filter(entry =>
       entry.reasons.includes('waves') || entry.reasons.includes('stream'));
-    const ranked = water.length ? water : candidates;
+    // Keep elevated panoramas in the archive, and use them for periods
+    // where no comparable street-level photograph matches the postcard.
+    const pool = water.length ? water : candidates;
+    const street = pool.filter(entry => entry.photo.viewpoint !== 'overhead');
+    const ranked = street.length ? street : pool;
     ranked.sort((a, b) => b.score - a.score || b.reasons.length - a.reasons.length);
     // Keep strong matches and omit weak coincidences. Equal scores retain date order.
     const threshold = (ranked[0]?.score || 0) / 2;

@@ -90,3 +90,26 @@ test('the main sound grid has twenty distinct outdoor recordings', () => {
   const birds = catalog.sounds.find(s => s.id === 'birds');
   assert.ok(birds.level > 0 && birds.level < 1);
 });
+
+test('the same city offers residential, waterfront and market walks', () => {
+  const library = buildLibrary(catalog.scenes);
+  const picks = (city, era, ...ids) =>
+    buildLibrary.matchScenes(library.get(city).get(era), ids.map(id => ({id})))
+      .map(entry => entry.photo.id);
+
+  assert.ok(picks('Rochester', '2010s', 'dog', 'birds', 'steps').includes('rochester-anthony-house'));
+  assert.equal(picks('Rochester', '2020s', 'waves', 'steps', 'wind')[0], 'rochester-charlotte-boardwalk');
+  assert.equal(picks('Dubai', '2020s', 'waves', 'kids', 'wind')[0], 'dubai-hammock');
+  assert.equal(picks('Dubai', '2020s', 'cafe', 'steps', 'wind')[0], 'dubai-promenade');
+  assert.ok(picks('Dubai', '2010s', 'market', 'steps', 'cafe').includes('dubai-textile-lane'));
+});
+
+test('overhead views stay available when no street-level match exists', () => {
+  const photos = buildLibrary(catalog.scenes).get('Dubai').get('2010s');
+  const panorama = photos.find(photo => photo.id === 'dubai-marina');
+  const sounds = ['waves', 'wind', 'car'].map(id => ({id}));
+  const waterfront = buildLibrary.matchScenes(photos, sounds);
+  assert.ok(waterfront.length);
+  assert.ok(waterfront.every(entry => entry.photo !== panorama && entry.reasons.includes('waves')));
+  assert.equal(buildLibrary.matchScenes([panorama], sounds)[0].photo, panorama);
+});
