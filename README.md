@@ -4,6 +4,8 @@ Imagine RIT project exploring sound, autobiographical memory, and familiarity wi
 
 ## Try the prototype
 
+For GitHub Pages, publish the root of main and share the project URL. Both entry points use the same frontend. Run `npm run build` after changing the frontend or catalog to refresh asset URLs and the portable build.
+
 Open `demo.html` in Chrome, Edge, or Firefox. This portable build embeds the processed media and all application code, so it can be shared with a teammate as one file.
 
 1. Select **Begin** on the welcome screen.
@@ -100,7 +102,7 @@ Open `http://127.0.0.1:8765/`. The source files can be edited and the page refre
 | `npm run dev` | Start the local frontend server |
 | `npm test` | Verify audio arrangement and rendering, gallery camera geometry and scene matching |
 | `npm run examples` | Generate the three comparison WAVs |
-| `npm run build` | Rebuild `demo.html` from the source application |
+| `npm run build` | Refresh both Pages entry points and rebuild the offline demo |
 
 ## Add photographs or sound recordings
 
