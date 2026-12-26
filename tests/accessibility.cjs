@@ -80,6 +80,11 @@ async function run(browser) {
   await check('Home');
   await press('Tab');
   await focused('#begin');
+  await press('Tab');
+  await focused('#team-dashboard');
+  assert.equal(await page.getAttribute('#team-dashboard', 'href'), 'https://slh-reflections-ritk.gracefulmodel1024.chatgpt.site/dashboard');
+  await press('Shift+Tab');
+  await focused('#begin');
   await press('Enter');
   await check('Sounds');
   await press('Tab');
