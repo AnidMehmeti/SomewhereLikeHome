@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#241a15">
   <title>Somewhere Like Home — Prototype</title>
-  <link rel="icon" type="image/png" href="assets/ui/favicon.png?v=dd4003e2fa19">
+  <link rel="icon" type="image/png" href="assets/ui/favicon.png?v=c775b1a91d7a">
   <link rel="stylesheet" href="css/styles.css?v=082e0cff294a">
-  <link rel="stylesheet" href="css/experience.css?v=fdfb17f82ae2">
+  <link rel="stylesheet" href="css/experience.css?v=9c26d23fa00b">
 </head>
 <body>
   <main>
@@ -30,13 +30,15 @@
         <div class="sound-readout">
           <div class="sound-notes">
             <p id="selection-count" class="selection-count" aria-live="polite" aria-atomic="true">0 of 3</p>
-            <p id="sound-instructions" class="sound-instructions">Preview a sound, then choose Select.</p>
-            <p id="sound-keys">Use arrows to move. Enter previews. Shift + Enter adds or removes.</p>
-            <p id="mix-status" class="sound-status" role="status"></p>
-            <p class="sound-captions" hidden></p>
+            <div class="sound-feedback">
+              <p id="sound-instructions" class="sound-instructions">Preview a sound, then choose Select.</p>
+              <p id="sound-keys">Use arrows to move. Enter previews. Shift + Enter adds or removes.</p>
+              <p id="mix-status" class="sound-status" role="status"></p>
+              <p class="sound-captions" hidden></p>
+            </div>
           </div>
-          <button id="select-sound" class="menu-button amber" type="button" disabled>Select</button>
           <button id="rearrange" class="menu-button amber" type="button" disabled>Rearrange</button>
+          <button id="select-sound" class="menu-button amber" type="button" disabled>Select</button>
           <div class="sound-extra-controls">
             <button id="sound-play" type="button" hidden>Pause</button>
             <button id="mix-details" type="button" hidden aria-haspopup="dialog">Mix details</button>
@@ -51,8 +53,8 @@
       <div class="experience-stage city-stage">
         <h1 class="sr-only" id="places-title" tabindex="-1">Choose a city and era</h1>
         <div class="city-tools">
-        <button id="places-back" class="menu-button" type="button">Change sounds</button>
         <button id="places-play" class="menu-button" type="button">Pause postcard</button>
+        <button id="places-back" class="menu-button" type="button">Change sounds</button>
         <button id="browse-campus-cities" class="menu-button" type="button" aria-haspopup="dialog">
           <span class="campus-entry-icon" aria-hidden="true"></span>RIT campus cities
         </button>

@@ -19,7 +19,9 @@ Open `demo.html` in Chrome, Edge, or Firefox. This portable build embeds the pro
 
 The GitHub Pages demo submits to the separate **Somewhere Like Home reflections** Sites service. Its Cloudflare D1 table `reflections` assigns an incrementing ID per submission. Numbers can have gaps. The table holds the note, a random retry code per submission and a consent version. It does not store visitor profiles or selections. Visitors may identify themselves in free text, so keep responses private.
 
-The public endpoint accepts writes only. The owner can request the table through Sites in Codex. Exclude the synthetic note labeled `[System check]` from analysis. Free-text submissions are unverified. The origin check limits browser access but cannot authenticate submitters or prevent all spam.
+The public submission endpoint accepts writes only. Authorized team members can sign in with ChatGPT to read the newest notes first and use **Download CSV** for the full collection. Both views exclude the original system check. [Private reflections dashboard](https://slh-reflections-ritk.gracefulmodel1024.chatgpt.site/dashboard)
+
+Free-text submissions are unverified. The origin check limits browser access but cannot authenticate submitters or prevent all spam.
 
 Other origins and the portable demo cannot send notes. No older browser-local notes are uploaded. If a submission fails, the demo preserves the draft until the visitor retries or skips.
 
