@@ -15,6 +15,13 @@ Open `demo.html` in Chrome, Edge, or Firefox. This portable build embeds the pro
 5. Look around with the side arrows, keyboard arrows or dragging. **Pause** controls the postcard, **Show still** switches a moving scene to its interactive photo, and **Next** advances the tour. When the photo has focus, use `Enter` to advance and `Shift+Enter` to go back. **Details** includes the description, credits, scene list, zoom, framing and depth controls.
 6. Select **Finish** on the last scene to pause the postcard and optionally write a reflection. **Gallery** returns to the last scene. **Save & finish** stores the note in this browser. Both saving and skipping reset the visit and return to Home.
 
+### Accessibility and device support
+
+- Open **Audio & captions** before previewing a sound or from **Details** in the gallery. Mute, adjust the volume, or turn on captions showing which sounds are active. Captions use the playback clock, including the synchronized car in South Wedge.
+- Tab and Shift+Tab move between controls. In the sound library, use the arrow keys to navigate, Enter to preview and Shift+Enter to add or remove. Checkmarks indicate selected sounds. The library scrolls independently on compact screens.
+- When the photograph has focus, arrows pan, + and − zoom and Home resets the view. **Details** includes a text description and buttons for vertical movement. The system reduced-motion preference starts motion scenes as stills and removes animated camera easing and parallax.
+- The design targets [WCAG 2.2 AA](https://www.w3.org/TR/WCAG22/). Run `npm ci` then `npm run test:ui` with Chrome installed. Set `BROWSER_CHANNEL=msedge` to run with Edge. The checks exercise keyboard focus, dialogs, layout, control size and automated axe rules. Before an exhibit, also test with screen readers, touch devices, the intended TV remote and visitors who use assistive technology.
+
 South Wedge uses the Vidu clip. When Car passing is selected, its loudest moment lands at 8.5 seconds on each loop. The other sounds continue on the postcard timeline.
 
 Try **Soft birdsong + Dog barking + Cicadas** for Rochester porches in the 2010s or **Waves on shore + Footsteps on gravel + Wind in trees** for the Charlotte boardwalk in the 2020s. In Dubai, try **Café terrace + Footsteps on gravel + Wind in trees** in the 2020s for a walk along the marina.

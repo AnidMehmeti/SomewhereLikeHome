@@ -2,7 +2,7 @@
   const arrangement = window.HomeArrangement;
   const clamp = (x, lo, hi) => Math.min(hi, Math.max(lo, x));
   let context, master, preview, player, mixBuffer, mixPCM;
-  let background, car, passing, passStart, passOffset;
+  let background, car, passing, passStart, passOffset, passPeak;
   let volume = .55, muted = false, pausedAt = 0, startedAt = 0;
   let previewSequence = 0;
   const recordings = new Map();
@@ -110,6 +110,7 @@
     passing.loopEnd = passing.buffer.duration;
     passing.connect(master);
     passOffset = video.currentTime;
+    passPeak = peakTime;
     passStart = now;
     passing.start(now, passOffset % passing.loopEnd);
   }
@@ -154,9 +155,23 @@
     if (context && master) master.gain.setTargetAtTime(muted ? 0 : volume, context.currentTime, .035);
   }
 
+  // Use the audio clock, including passages that wrap across the loop boundary.
+  function activeSounds(tracks) {
+    if (!player) return [];
+    const duration = mixBuffer.duration;
+    const position = (pausedAt + context.currentTime - startedAt) % duration;
+    return tracks.filter(track => {
+      if (passing && track.sound.id === 'car') {
+        const offset = (passOffset + context.currentTime - passStart) % passing.loopEnd;
+        return offset >= passPeak - 5.8 && offset < passPeak - 5.8 + car.data.length / car.sampleRate;
+      }
+      return track.segments.some(({start, length}) => (position - start + duration) % duration < length);
+    }).map(track => track.sound.name);
+  }
+
   function wav() {
     return mixPCM ? new Blob([arrangement.encodeWav(mixPCM)],{type:'audio/wav'}) : null;
   }
 
-  window.HomeMixer = {audition, stopPreview, create, play, pause, stop, syncCar, changeVolume, wav, isPlaying: () => Boolean(player), hasMix: () => Boolean(mixBuffer), plan:arrangement.plan};
+  window.HomeMixer = {audition, stopPreview, create, play, pause, stop, syncCar, changeVolume, activeSounds, wav, isPlaying: () => Boolean(player), hasMix: () => Boolean(mixBuffer), plan:arrangement.plan};
 })();

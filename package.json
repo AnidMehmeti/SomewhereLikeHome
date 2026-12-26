@@ -5,6 +5,7 @@
   "description": "Personalized sound postcards and interactive historical photographs",
   "scripts": {
     "dev": "python -m http.server 8765 --bind 127.0.0.1 --directory frontend",
+    "test:ui": "node tests/accessibility.cjs",
     "build": "python scripts/make_portable.py",
     "examples": "node scripts/make_examples.cjs",
     "test": "node --test tests/arrangement.test.cjs tests/gallery-camera.test.cjs tests/gallery-library.test.cjs",
@@ -14,5 +15,9 @@
   },
   "engines": {
     "node": ">=20"
+  },
+  "devDependencies": {
+    "axe-core": "^4.14.1",
+    "playwright-core": "^1.66.1"
   }
 }

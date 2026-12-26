@@ -5,6 +5,8 @@
   const stage = document.querySelector('#gallery');
   const lookLeft = document.querySelector('#look-left');
   const lookRight = document.querySelector('#look-right');
+  const lookUp = document.querySelector('#look-up');
+  const lookDown = document.querySelector('#look-down');
   const details = document.querySelector('#scene-info');
   const infoButton = document.querySelector('#gallery-info');
   const fullscreenButton = document.querySelector('#toggle-fullscreen');
@@ -176,7 +178,7 @@
     const height = Math.max(1, Math.round(viewer.clientHeight * Math.min(2,window.devicePixelRatio || 1)));
     if (canvas.width !== width || canvas.height !== height) { canvas.width=width;canvas.height=height; }
     gl.viewport(0,0,width,height); gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
-    const strength = Number(depthInput.value) / 100 * (activeScene?.reconstruction?.depthScale ?? 1);
+    const strength = reducedMotion.matches ? 0 : Number(depthInput.value) / 100 * (activeScene?.reconstruction?.depthScale ?? 1);
     const {clip: bounds, extent, pan, parallax} = frameCamera(sceneAspect,width/height,{fill,...camera,strength});
     gl.uniform2f(controls.extent,...extent);
     gl.uniform2f(controls.pan,...pan);
@@ -238,9 +240,11 @@
     const nextHint = 'Enter: ' + nextButton.textContent + (previousButton.disabled ? '' : ' · Shift+Enter: previous');
     document.querySelector('#view-hint').textContent = flat
       ? nextHint
-      : ['Arrows or drag: look', '+/−: zoom', 'Home: reset', nextHint].filter(Boolean).join(' · ');
+      : ['Arrows or drag: look', '+/−: zoom', 'Home: reset', 'Tab or Down at the lower edge: controls', nextHint].join(' · ');
+    document.querySelector('#view-instructions').textContent = document.querySelector('#view-hint').textContent;
     framingButton.disabled = zoomIn.disabled = zoomOut.disabled = resetButton.disabled = flat;
-    depthInput.disabled = flat || !depthReady || Boolean(moving);
+    lookUp.disabled = lookDown.disabled = flat;
+    depthInput.disabled = flat || !depthReady || Boolean(moving) || reducedMotion.matches;
     framingButton.textContent = fill ? 'Fit scene' : 'Fill view';
     lookLeft.hidden = lookRight.hidden = flat;
     viewer.classList.toggle('flat-view',flat);
@@ -324,10 +328,10 @@
   }
 
   function setDetails(open) {
-    details.hidden = !open;
-    infoButton.setAttribute('aria-expanded', String(open));
-    if (open) document.querySelector('#close-details').focus();
-    else if (details.contains(document.activeElement)) infoButton.focus();
+    if (open) {
+      details.showModal();
+      details.scrollTop = 0;
+    } else if (details.open) details.close();
   }
 
   function isFullscreen() {
@@ -367,16 +371,18 @@
     if (isFullscreen()) return toggleFullscreen();
   }
 
-  infoButton.addEventListener('click', () => setDetails(details.hidden));
+  infoButton.addEventListener('click', () => setDetails(true));
   document.querySelector('#close-details').addEventListener('click', () => setDetails(false));
-  stage.addEventListener('pointerdown', event => {
-    if (!details.hidden && !details.contains(event.target) && !infoButton.contains(event.target)) setDetails(false);
-  });
-  stage.addEventListener('focusin', event => {
-    if (!details.hidden && !details.contains(event.target) && event.target !== infoButton) setDetails(false);
+  details.addEventListener('click', event => {
+    if (event.target !== details) return;
+    const rect = details.getBoundingClientRect();
+    if (event.clientX < rect.left || event.clientX > rect.right ||
+        event.clientY < rect.top || event.clientY > rect.bottom) setDetails(false);
   });
   lookLeft.addEventListener('click', () => move(target.x - .33, target.y));
   lookRight.addEventListener('click', () => move(target.x + .33, target.y));
+  lookUp.addEventListener('click', () => move(target.x, target.y + .33));
+  lookDown.addEventListener('click', () => move(target.x, target.y - .33));
   viewer.addEventListener('pointerdown', event => {
     if (!ready || event.button !== 0 || !event.isPrimary) return;
     viewer.setPointerCapture(event.pointerId);drag={id:event.pointerId,x:event.clientX,y:event.clientY,ox:target.x,oy:target.y};
@@ -387,28 +393,31 @@
   });
   for(const name of ['pointerup','pointercancel','lostpointercapture']) viewer.addEventListener(name,event=>{if (drag?.id === event.pointerId) drag=null;});
   viewer.addEventListener('wheel',event=>{
-    if (ready && !event.ctrlKey && event.deltaY) {
+    if (ready && stage.scrollHeight <= stage.clientHeight && !event.ctrlKey && event.deltaY) {
       event.preventDefault();
       zoom(event.deltaY < 0 ? .045 : -.045);
     }
   },{passive:false});
   stage.addEventListener('keydown',event=>{
+    if (details.open) return;
     if (event.key === 'Escape') {
-      if (!details.hidden) {
-        event.preventDefault();
-        setDetails(false);
-      } else if (isFullscreen()) {
+      if (isFullscreen()) {
         event.preventDefault();
         if (!event.repeat) toggleFullscreen();
       }
       return;
     }
-    if (details.contains(event.target)) return;
+    if (event.target !== viewer) return;
     const changes = {ArrowLeft:[-.25,0], ArrowRight:[.25,0], ArrowUp:[0,.14], ArrowDown:[0,-.14]};
     if (event.ctrlKey || event.metaKey || event.altKey) return;
     if(event.key==='Enter' && event.target === viewer && !nextButton.disabled){
       event.preventDefault();
       if(!event.repeat) (event.shiftKey ? previousButton : nextButton).click();
+      return;
+    }
+    if (event.key === 'ArrowDown' && (!ready || target.y <= -1)) {
+      event.preventDefault();
+      if (!event.repeat) nextButton.focus();
       return;
     }
     if (!ready) return;
@@ -426,7 +435,10 @@
     draw();
   }
   motionButton.addEventListener('click', () => setMotion(!motionEnabled));
-  reducedMotion.addEventListener('change', event => setMotion(!event.matches));
+  reducedMotion.addEventListener('change', event => {
+    setMotion(!event.matches);
+    if (ready) { setViewMode(); updatePose(true); }
+  });
   framingButton.addEventListener('click',toggleFraming);
   zoomIn.addEventListener('click',()=>zoom(.12));
   zoomOut.addEventListener('click',()=>zoom(-.12));

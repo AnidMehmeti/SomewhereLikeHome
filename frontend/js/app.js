@@ -37,10 +37,31 @@
   let page = 'home', candidate = null, activePreview = null, previewToken = 0;
   let rendering = false, arrangement = [], styleId = 'layered', mute = false, resumeAfterPreview = false;
   let cityIndex = 0, eraIndex = 0, city, scene;
+  const captions = $('#captions');
+  const captionLines = document.querySelectorAll('.sound-captions');
+  let captionTimer;
+
+  // Keep the visual transcript out of live regions to avoid interrupting speech.
+  function updateCaptions() {
+    const names = captions.checked && mixer.isPlaying() ? mixer.activeSounds(arrangement) : [];
+    const label = names.join(' · ') || 'Quiet';
+    for (const line of captionLines) {
+      line.hidden = !captions.checked || !mixer.isPlaying();
+      if (line.textContent !== label) line.textContent = label;
+    }
+  }
+
+  function syncCaptions() {
+    clearInterval(captionTimer);
+    updateCaptions();
+    if (captions.checked && mixer.isPlaying()) captionTimer = setInterval(updateCaptions, 150);
+  }
+  captions.addEventListener('change', syncCaptions);
 
   function refreshPlayback() {
     const playing = mixer.isPlaying();
     gallery.setPlaying(playing && page === 'gallery');
+    syncCaptions();
     for (const selector of playbackControls) {
       const control = $(selector);
       if (selector === '#gallery-stage-play') {
@@ -61,10 +82,11 @@
   }
 
   async function previewSound(sound) {
+    if (rendering) return;
     candidate = sound;
     const previous = activePreview;
     stopPreview();
-    if (previous === sound.id) return;
+    if (previous === sound.id) { renderSelection(); return; }
     if (mixer.isPlaying()) {
       resumeAfterPreview = true;
       mixer.pause();
@@ -73,7 +95,7 @@
     activePreview = sound.id;
     updateCards();
     refreshPlayback();
-    $('#mix-status').textContent = sound.description;
+    $('#mix-status').textContent = sound.name + ' — ' + sound.description;
     try {
       await mixer.audition(sound, () => {
         if (token === previewToken) {
@@ -93,6 +115,7 @@
 
   function toggleSound() {
     if (rendering || !candidate) return;
+    const tile = cards.get(candidate.id).control;
     const index = selected.findIndex(item => item.id === candidate.id);
     if (index >= 0) selected.splice(index, 1);
     else if (selected.length < 3) selected.push(candidate);
@@ -105,6 +128,7 @@
     for (const style of styles) takes.set(style.id, 0);
     candidate = null;
     renderSelection();
+    tile.focus();
     if (selected.length === 3) {
       if ($('#extra-sounds-dialog').open) $('#extra-sounds-dialog').close();
       createMix();
@@ -114,7 +138,19 @@
   function makeCard(sound, label, parent) {
     const control = button('sound-tile', label, () => previewSound(sound));
     if (sound) {
-      control.title = `${sound.description}. Click to preview.`;
+      control.title = sound.description + '. Enter to preview. Shift + Enter to select or remove.';
+      control.setAttribute('aria-description', control.title);
+      control.setAttribute('aria-keyshortcuts', 'Shift+Enter');
+      control.addEventListener('keydown', event => {
+        if (event.key !== 'Enter' || !event.shiftKey || rendering) return;
+        event.preventDefault();
+        if (event.repeat) return;
+        candidate = sound;
+        if (selected.length === 3 && !selected.includes(sound)) {
+          stopPreview();
+          renderSelection();
+        } else toggleSound();
+      });
       cards.set(sound.id, {control, label});
     } else {
       control.disabled = true;
@@ -139,26 +175,28 @@
       control.classList.toggle('previewing', candidate?.id === id);
       control.setAttribute('aria-pressed', String(chosen));
       control.setAttribute('aria-label', `${label}${chosen ? ', selected' : ''}${activePreview === id ? ', playing preview' : ''}`);
-      control.disabled = rendering;
+      control.setAttribute('aria-disabled', String(rendering));
     }
     const chosen = selected.some(sound => sound.id === candidate?.id);
     for (const selector of ['#select-sound', '#extra-select']) {
       const control = $(selector);
       control.textContent = chosen ? 'Remove' : 'Select';
+      control.setAttribute('aria-label', [control.textContent, candidate?.name].filter(Boolean).join(' '));
       control.disabled = rendering || !candidate || (!chosen && selected.length === 3);
     }
   }
 
   function renderSelection() {
     updateCards();
-    $('#selection-count').textContent = `${selected.length} of 3`;
+    const count = `${selected.length} of 3`;
+    if ($('#selection-count').textContent !== count) $('#selection-count').textContent = count;
     $('#rearrange').disabled = selected.length !== 3 || rendering;
-    $('#continue-city').disabled = !arrangement.length || rendering;
+    $('#continue-city').disabled = selected.length !== 3 || rendering;
     $('#sound-play').hidden = !arrangement.length;
     $('#mix-details').hidden = !arrangement.length;
     if (!rendering) {
-      $('#sound-instructions').textContent = selected.length === 3 ? 'Rearrange or select a sound to remove it.' : 'Listen to a sound, then select it.';
-      $('#mix-status').textContent = candidate?.description || (arrangement.length ? 'Your sound postcard is ready.' : '');
+      $('#sound-instructions').textContent = selected.length === 3 ? 'Preview a selected sound to remove it.' : 'Preview a sound, then choose Select.';
+      $('#mix-status').textContent = candidate ? candidate.name + ' — ' + candidate.description : (arrangement.length ? 'Your sound postcard is ready.' : '');
     }
     $('#gallery-sounds').replaceChildren(...selected.map(sound => element('span', 'sound-chip', sound.name)));
     if (!selected.length) $('#gallery-sounds').append(element('span', 'muted', 'Create a postcard to listen as you explore.'));
@@ -167,6 +205,7 @@
 
   async function createMix(nextStyle = styleId, remix = false) {
     if (selected.length !== 3 || rendering) return;
+    const origin = document.activeElement;
     styleId = nextStyle;
     if (remix) takes.set(styleId, (takes.get(styleId) || 0) + 1);
     candidate = null;
@@ -187,7 +226,12 @@
     } finally {
       rendering = false;
       renderSelection();
-      if (!arrangement.length) $('#mix-status').textContent = 'The mix could not be created. Please rearrange to retry.';
+      if (!arrangement.length) $('#mix-status').textContent = 'Audio unavailable. Rearrange to retry or continue with a silent tour.';
+      if ($('#mix-dialog').open && origin.classList.contains('variant-button')) {
+        $('#mix-variants [aria-pressed=true]')?.focus();
+      } else if (document.activeElement === document.body || document.activeElement === origin) {
+        (remix || !arrangement.length ? $('#rearrange') : $('#continue-city')).focus();
+      }
     }
   }
 
@@ -239,7 +283,6 @@
       resumeAfterPreview = false;
       mixer.play().then(refreshPlayback).catch(console.warn);
     }
-    if (value === 'gallery') gallery.enter();
     if (value === 'places') renderPlace();
     if (value === 'home') {
       comparisons.clear();
@@ -247,6 +290,7 @@
     }
     renderSelection();
     window.scrollTo(0, 0);
+    $(`#${value}`).scrollTop = 0;
     if (value !== 'gallery') $(headings[value]).focus({preventScroll: true});
   }
 
@@ -344,14 +388,13 @@
         renderPlace();
         dialog.close();
       });
-      card.setAttribute('aria-label', `${name}, ${region}`);
       if (index === cityIndex) card.setAttribute('aria-current', 'true');
       const image = element('img', 'campus-cover');
       image.alt = '';
       image.decoding = 'async';
       image.src = cover.reconstruction?.image || cover.image;
       const label = element('span', 'campus-label');
-      label.append(element('strong', '', name), element('span', 'campus-region', region));
+      label.append(element('strong', '', name), ' ', element('span', 'campus-region', region));
       card.append(image, label);
       const item = element('li');
       item.append(card);
@@ -379,6 +422,7 @@
     setTour(showAll);
     showPage('gallery');
     selectScene(0);
+    gallery.enter();
   }
 
   function browseCity(name) {
@@ -399,7 +443,8 @@
     $('#scene-city').textContent = city;
     $('#scene-title').textContent = scene.title;
     $('#scene-date').textContent = scene.date;
-    $('#scene-description').textContent = scene.description;
+    if ($('#scene-info').open) $('#scene-info').close();
+    $('#scene-description').textContent = scene.description + (scene.motion ? ' In the motion version, ' + scene.motion.description[0].toLowerCase() + scene.motion.description.slice(1) : '');
     const pick = matches.find(entry => entry.photo === scene);
     $('#scene-match').textContent = pick
       ? 'Pairs with ' + matchLabel(pick)
@@ -464,6 +509,7 @@
 
   function returnToGallery() {
     showPage('gallery');
+    gallery.enter();
     if (resumeOnReturn) togglePlayback();
   }
 
@@ -572,7 +618,37 @@
     $(selector).addEventListener('click', () => $(dialog).close());
   }
   $('#extra-sounds-dialog').addEventListener('close', () => { stopPreview(); candidate = null; renderSelection(); });
-  $('#sound-credits').addEventListener('click', () => { $('#audio-dialog').close(); $('#credits-dialog').showModal(); });
+  $('#sound-credits').addEventListener('click', () => $('#credits-dialog').showModal());
+  // Directional navigation for remotes and keyboards. Use actual geometry so
+  // the same keys work when a row wraps or the number of columns changes.
+  document.addEventListener('keydown', event => {
+    if (event.defaultPrevented || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+    const direction = {ArrowLeft:-1, ArrowRight:1, ArrowUp:-1, ArrowDown:1}[event.key];
+    if (!direction || event.target.matches('textarea, input[type=range], #viewer')) return;
+    const root = event.target.closest('dialog[open]') || $(`#${page}`);
+    const controls = [...root.querySelectorAll('button:enabled, a[href], textarea, input:enabled')]
+      .filter(node => node.getClientRects().length);
+    if (!controls.includes(event.target)) {
+      if (controls.length) { event.preventDefault(); controls[0].focus(); }
+      return;
+    }
+    const vertical = event.key === 'ArrowUp' || event.key === 'ArrowDown';
+    const rect = event.target.getBoundingClientRect();
+    let closest, best = Infinity;
+    for (const control of controls) {
+      const other = control.getBoundingClientRect();
+      const dx = (other.left + other.right - rect.left - rect.right) / 2;
+      const dy = (other.top + other.bottom - rect.top - rect.bottom) / 2;
+      const distance = direction * (vertical ? dy : dx);
+      if (distance <= 1) continue;
+      const score = distance + 3 * Math.abs(vertical ? dx : dy);
+      if (score < best) { closest = control; best = score; }
+    }
+    if (closest) {
+      event.preventDefault();
+      closest.focus();
+    }
+  });
   document.addEventListener('keydown', event => {
     if (event.key !== 'Escape' || event.repeat || event.defaultPrevented || gallery.isFullscreen() || document.querySelector('dialog[open]')) return;
     if (page === 'reflection-page') returnToGallery();
@@ -581,9 +657,16 @@
     else if (page === 'gallery') showPage('places');
   });
   $('#volume').addEventListener('input',event=>mixer.changeVolume(Number(event.target.value)/100,mute));
-  $('#mute').addEventListener('click',()=>{mute=!mute;$('#mute').textContent=mute?'Unmute':'Mute';$('#mute').setAttribute('aria-pressed',String(mute));mixer.changeVolume(Number($('#volume').value)/100,mute);});
+  $('#mute').addEventListener('click',()=>{mute=!mute;$('#mute').setAttribute('aria-pressed',String(mute));mixer.changeVolume(Number($('#volume').value)/100,mute);});
   $('#download-mix').addEventListener('click',()=>{const blob=mixer.wav();if(blob){const url=URL.createObjectURL(blob),link=element('a');link.href=url;link.download='my-sound-postcard.wav';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}});
   makeCards();
+  // Descriptions can change the height available to the scrollable library.
+  const grid = $('#sound-grid');
+  new ResizeObserver(() => {
+    if (grid.contains(document.activeElement) && document.activeElement.matches(':focus-visible')) {
+      document.activeElement.scrollIntoView({block:'nearest'});
+    }
+  }).observe(grid);
   renderSelection();
   renderPlace();
   fillCredits();
