@@ -37,6 +37,49 @@
   let page = 'home', candidate = null, activePreview = null, previewToken = 0;
   let rendering = false, arrangement = [], styleId = 'layered', mute = false, resumeAfterPreview = false;
   let cityIndex = 0, eraIndex = 0, city, scene;
+  const voiceOption = $('#voice-option');
+  const voiceButton = $('#voiceover');
+  const voiceStatus = $('#voice-status');
+  let pendingDescription = false;
+  const narrator = window.createNarrator(mixer, () => {
+    setVoice(false);
+    voiceStatus.textContent = 'Voice unavailable. Read the description in Details or try again.';
+  });
+
+  function describeScene() {
+    pendingDescription = false;
+    if (page !== 'gallery' || !voiceOption.checked) return;
+    narrator.describe(scene, $('#scene-description').textContent);
+  }
+
+  function setVoice(enabled) {
+    narrator.stop();
+    pendingDescription = false;
+    voiceStatus.textContent = '';
+    voiceOption.checked = enabled;
+    voiceButton.setAttribute('aria-pressed', String(enabled));
+    $('#replay-description').hidden = !enabled;
+    // Avoid having a screen reader and the voice read the same paragraph.
+    $('#viewer').setAttribute('aria-describedby', enabled ? 'view-hint' : 'scene-description view-hint');
+    if (enabled) describeScene();
+  }
+
+  if (!narrator.supported) {
+    voiceOption.disabled = true;
+    $('#voice-note').textContent = 'Speech is unavailable here. Each scene has a text description in Details.';
+    voiceButton.setAttribute('aria-disabled', 'true');
+    $('#voice-hint').textContent = $('#voice-note').textContent;
+  }
+  voiceButton.addEventListener('click', () => {
+    if (narrator.supported) setVoice(!voiceOption.checked);
+    else voiceStatus.textContent = $('#voice-hint').textContent;
+  });
+  voiceOption.addEventListener('change', () => setVoice(voiceOption.checked));
+  $('#replay-description').addEventListener('click', () => {
+    $('#scene-info').close();
+    describeScene();
+  });
+  window.addEventListener('pagehide', narrator.stop);
   const captions = $('#captions');
   const captionLines = document.querySelectorAll('.sound-captions');
   let captionTimer;
@@ -263,7 +306,16 @@
     if(!arrangement.length)return;
     stopPreview();
     resumeAfterPreview = false;
-    try{if(mixer.isPlaying())mixer.pause();else await mixer.play();}catch(error){console.warn(error);}
+    try {
+      if (mixer.isPlaying()) {
+        pendingDescription = narrator.speaking();
+        narrator.stop();
+        mixer.pause();
+      } else {
+        await mixer.play();
+        if (pendingDescription) describeScene();
+      }
+    } catch(error) { console.warn(error); }
     refreshPlayback();
   }
 
@@ -273,7 +325,12 @@
     if (rendering) return;
     stopPreview();
     candidate = null;
-    if (page === 'gallery' && value !== 'gallery') gallery.leave();
+    if (page === 'gallery' && value !== 'gallery') {
+      narrator.stop();
+      pendingDescription = false;
+      voiceStatus.textContent = '';
+      gallery.leave();
+    }
     page = value;
     for (const screen of Object.keys(headings)) $(`#${screen}`).hidden = screen !== value;
     if (value === 'home') {
@@ -469,6 +526,7 @@
     gallery.select(scene);
     gallery.focus();
     renderCities();
+    describeScene();
   }
 
   function renderCities() {
@@ -511,9 +569,12 @@
     showPage('gallery');
     gallery.enter();
     if (resumeOnReturn) togglePlayback();
+    describeScene();
   }
 
-  function finishVisit(saved) {
+  function finishVisit(sent) {
+    window.HomeReflections.reset();
+    setVoice(false);
     mixer.stop();
     arrangement = [];
     selected.length = 0;
@@ -522,19 +583,39 @@
     $('#reflection-form').reset();
     $('#reflection-status').textContent = '';
     $('#save-reflection').disabled = true;
-    $('#home-status').textContent = saved ? 'Reflection saved on this device.' : '';
+    $('#home-status').textContent = sent ? 'Thank you. Your reflection was sent.' : '';
     showPage('home');
   }
 
-  function saveReflection(event) {
+  let saving = false;
+  const consent = $('#reflection-consent');
+  if (!window.HomeReflections.available) {
+    $('#reflection-privacy').textContent = 'Sharing is available only on the live demo. Skip to finish without saving.';
+    $('#consent-label').hidden = $('#save-reflection').hidden = true;
+  }
+  function updateReflection() {
+    $('#save-reflection').disabled = saving || !consent.checked || !$('#reflection').value.trim();
+    $('#reflection-status').textContent = '';
+  }
+  async function saveReflection(event) {
     event.preventDefault();
     const value = $('#reflection').value.trim();
-    if (!value) return;
+    if (!window.HomeReflections.available || !value || !consent.checked || saving) return;
+    saving = true;
+    $('#reflection').readOnly = true;
+    $('#reflection-status').textContent = 'Sending…';
+    const actions = [$('#return-gallery'), $('#save-reflection'), $('#skip-reflection'), consent];
+    for (const action of actions) action.disabled = true;
     try {
-      localStorage.setItem('home-reflection-' + Date.now(), value);
+      await window.HomeReflections.save(value, consent.checked);
     } catch {
-      $('#reflection-status').textContent = 'Unable to save on this device. Try again or skip.';
+      $('#reflection-status').textContent = 'We couldn’t confirm delivery. Try again or skip.';
+      $('#reflection').focus();
       return;
+    } finally {
+      saving = false;
+      $('#reflection').readOnly = false;
+      for (const action of actions) action.disabled = false;
     }
     finishVisit(true);
   }
@@ -542,7 +623,7 @@
   function creditItem(label, url){const item=element('li'),link=element('a','',label);link.href=url;link.target='_blank';link.rel='noopener noreferrer';item.append(link);return item;}
   function fillCredits(){
     const content=$('#credits-content');
-    content.append(element('p','','The gallery uses archive photographs with model-estimated relative depth. Photographs are resized for display. Four scenes also have interpretive color studies. Adaptations retain the license shown on each source. Looking around reveals areas of the same photograph, not newly generated scenery. Motion scenes use Vidu-generated video. Your sound postcard follows you as you move between scenes. No personal information or recordings are sent to a service.'));
+    content.append(element('p','','The gallery uses archive photographs with model-estimated relative depth. Photographs are resized for display. Four scenes also have interpretive color studies. Adaptations retain the license shown on each source. Looking around reveals areas of the same photograph, not newly generated scenery. Motion scenes use Vidu-generated video. Your sound postcard follows you as you move between scenes. Optional voiceover uses your browser’s speech service for public scene descriptions. Sharing a reflection sends only the note, a random submission code, and consent information to the project database.'));
     const models=element('ul');models.append(creditItem('YAMNet — audio event classification','https://www.tensorflow.org/hub/tutorials/yamnet'),creditItem('Depth Anything V2 Small — monocular depth','https://github.com/DepthAnything/Depth-Anything-V2'));
     content.append(element('h3','','Models'),models,element('h3','','Field recordings'));
     content.append(element('p','','Clips are excerpted and level adjusted. Soft birdsong also has a gentle treble reduction.'));
@@ -599,10 +680,8 @@
     showPage('sounds');
   });
   $('#return-gallery').addEventListener('click', returnToGallery);
-  $('#reflection').addEventListener('input', event => {
-    $('#save-reflection').disabled = !event.target.value.trim();
-    $('#reflection-status').textContent = '';
-  });
+  $('#reflection').addEventListener('input', updateReflection);
+  consent.addEventListener('change', updateReflection);
   $('#reflection-form').addEventListener('submit', saveReflection);
   $('#skip-reflection').addEventListener('click', () => finishVisit(false));
   for (const [selector, dialog] of [['#mix-details', '#mix-dialog'], ['#audio-settings', '#audio-dialog'], ['#gallery-audio-settings', '#audio-dialog'], ['#credits-button', '#credits-dialog']]) {
@@ -651,7 +730,7 @@
   });
   document.addEventListener('keydown', event => {
     if (event.key !== 'Escape' || event.repeat || event.defaultPrevented || gallery.isFullscreen() || document.querySelector('dialog[open]')) return;
-    if (page === 'reflection-page') returnToGallery();
+    if (page === 'reflection-page' && !saving) returnToGallery();
     else if (page === 'sounds') showPage('home');
     else if (page === 'places') showPage('sounds');
     else if (page === 'gallery') showPage('places');

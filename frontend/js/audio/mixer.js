@@ -4,6 +4,8 @@
   let context, master, preview, player, mixBuffer, mixPCM;
   let background, car, passing, passStart, passOffset, passPeak;
   let volume = .55, muted = false, pausedAt = 0, startedAt = 0;
+  let narrating = false;
+  const outputGain = () => muted ? 0 : volume * (narrating ? .28 : 1);
   let previewSequence = 0;
   const recordings = new Map();
 
@@ -11,7 +13,7 @@
     if (!context) {
       context = new (window.AudioContext || window.webkitAudioContext)();
       master = context.createGain();
-      master.gain.value = muted ? 0 : volume;
+      master.gain.value = outputGain();
       master.connect(context.destination);
     }
     if (context.state === 'suspended') await context.resume();
@@ -152,7 +154,12 @@
 
   function changeVolume(value, isMuted) {
     volume = clamp(value, 0, 1); muted = isMuted;
-    if (context && master) master.gain.setTargetAtTime(muted ? 0 : volume, context.currentTime, .035);
+    if (context && master) master.gain.setTargetAtTime(outputGain(), context.currentTime, .035);
+  }
+
+  function setNarrating(active) {
+    narrating = active;
+    if (master) master.gain.setTargetAtTime(outputGain(), context.currentTime, active ? .055 : .16);
   }
 
   // Use the audio clock, including passages that wrap across the loop boundary.
@@ -173,5 +180,5 @@
     return mixPCM ? new Blob([arrangement.encodeWav(mixPCM)],{type:'audio/wav'}) : null;
   }
 
-  window.HomeMixer = {audition, stopPreview, create, play, pause, stop, syncCar, changeVolume, activeSounds, wav, isPlaying: () => Boolean(player), hasMix: () => Boolean(mixBuffer), plan:arrangement.plan};
+  window.HomeMixer = {audition, stopPreview, create, play, pause, stop, syncCar, changeVolume, setNarrating, activeSounds, wav, isPlaying: () => Boolean(player), hasMix: () => Boolean(mixBuffer), plan:arrangement.plan};
 })();

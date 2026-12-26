@@ -39,6 +39,7 @@ asset_pattern = r'(href|src)="((?:css|assets|js)/[^"?]+)(?:\?v=[^"]+)?"'
 html = re.sub(asset_pattern, r'\1="\2"', html)
 online = re.sub(asset_pattern, version_asset, html)
 root_page = online.replace('<head>', '<head>\n  <base href="frontend/">', 1)
+html = html.replace('href="assets/ui/favicon.png"', f'href="{data_url("assets/ui/favicon.png")}"')
 for filename in ('css/styles.css', 'css/experience.css'):
     css_path = FRONTEND / filename
     stylesheet = css_path.read_text(encoding='utf-8')
@@ -49,7 +50,7 @@ for filename in ('css/styles.css', 'css/experience.css'):
     )
     html = html.replace(f'<link rel="stylesheet" href="{filename}">', '<style>\n' + stylesheet + '\n</style>')
 html = html.replace('<script src="assets/catalog.js"></script>', '<script>window.HOME_CATALOG = ' + json.dumps(catalog, ensure_ascii=False) + ';</script>')
-for filename in ('js/audio/arrangement.js', 'js/audio/mixer.js', 'js/gallery/library.js', 'js/gallery/camera.js', 'js/gallery/gallery.js', 'js/app.js'):
+for filename in ('js/audio/narrator.js', 'js/reflections.js', 'js/audio/arrangement.js', 'js/audio/mixer.js', 'js/gallery/library.js', 'js/gallery/camera.js', 'js/gallery/gallery.js', 'js/app.js'):
     html = html.replace(f'<script src="{filename}"></script>', '<script>\n' + (FRONTEND / filename).read_text(encoding='utf-8') + '\n</script>')
 
 font_licenses = '\n\n'.join(

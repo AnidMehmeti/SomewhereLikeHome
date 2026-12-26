@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#241a15">
   <title>Somewhere Like Home — Prototype</title>
+  <link rel="icon" type="image/png" href="assets/ui/favicon.png?v=dd4003e2fa19">
   <link rel="stylesheet" href="css/styles.css?v=082e0cff294a">
-  <link rel="stylesheet" href="css/experience.css?v=56e7ae4341c4">
+  <link rel="stylesheet" href="css/experience.css?v=fdfb17f82ae2">
 </head>
 <body>
   <main>
@@ -75,6 +76,9 @@
         <button id="back-places" class="gallery-button" type="button"><span class="back-icon" aria-hidden="true"></span>Places</button>
         <div id="tour-progress"></div>
         <button id="gallery-info" class="gallery-button" type="button" aria-haspopup="dialog" aria-controls="scene-info">Details</button>
+        <button id="voiceover" class="gallery-button" type="button" aria-pressed="false" aria-describedby="voice-hint">Voiceover</button>
+        <span class="sr-only" id="voice-hint">Read each scene aloud. Replay the description in Details.</span>
+        <p id="voice-status" role="status"></p>
       </div>
       <button id="look-left" class="look-button" type="button" aria-label="Look left" aria-keyshortcuts="ArrowLeft" disabled></button>
       <button id="look-right" class="look-button" type="button" aria-label="Look right" aria-keyshortcuts="ArrowRight" disabled></button>
@@ -96,6 +100,7 @@
           <button id="close-details" class="outline-button" type="button">Close</button>
         </div>
         <p id="scene-description"></p>
+        <button id="replay-description" class="outline-button" type="button" hidden>Replay description</button>
         <p id="scene-match"></p>
         <h3>Sound postcard</h3>
         <div id="gallery-sounds" class="gallery-sounds"></div>
@@ -132,18 +137,34 @@
       <button id="return-gallery" class="gallery-button" type="button"><span class="back-icon" aria-hidden="true"></span>Gallery</button>
       <form id="reflection-form">
         <h1 id="reflection-title" class="pixel-title" tabindex="-1">What felt<br>like home?</h1>
-        <label for="reflection">Leave a reflection if you like. It saves only on this device.</label>
-        <textarea id="reflection" rows="4" placeholder="A sound, a detail, a memory…" autocomplete="off"></textarea>
+        <label for="reflection">Leave a reflection if you like.</label>
+        <p id="reflection-privacy">We store numbered notes privately to improve the exhibit. Leave out names and contact details. Skip to finish without sharing.</p>
+        <textarea id="reflection" rows="3" maxlength="1500" aria-describedby="reflection-privacy" placeholder="A sound, a detail, a memory…" autocomplete="off"></textarea>
+        <label class="caption-option" id="consent-label"><input type="checkbox" id="reflection-consent" autocomplete="off"> I agree to share this reflection with the project team.</label>
         <p id="reflection-status" role="status"></p>
         <div class="reflection-actions">
-          <button id="save-reflection" type="submit" class="gallery-button teal" disabled>Save &amp; finish</button>
+          <button id="save-reflection" type="submit" class="gallery-button teal" disabled>Send &amp; finish</button>
           <button id="skip-reflection" type="button" class="gallery-button">Skip</button>
         </div>
       </form>
     </section>
   </main>
   <dialog id="mix-dialog" class="dark-dialog" aria-labelledby="mix-title"><div class="dialog-title"><h2 id="mix-title">Your sound postcard</h2><button id="close-mix" class="outline-button" type="button">Close</button></div><div id="mix-result" class="mix-result"><div class="mix-heading"><h3>30-second soundscape</h3><span class="mix-mode" id="mix-mode"></span></div><div role="group" id="mix-variants" class="mix-variants" aria-label="Sound postcard arrangements"></div><p id="variant-description" class="variant-description"></p><div role="group" id="timeline" class="timeline" aria-label="Arrangement of selected sounds"></div><div class="time-labels" aria-hidden="true"><span>0:00</span><span>0:15</span><span>0:30</span></div><p class="sound-captions" hidden></p><div class="mix-controls"><button id="play-mix" class="outline-button" type="button">Play postcard</button><button id="download-mix" class="text-button" type="button">Save WAV</button></div></div></dialog>
-  <dialog id="audio-dialog" class="dark-dialog" aria-labelledby="audio-title"><div class="dialog-title"><h2 id="audio-title">Audio &amp; captions</h2><button id="close-audio" class="outline-button" type="button">Close</button></div><div class="audio-options"><label for="volume">Volume</label><input id="volume" type="range" min="0" max="100" value="55"><button id="mute" class="outline-button" aria-pressed="false">Mute</button><label class="caption-option"><input type="checkbox" id="captions"> Show sound captions during playback</label><button id="sound-credits" class="text-button">Sources & method</button></div></dialog>
+  <dialog id="audio-dialog" class="dark-dialog" aria-labelledby="audio-title">
+    <div class="dialog-title">
+      <h2 id="audio-title">Audio &amp; captions</h2>
+      <button id="close-audio" class="outline-button" type="button">Close</button>
+    </div>
+    <div class="audio-options">
+      <label for="volume">Postcard volume</label>
+      <input id="volume" type="range" min="0" max="100" value="55">
+      <button id="mute" class="outline-button" aria-pressed="false">Mute postcard</button>
+      <label class="caption-option"><input type="checkbox" id="captions"> Show sound captions during playback</label>
+      <label class="caption-option"><input type="checkbox" id="voice-option" aria-describedby="voice-note"> Narrate gallery scenes</label>
+      <p id="voice-note">Hear each picture described in English using your device’s speech settings. The postcard gets quieter while the voice speaks.</p>
+      <button id="sound-credits" class="text-button">Sources &amp; method</button>
+    </div>
+  </dialog>
   <dialog id="extra-sounds-dialog" class="dark-dialog" aria-labelledby="extra-sounds-title"><div class="dialog-title"><h2 id="extra-sounds-title">More sounds</h2><button id="close-extra-sounds" class="outline-button" type="button">Close</button></div><div id="extra-sound-grid" class="extra-sound-grid"></div><button id="extra-select" class="menu-button amber" type="button" disabled>Select</button></dialog>
   <dialog id="credits-dialog" class="dark-dialog" aria-labelledby="credits-title"><div class="dialog-title"><h2 id="credits-title">Sources & method</h2><button id="close-credits" class="outline-button" aria-label="Close sources">Close</button></div><div id="credits-content"></div></dialog>
   <dialog id="campus-cities-dialog" class="dark-dialog campus-dialog" aria-labelledby="campus-cities-title" aria-describedby="campus-cities-intro">
@@ -171,12 +192,14 @@
     </div>
   </dialog>
   <noscript>This demonstration requires JavaScript for audio playback and interactive photography.</noscript>
+  <script src="js/audio/narrator.js?v=cb0f54c4c7cc"></script>
+  <script src="js/reflections.js?v=9277f8222007"></script>
   <script src="assets/catalog.js?v=f3c920134674"></script>
   <script src="js/audio/arrangement.js?v=464f1e4f8789"></script>
-  <script src="js/audio/mixer.js?v=64704ffa9635"></script>
+  <script src="js/audio/mixer.js?v=3cfcc5438cb7"></script>
   <script src="js/gallery/library.js?v=f67ab9ff7136"></script>
   <script src="js/gallery/camera.js?v=3635edfc63ee"></script>
   <script src="js/gallery/gallery.js?v=bac8bc534aed"></script>
-  <script src="js/app.js?v=0f7ab82eeef6"></script>
+  <script src="js/app.js?v=f612e49b1478"></script>
 </body>
 </html>

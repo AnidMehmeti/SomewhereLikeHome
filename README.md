@@ -13,9 +13,19 @@ Open `demo.html` in Chrome, Edge, or Firefox. This portable build embeds the pro
 3. Select **Continue** and choose a city and decade. **RIT campus cities** opens a photo picker for Rochester, Prishtina, Dubai, Zagreb, and Dubrovnik. **All eras** considers photos from every decade in that city. **Preview** shows up to five photos matched to the three sounds. Choose **Try other sounds**, replace one or more sounds and press **Continue** to compare the two sets of photos side by side for the same city and period. The comparison lasts until you return home.
 4. Select **Start tour** in the preview or **Continue** on the city screen for fullscreen. If the browser restricts fullscreen, the photograph fills the window. **Details** explains which sounds match the scene and lets you switch to all photos in the chosen period in chronological order. Choosing another city in **Details** searches across its eras.
 5. Look around with the side arrows, keyboard arrows or dragging. **Pause** controls the postcard, **Show still** switches a moving scene to its interactive photo, and **Next** advances the tour. When the photo has focus, use `Enter` to advance and `Shift+Enter` to go back. **Details** includes the description, credits, scene list, zoom, framing and depth controls.
-6. Select **Finish** on the last scene to pause the postcard and optionally write a reflection. **Gallery** returns to the last scene. **Save & finish** stores the note in this browser. Both saving and skipping reset the visit and return to Home.
+6. Select **Finish** on the last scene to pause the postcard and optionally write a reflection. **Gallery** returns to the last scene. On the live demo, check the consent box and select **Send & finish** to share the note. **Skip** returns home without submitting.
+
+### Reflection collection
+
+The GitHub Pages demo submits to the separate **Somewhere Like Home reflections** Sites service. Its Cloudflare D1 table `reflections` assigns an incrementing ID per submission. Numbers can have gaps. The table holds the note, a random retry code per submission and a consent version. It does not store visitor profiles or selections. Visitors may identify themselves in free text, so keep responses private.
+
+The public endpoint accepts writes only. The owner can request the table through Sites in Codex. Exclude the synthetic note labeled `[System check]` from analysis. Free-text submissions are unverified. The origin check limits browser access but cannot authenticate submitters or prevent all spam.
+
+Other origins and the portable demo cannot send notes. No older browser-local notes are uploaded. If a submission fails, the demo preserves the draft until the visitor retries or skips.
 
 ### Accessibility and device support
+
+- Enable **Narrate gallery scenes** in **Audio & captions** before the tour or toggle **Voiceover** in the gallery. **Details → Replay description** repeats the current scene. Speech uses an English browser voice, preferring a local voice if available. The postcard gets quieter during speech. Postcard mute and volume are independent of narration. Text descriptions remain available in **Details**.
 
 - Open **Audio & captions** before previewing a sound or from **Details** in the gallery. Mute, adjust the volume, or turn on captions showing which sounds are active. Captions use the playback clock, including the synchronized car in South Wedge.
 - Tab and Shift+Tab move between controls. In the sound library, use the arrow keys to navigate, Enter to preview and Shift+Enter to add or remove. Checkmarks indicate selected sounds. The library scrolls independently on compact screens.

@@ -53,13 +53,25 @@ async function run(browser) {
   page.on('pageerror', error => errors.push(error.message));
   page.setDefaultTimeout(15000);
   const frontend = path.resolve(__dirname, '../frontend');
+  const submissions = [];
   await page.route('**/*', route => {
     const url = new URL(route.request().url());
+    if (url.pathname === '/reflections') {
+      submissions.push(route.request().postDataJSON());
+      return route.fulfill({status:submissions.length === 1 ? 503 : 204,
+        headers:{'Access-Control-Allow-Origin':'https://anidmehmeti.github.io'}});
+    }
     const file = path.resolve(frontend, '.' + url.pathname);
-    if (url.hostname !== 'demo.test' || !file.startsWith(frontend + path.sep)) return route.abort();
+    if (url.hostname !== 'anidmehmeti.github.io' || !file.startsWith(frontend + path.sep)) return route.abort();
     return route.fulfill({path:file});
   });
-  await page.goto('https://demo.test/index.html');
+  // Simulate the Pages origin. All URLs are intercepted above.
+  await page.goto('https://anidmehmeti.github.io/index.html');
+  await page.evaluate(() => {
+    window.lines = [];
+    speechSynthesis.speak = line => { window.lines.push(line); line.onstart(); };
+    speechSynthesis.cancel = () => { window.cancellations = (window.cancellations || 0) + 1; };
+  });
   await page.addScriptTag({path:require.resolve('axe-core/axe.min.js')});
   const press = key => page.keyboard.press(key);
   const click = selector => page.locator(selector).click();
@@ -75,6 +87,7 @@ async function run(browser) {
   await focused('#audio-settings');
   await press('Enter');
   await check('Audio settings');
+  await click('#voice-option');
   await click('#mute');
   await click('#captions');
   await press('Escape');
@@ -103,12 +116,19 @@ async function run(browser) {
   await click('#preview-start');
   await page.waitForSelector('#look-right:visible');
   await focused('#viewer');
+  assert.equal(await page.getAttribute('#voiceover','aria-pressed'), 'true');
+  assert(await page.evaluate(() => lines[0].text.endsWith(document.querySelector('#scene-description').textContent)));
   await press('ArrowLeft');
   await check('Gallery');
   await click('#gallery-info');
   await check('Scene details');
   await press('Escape');
   await focused('#gallery-info');
+  await click('#gallery-info');
+  await click('#replay-description');
+  assert(await page.evaluate(() => lines.length === 2 && lines[0].text === lines[1].text && cancellations === 1));
+  await click('#voiceover');
+  assert.equal(await page.getAttribute('#voiceover','aria-pressed'), 'false');
   await click('#next-scene');
   for (let i = 0; i < 10 && await page.isVisible('#gallery'); i++) {
     await focused('#viewer');
@@ -116,7 +136,20 @@ async function run(browser) {
   }
   assert(await page.isVisible('#reflection'));
   await check('Reflection');
-  await click('#skip-reflection');
+  await page.fill('#reflection','A test note.');
+  assert(await page.isDisabled('#save-reflection'));
+  assert.equal(submissions.length,0);
+  await click('#reflection-consent');
+  await click('#save-reflection');
+  await page.waitForSelector('#reflection-status:has-text("confirm delivery")');
+  assert.equal(await page.inputValue('#reflection'),'A test note.');
+  await click('#save-reflection');
+  await page.waitForSelector('#home:visible');
+  assert.equal(submissions.length,2);
+  assert.deepEqual(submissions[0],submissions[1]);
+  assert.equal(submissions[0].consent,true);
+  assert.equal(submissions[0].reflection,'A test note.');
+  assert.equal(await page.isChecked('#reflection-consent'), false);
   await focused('#home-title');
   assert.deepEqual(errors, []);
 }

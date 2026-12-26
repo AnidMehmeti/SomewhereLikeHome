@@ -458,6 +458,23 @@ dialog.dark-dialog {
 }
 .viewer { overflow:hidden; touch-action:pinch-zoom; }
 .gallery-header, .gallery-caption { position:static; grid-column:1/-1; gap:.75rem; }
+.gallery-header { flex-wrap:wrap; }
+#voiceover[aria-pressed=true] {
+  --face:var(--home-amber);
+  --label:var(--home-ink);
+  --rim:#90571f;
+  --shine:#ffd581;
+}
+#voiceover[aria-pressed=true]::before { content:"✓"; }
+#voice-note { margin:0; }
+#reflection-privacy { margin:.45em 0 0; font-size:clamp(1rem,1.1vw,2rem); line-height:1.45; }
+#consent-label { margin-top:1em; accent-color:var(--home-teal); }
+#voice-status { margin:0; }
+#voice-status:empty { display:none; }
+#voice-status:not(:empty) { flex-basis:100%; padding:.5em; background:#21130ef2; text-align:center; border-radius:.6em; }
+@media (max-width:26rem) {
+  .gallery-header { justify-content:center; }
+}
 #tour-progress { position:static; transform:none; font-size:clamp(.75rem,1.1vw,2rem); line-height:1.4; }
 .gallery-page .look-button { position:static; transform:none; grid-row:2; min-height:0; }
 #look-left { grid-column:1; }
